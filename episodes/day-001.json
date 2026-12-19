@@ -1,0 +1,376 @@
+{
+ "day": 1,
+ "topic": "Arjun drops his bow: the moment the Gita began",
+ "series": "Mahabharata",
+ "event": "Gita Jayanti 2026",
+ "niche": false,
+ "cast": {
+  "drona": {
+   "base": "bhishma",
+   "cloth": "#e8a040",
+   "clothShade": "#c07a20",
+   "beard": "full",
+   "hair": "#d8d4cc",
+   "turban": "jata",
+   "mark": "tripundra"
+  }
+ },
+ "cover": {
+  "title": "सबसे बड़ा योद्धा...|काँप रहा था",
+  "sub": "गीता जयंती · कुरुक्षेत्र",
+  "left": "arjun",
+  "right": "krishna",
+  "leftSet": "kurukshetra",
+  "rightSet": "devlok"
+ },
+ "sources": [
+  "Mahabharata, Bhishma Parva (Bhagavad Gita 1.26-1.30, 2.47, 2.20, 11.12, 18.73)",
+  "Gita Jayanti: Margashirsha Shukla Ekadashi (20 Dec 2026)"
+ ],
+ "lines": [
+  {
+   "text": "Duniya ke sabse bade yuddh se theek pehle... sabse bada yoddha kaanp raha tha.",
+   "tts": "दुनिया के सबसे बड़े युद्ध से ठीक पहले... सबसे बड़ा योद्धा काँप रहा था।",
+   "caps": "सबसे बड़े *युद्ध से | ठीक *पहले | सबसे बड़ा *योद्धा | *काँप रहा था",
+   "scenes": [
+    {
+     "set": "kurukshetra",
+     "camera": "pushin",
+     "heartbeat": true,
+     "letterbox": true,
+     "type": "place"
+    },
+    {
+     "from": "yoddha",
+     "who": "arjun",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Kurukshetra. Dono taraf lakhon sainik. Shankh baj chuke the.",
+   "tts": "कुरुक्षेत्र। दोनों तरफ़ लाखों सैनिक। शंख बज चुके थे।",
+   "caps": "*कुरुक्षेत्र | दोनों तरफ़ *लाखों सैनिक | *शंख बज चुके थे",
+   "scenes": [
+    {
+     "big": "कुरुक्षेत्र",
+     "sub": "महाभारत",
+     "set": "kurukshetra",
+     "type": "date"
+    },
+    {
+     "from": "Dono",
+     "kind": "pandava",
+     "enemy": "#6a1f2a",
+     "set": "kurukshetra",
+     "type": "battle"
+    },
+    {
+     "from": "Shankh",
+     "kind": "conch",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Arjun ne Krishna se kaha... rath ko dono senaon ke beech le chalo.",
+   "tts": "अर्जुन ने कृष्ण से कहा... रथ को दोनों सेनाओं के बीच ले चलो।",
+   "caps": "*अर्जुन ने | *कृष्ण से कहा | *रथ को | दोनों सेनाओं के *बीच",
+   "scenes": [
+    {
+     "left": "arjun",
+     "right": "krishna",
+     "set": "kurukshetra",
+     "talker": "left",
+     "leftMood": "determined",
+     "type": "duo"
+    },
+    {
+     "from": "rath",
+     "set": "kurukshetra",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aur tab usne saamne dekha.",
+   "tts": "और तब उसने सामने देखा।",
+   "caps": "और *तब | उसने *सामने देखा",
+   "scenes": [
+    {
+     "who": "arjun",
+     "set": "kurukshetra",
+     "shot": "eyes",
+     "mood": "worried",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Pitamah Bhishma... jinki god mein woh khela tha.",
+   "tts": "पितामह भीष्म... जिनकी गोद में वो खेला था।",
+   "caps": "*पितामह भीष्म | जिनकी *गोद में | वो *खेला था",
+   "scenes": [
+    {
+     "who": "bhishma",
+     "set": "kurukshetra",
+     "kind": "kaurava",
+     "count": 4,
+     "type": "reveal"
+    },
+    {
+     "from": "jinki",
+     "who": "bhishma",
+     "set": "palace",
+     "mood": "smile",
+     "shot": "close",
+     "grade": "flashback",
+     "type": "hold"
+    }
+   ]
+  },
+  {
+   "text": "Guru Drona... jinhone use dhanush pakadna sikhaya.",
+   "tts": "गुरु द्रोण... जिन्होंने उसे धनुष पकड़ना सिखाया।",
+   "caps": "गुरु *द्रोण | उसे *धनुष | पकड़ना *सिखाया",
+   "scenes": [
+    {
+     "who": "drona",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "dhanush",
+     "kind": "bow",
+     "grade": "flashback",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Bhai, chacha, dost... sab saamne khade the. Apne hi.",
+   "tts": "भाई, चाचा, दोस्त... सब सामने खड़े थे। अपने ही।",
+   "caps": "*भाई, चाचा | *दोस्त | सब सामने *खड़े थे | *अपने ही",
+   "scenes": [
+    {
+     "set": "kurukshetra",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "Apne",
+     "who": "arjun",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Arjun ke haath kaanpne lage. Muh sookh gaya.",
+   "tts": "अर्जुन के हाथ काँपने लगे। मुँह सूख गया।",
+   "caps": "अर्जुन के *हाथ | *काँपने लगे | मुँह *सूख गया",
+   "scenes": [
+    {
+     "kind": "bow",
+     "camera": "handheld",
+     "heartbeat": true,
+     "grade": "cold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Aur Gandiv... uske haath se phisal kar gir gaya.",
+   "tts": "और गांडीव... उसके हाथ से फिसल कर गिर गया।",
+   "caps": "और *गांडीव | हाथ से *फिसल कर | *गिर गया",
+   "scenes": [
+    {
+     "kind": "bow",
+     "glintAt": "Gandiv",
+     "type": "prop"
+    },
+    {
+     "from": "gir",
+     "text": "गिर गया",
+     "set": "kurukshetra",
+     "grade": "cold",
+     "camera": "crash",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Main nahi ladunga, Keshav. Apno ko maarkar raj kis kaam ka?",
+   "tts": "मैं नहीं लड़ूँगा, केशव। अपनों को मारकर राज किस काम का?",
+   "caps": "मैं *नहीं लड़ूँगा | *केशव | अपनों को *मारकर | राज किस *काम का?",
+   "scenes": [
+    {
+     "who": "arjun",
+     "set": "kurukshetra",
+     "shot": "medium",
+     "mood": "crying",
+     "type": "talk"
+    },
+    {
+     "from": "Apno",
+     "set": "kurukshetra",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Krishna muskuraaye. Aur wahin, do senaon ke beech... Gita kahi gayi.",
+   "tts": "कृष्ण मुस्कुराए। और वहीं, दो सेनाओं के बीच... गीता कही गई।",
+   "caps": "*कृष्ण मुस्कुराए | दो सेनाओं के *बीच | *गीता कही गई",
+   "scenes": [
+    {
+     "who": "krishna",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Gita",
+     "who": "krishna",
+     "set": "kurukshetra",
+     "arms": "bless",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "divine"
+    }
+   ]
+  },
+  {
+   "text": "Karmanyevadhikaraste... tera adhikar sirf karm par hai, phal par nahi.",
+   "tts": "कर्मण्येवाधिकारस्ते... तेरा अधिकार सिर्फ़ कर्म पर है, फल पर नहीं।",
+   "caps": "*कर्मण्येवाधिकारस्ते | सिर्फ़ *कर्म पर | *फल पर नहीं",
+   "scenes": [
+    {
+     "text": "कर्म",
+     "sub": "कर्मण्येवाधिकारस्ते",
+     "set": "devlok",
+     "type": "bigtext"
+    },
+    {
+     "from": "phal",
+     "text": "फल नहीं",
+     "set": "kurukshetra",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Aatma na marti hai, na mitti hai.",
+   "tts": "आत्मा न मरती है, न मिटती है।",
+   "caps": "*आत्मा | न *मरती है | न *मिटती है",
+   "scenes": [
+    {
+     "set": "devlok",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Phir Krishna ne apna Vishwaroop dikhaya... hazaaron suraj jitna tej.",
+   "tts": "फिर कृष्ण ने अपना विश्वरूप दिखाया... हज़ारों सूरज जितना तेज।",
+   "caps": "अपना *विश्वरूप | हज़ारों *सूरज | जितना *तेज",
+   "scenes": [
+    {
+     "who": "vishnu",
+     "set": "devlok",
+     "arms": "open",
+     "camera": "pushin",
+     "letterbox": true,
+     "type": "divine"
+    },
+    {
+     "from": "hazaaron",
+     "who": "arjun",
+     "set": "devlok",
+     "shot": "eyes",
+     "mood": "shocked",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Arjun ki aankhon se aansu behne lage... aur usne Gandiv utha liya.",
+   "tts": "अर्जुन की आँखों से आँसू बहने लगे... और उसने गांडीव उठा लिया।",
+   "caps": "आँखों से *आँसू | उसने *गांडीव | *उठा लिया",
+   "scenes": [
+    {
+     "who": "arjun",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Gandiv",
+     "kind": "bow",
+     "grade": "gold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Yahi din tha, Margashirsh Shukla Ekadashi. Aaj bhi ise Gita Jayanti kehte hain.",
+   "tts": "यही दिन था, मार्गशीर्ष शुक्ल एकादशी। आज भी इसे गीता जयंती कहते हैं।",
+   "caps": "*मार्गशीर्ष | शुक्ल *एकादशी | *गीता जयंती",
+   "scenes": [
+    {
+     "big": "गीता जयंती",
+     "sub": "मार्गशीर्ष शुक्ल एकादशी",
+     "set": "kurukshetra",
+     "type": "date"
+    }
+   ]
+  },
+  {
+   "text": "Kyunki kabhi kabhi, sabse badi ladai... apne man se hoti hai.",
+   "tts": "क्योंकि कभी कभी, सबसे बड़ी लड़ाई... अपने मन से होती है।",
+   "caps": "सबसे बड़ी *लड़ाई | अपने *मन से | *होती है",
+   "scenes": [
+    {
+     "who": "arjun",
+     "set": "kurukshetra",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "सबसे बड़ा योद्धा काँप रहा था... | गीता जयंती की कहानी #shorts",
+  "description": "कुरुक्षेत्र में अर्जुन के हाथ से गांडीव क्यों गिर गया? और वहीं, दो सेनाओं के बीच, कृष्ण ने गीता कही। गीता जयंती की शुभकामनाएँ 🙏\n#GitaJayanti #BhagavadGita #Krishna #Arjun #Mahabharata #shorts",
+  "tags": [
+   "Gita Jayanti",
+   "Bhagavad Gita",
+   "Krishna",
+   "Arjun",
+   "Mahabharata",
+   "Kurukshetra",
+   "shorts"
+  ]
+ }
+}

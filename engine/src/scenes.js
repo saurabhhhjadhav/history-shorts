@@ -45,7 +45,7 @@ function handPos(p, x, y, k, armA, side = 1) {
 }
 const darkBg = (col = '#1c100c') => `<rect width="1080" height="1920" fill="${col}"/><radialGradient id="dbg" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="#ffb070" stop-opacity="0.38"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/></radialGradient><rect width="1080" height="1920" fill="url(#dbg)"/>`;
 const titleText = (x, y, size, txt, fill = '#fff4dc', sw = 16) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="${DEVA}" font-weight="700" font-size="${size}" fill="${fill}" stroke="#120806" stroke-width="${sw}" stroke-linejoin="round" paint-order="stroke">${esc(txt)}</text>`;
-const fit = (txt, max, base) => Math.min(base, Math.floor(max / Math.max(1, String(txt).length) * 1.9));
+const fit = (txt, max, base) => Math.min(base, Math.floor(max * 0.86 / Math.max(1, String(txt).length) * 1.6));   // leaves room for a crash zoom
 
 const SCENES = {
   /** one character speaking in a set. who, set, shot (wide|medium|close|eyes), mood, arms (down|open|opening|raised|bless), armsAt, squintAt, nodAt, headShake, overlay, red */
@@ -328,6 +328,32 @@ const SCENES = {
         o += `<g transform="translate(${x},0) scale(${dir},1) translate(${-x},0)">${horseSVG(x, 1500 + jy, 1.05, t * 11, p.horse || '#9aa4b4', run, rider)}</g>`;
         return o + overlay(p.overlay, t); },
       cues: [[0.05, 'whoosh', { gain: 0.3 }], ...(J != null ? [[J, 'whoosh', { gain: 0.6 }], [J + 0.8, 'thud', { gain: 0.8 }]] : [])] };
+  },
+  /** a great bow on its stand snaps in two. at word = the snap, set (darbar/palace), who (optional: the one who lifts it, seen small behind) */
+  snap(p, c) {
+    const a = c.at(p.at) ?? 1.0;
+    return { note: 'bow snaps', flash: p.flash ?? true,
+      draw: (lt, d, t) => shaken(lt, [a], 30, cam(1.05 + 0.08 * ease(lt / d), 540, 960, setByName(p.set || 'darbar', t, p) + `<rect width="1080" height="1920" fill="#000" opacity="0.25"/>` + bowSnap(t, lt - a))),
+      cues: [[a - 0.6, 'riser', { gain: 0.5 }], [a, 'braam', { gain: 1.0 }], [a + 0.05, 'boom', { gain: 0.8 }]] };
+  },
+  /** someone strains to lift a mountain (Ravana under Kailash), and it is pressed back down. who, pressAt word */
+  lift(p, c) {
+    const P = c.at(p.pressAt);
+    return { note: `${p.who} lifts Kailash`, flash: p.flash,
+      draw: (lt, d, t) => { const lift = ramp(lt, 0, 0.8), press = P != null ? ramp(lt, P, P + 0.5) : 0;
+        return shaken(lt, [P], 34, skyFor('lfS', 'night', t) + kailashMass(t, lift, press) +
+          actor(null, { who: p.who || 'ravana', mood: press > 0.3 ? 'shocked' : 'fierce', arms: 'raised', talk: false }, lt, d, t, 540, 1250 + 120 * press, 0.62) + snow(t)); },
+      cues: [[0.2, 'slide', { gain: 0.6, dur: 1.2 }], ...(P != null ? [[P, 'braam', { gain: 0.9 }], [P + 0.1, 'thud', { gain: 1.0 }]] : [])] };
+  },
+  /** bricks rise row by row in front of someone (Sirhind). who (left), right (second person, optional), set, at word = the wall starts */
+  wall(p, c) {
+    const a = c.at(p.at) ?? 0.2;
+    return { note: 'wall rises', flash: p.flash,
+      draw: (lt, d, t) => { const rows = Math.floor(cl((lt - a) / Math.max(0.6, d - a - 0.3)) * 9);
+        let o = setByName(p.set || 'thandaBurj', t, p) + actor(null, { who: p.left, mood: p.mood || 'proud', talk: false }, lt, d, t, 360, 860, 0.62) + (p.right ? actor(null, { who: p.right, mood: p.mood || 'proud', talk: false }, lt, d, t, 720, 880, 0.58) : '');
+        for (let r = 0; r < rows; r++) for (let i = 0; i < 9; i++) { const y = 1900 - r * 80, x = i * 130 - (r % 2) * 65; o += `<rect x="${x}" y="${y - 76}" width="126" height="74" rx="4" fill="#a0583a" stroke="${OL}" stroke-width="4"/>`; }
+        return cam(1.04, 540, 960, o); },
+      cues: [[a, 'thud', { gain: 0.4 }], [a + 0.8, 'thud', { gain: 0.4 }], [a + 1.6, 'thud', { gain: 0.4 }]] };
   },
   /** the thumbnail (rendered with ?cover=1). title, sub, left + right (face-off) or who (hero), set */
   cover(p) {

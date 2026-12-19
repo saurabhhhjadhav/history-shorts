@@ -1,0 +1,345 @@
+{
+ "day": 8,
+ "topic": "Bhim tries to lift an old monkey's tail",
+ "series": "Mahabharata",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "oldHanuman": {
+   "base": "hanuman",
+   "fur": "#a89a8a",
+   "skin": "#b8a898",
+   "skinShade": "#988878",
+   "muzzle": "#e8dccc",
+   "turban": "none",
+   "hair": "#d8d0c4",
+   "cloth": "#c8a070",
+   "mark": null,
+   "prop": null
+  }
+ },
+ "cover": {
+  "title": "सबसे ताक़तवर पांडव...|एक पूँछ से हारा",
+  "sub": "भीम और हनुमान",
+  "left": "bhim",
+  "right": "oldHanuman",
+  "leftSet": "forest",
+  "rightSet": "tailPath"
+ },
+ "sources": [
+  "Mahabharata, Vana Parva (Tirtha-yatra), the Saugandhika flower episode: Bhima meets Hanuman"
+ ],
+ "lines": [
+  {
+   "text": "Das hazaar haathiyon jitni taaqat wala Bheem... ek boodhe bandar ki poonch nahi utha paaya.",
+   "tts": "दस हज़ार हाथियों जितनी ताक़त वाला भीम... एक बूढ़े बंदर की पूँछ नहीं उठा पाया।",
+   "caps": "दस हज़ार *हाथियों जितनी | *भीम | पूँछ *नहीं उठा पाया",
+   "scenes": [
+    {
+     "text": "१०,००० हाथी",
+     "sub": "जितनी ताक़त",
+     "set": "forest",
+     "type": "bigtext"
+    },
+    {
+     "from": "poonch",
+     "set": "tailPath",
+     "camera": "pushin",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Vanvaas ke dinon mein, hawa mein ek sugandhit phool udta hua aaya.",
+   "tts": "वनवास के दिनों में, हवा में एक सुगंधित फूल उड़ता हुआ आया।",
+   "caps": "वनवास के *दिनों में | एक *सुगंधित फूल",
+   "scenes": [
+    {
+     "set": "kailash",
+     "type": "place"
+    },
+    {
+     "from": "hawa",
+     "set": "forest",
+     "overlay": "petals",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Draupadi ne kaha, mujhe aise aur phool chahiye.",
+   "tts": "द्रौपदी ने कहा, मुझे ऐसे और फूल चाहिए।",
+   "caps": "*द्रौपदी ने कहा | और *फूल चाहिए",
+   "scenes": [
+    {
+     "who": "draupadi",
+     "set": "forest",
+     "shot": "medium",
+     "mood": "smile",
+     "type": "talk"
+    },
+    {
+     "from": "phool",
+     "set": "kailash",
+     "overlay": "petals",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Bheem nikal pade. Pahaad, jungle, sab rondate hue.",
+   "tts": "भीम निकल पड़े। पहाड़, जंगल, सब रौंदते हुए।",
+   "caps": "भीम *निकल पड़े | *पहाड़, जंगल | सब *रौंदते हुए",
+   "scenes": [
+    {
+     "who": "bhim",
+     "pace": "run",
+     "set": "forest",
+     "mood": "fierce",
+     "camera": "handheld",
+     "type": "move"
+    },
+    {
+     "from": "Pahaad",
+     "who": "bhim",
+     "pace": "run",
+     "set": "kailash",
+     "shot": "wide",
+     "mood": "fierce",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Tabhi raaste mein ek boodha bandar leta tha. Uski poonch poore raaste par faili thi.",
+   "tts": "तभी रास्ते में एक बूढ़ा बंदर लेटा था। उसकी पूँछ पूरे रास्ते पर फैली थी।",
+   "caps": "एक *बूढ़ा बंदर | उसकी *पूँछ | पूरे *रास्ते पर",
+   "scenes": [
+    {
+     "who": "oldHanuman",
+     "set": "tailPath",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Uski",
+     "set": "tailPath",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Bheem garje: hato raaste se!",
+   "tts": "भीम गरजे: हटो रास्ते से!",
+   "caps": "भीम *गरजे | *हटो रास्ते से!",
+   "scenes": [
+    {
+     "who": "bhim",
+     "set": "tailPath",
+     "shot": "close",
+     "mood": "angry",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Bandar ne aankhein kholi. Main boodha hoon, beta. Khud hi hata do.",
+   "tts": "बंदर ने आँखें खोलीं। मैं बूढ़ा हूँ, बेटा। ख़ुद ही हटा दो।",
+   "caps": "बंदर ने *आँखें खोलीं | मैं *बूढ़ा हूँ | ख़ुद ही *हटा दो",
+   "scenes": [
+    {
+     "who": "oldHanuman",
+     "set": "tailPath",
+     "shot": "close",
+     "mood": "smile",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Bheem hanse. Ek haath se poonch pakdi...",
+   "tts": "भीम हँसे। एक हाथ से पूँछ पकड़ी...",
+   "caps": "भीम *हँसे | एक *हाथ से",
+   "scenes": [
+    {
+     "who": "bhim",
+     "set": "tailPath",
+     "shot": "medium",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "haath",
+     "set": "tailPath",
+     "heartbeat": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Poonch hili bhi nahi.",
+   "tts": "पूँछ हिली भी नहीं।",
+   "caps": "पूँछ *हिली भी नहीं",
+   "scenes": [
+    {
+     "text": "हिली भी नहीं",
+     "set": "tailPath",
+     "camera": "crash",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Dono haathon se khincha. Pasina beh nikla. Phir bhi kuch nahi.",
+   "tts": "दोनों हाथों से खींचा। पसीना बह निकला। फिर भी कुछ नहीं।",
+   "caps": "*दोनों हाथों से | *पसीना बह निकला | फिर भी *कुछ नहीं",
+   "scenes": [
+    {
+     "who": "bhim",
+     "set": "tailPath",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "camera": "handheld",
+     "heartbeat": true,
+     "type": "talk"
+    },
+    {
+     "from": "Phir",
+     "set": "tailPath",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Bheem ne sir jhukaaya. Aap kaun hain, prabhu?",
+   "tts": "भीम ने सिर झुकाया। आप कौन हैं, प्रभु?",
+   "caps": "भीम ने *सिर झुकाया | आप *कौन हैं | *प्रभु?",
+   "scenes": [
+    {
+     "left": "bhim",
+     "right": "oldHanuman",
+     "set": "tailPath",
+     "talker": "left",
+     "leftMood": "worried",
+     "rightMood": "smile",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Bandar muskuraaya... main Hanuman hoon. Tumhara bada bhai. Hum dono Pavan ke putra hain.",
+   "tts": "बंदर मुस्कुराया... मैं हनुमान हूँ। तुम्हारा बड़ा भाई। हम दोनों पवन के पुत्र हैं।",
+   "caps": "मैं *हनुमान हूँ | तुम्हारा *बड़ा भाई | *पवन के पुत्र",
+   "scenes": [
+    {
+     "who": "oldHanuman",
+     "set": "tailPath",
+     "shot": "close",
+     "mood": "smile",
+     "type": "talk"
+    },
+    {
+     "from": "Hanuman",
+     "who": "hanuman",
+     "set": "kailash",
+     "arms": "bless",
+     "grade": "gold",
+     "letterbox": true,
+     "type": "divine"
+    }
+   ]
+  },
+  {
+   "text": "Phir Hanuman ne apna vishaal roop dikhaya... jo samudra laangh gaya tha.",
+   "tts": "फिर हनुमान ने अपना विशाल रूप दिखाया... जो समुद्र लाँघ गया था।",
+   "caps": "अपना *विशाल रूप | जो *समुद्र | *लाँघ गया था",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "kailash",
+     "camera": "tiltup",
+     "mood": "proud",
+     "flag": false,
+     "type": "hero"
+    },
+    {
+     "from": "samudra",
+     "set": "ocean",
+     "grade": "flashback",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aur vardaan diya: yuddh mein main Arjun ke dhwaj par rahunga.",
+   "tts": "और वरदान दिया: युद्ध में मैं अर्जुन के ध्वज पर रहूँगा।",
+   "caps": "और *वरदान दिया | अर्जुन के *ध्वज पर",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "kailash",
+     "arms": "bless",
+     "type": "divine"
+    },
+    {
+     "from": "Arjun",
+     "kind": "pandava",
+     "enemy": "#6a1f2a",
+     "set": "kurukshetra",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Isiliye Arjun ke rath ko kehte hain... Kapidhwaj.",
+   "tts": "इसीलिए अर्जुन के रथ को कहते हैं... कपिध्वज।",
+   "caps": "अर्जुन का *रथ | *कपिध्वज",
+   "scenes": [
+    {
+     "set": "kurukshetra",
+     "type": "place"
+    },
+    {
+     "from": "Kapidhwaj",
+     "text": "कपिध्वज",
+     "sub": "हनुमान वाला ध्वज",
+     "set": "kurukshetra",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Taaqat ka ghamand tab tak, jab tak koi Hanuman na mile.",
+   "tts": "ताक़त का घमंड तब तक, जब तक कोई हनुमान न मिले।",
+   "caps": "ताक़त का *घमंड | कोई *हनुमान न मिले",
+   "scenes": [
+    {
+     "who": "bhim",
+     "set": "kailash",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "भीम एक बूढ़े बंदर की पूँछ नहीं उठा पाए! | भीम और हनुमान #shorts",
+  "description": "महाभारत, वन पर्व: सुगंधित फूल की तलाश में भीम के रास्ते में लेटा एक बूढ़ा बंदर... जो कोई और नहीं, हनुमान थे। दोनों पवन पुत्र! 🙏\n#Bhim #Hanuman #Mahabharata #Kapidhwaj #shorts",
+  "tags": [
+   "Bhim",
+   "Hanuman",
+   "Mahabharata",
+   "Vana Parva",
+   "Kapidhwaj",
+   "shorts"
+  ]
+ }
+}

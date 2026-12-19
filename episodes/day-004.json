@@ -1,0 +1,343 @@
+{
+ "day": 4,
+ "topic": "Umberkhind 1661: Kartalab Khan's army trapped in a pass",
+ "series": "Shivaji Maharaj",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "kartalab": {
+   "base": "afzal",
+   "cloth": "#3a5a7a",
+   "clothShade": "#26405a"
+  },
+  "raibagan": {
+   "base": "jijabai",
+   "cloth": "#5a2a2a",
+   "clothShade": "#3a1a1a",
+   "veil": "#7a3a2a",
+   "turban": "veil"
+  }
+ },
+ "cover": {
+  "title": "घाटी में घुसी फ़ौज...|बिना हथियार लौटी",
+  "sub": "उंबरखिंड 1661",
+  "left": "kartalab",
+  "right": "shivaji",
+  "leftSet": "army",
+  "rightSet": "ghat"
+ },
+ "sources": [
+  "Jadunath Sarkar, Shivaji and His Times (Umberkhind, Feb 1661)",
+  "Sabhasad Bakhar; Maharashtra State Gazetteer, Pune district"
+ ],
+ "lines": [
+  {
+   "text": "Ek ghaati mein ghusi hazaaron ki fauj... aur bahar nikli bina hathiyaar.",
+   "tts": "एक घाटी में घुसी हज़ारों की फ़ौज... और बाहर निकली बिना हथियार।",
+   "caps": "एक *घाटी में | हज़ारों की *फ़ौज | बिना *हथियार",
+   "scenes": [
+    {
+     "set": "ghat",
+     "camera": "pushin",
+     "heartbeat": true,
+     "type": "place"
+    },
+    {
+     "from": "bahar",
+     "kind": "sword",
+     "grade": "cold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Farvari, solah sau iksath. Shaista Khan ne Kartalab Khan ko Konkan bheja.",
+   "tts": "फ़रवरी, सोलह सौ इकसठ। शाइस्ता ख़ान ने कारतलब ख़ान को कोंकण भेजा।",
+   "caps": "सोलह सौ *इकसठ | *कारतलब ख़ान | *कोंकण भेजा",
+   "scenes": [
+    {
+     "big": "१६६१",
+     "sub": "उंबरखिंड",
+     "set": "ghat",
+     "type": "date"
+    },
+    {
+     "from": "Kartalab",
+     "who": "kartalab",
+     "set": "army",
+     "shot": "medium",
+     "mood": "proud",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Raasta tha Umberkhind... Sahyadri ki ek tang, ghani ghaati.",
+   "tts": "रास्ता था उंबरखिंड... सह्याद्रि की एक तंग, घनी घाटी।",
+   "caps": "रास्ता था *उंबरखिंड | एक *तंग | *घनी घाटी",
+   "scenes": [
+    {
+     "set": "ghat",
+     "camera": "tiltdown",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Kartalab ko laga, ye toh bas ek chhota sa jungle hai.",
+   "tts": "कारतलब को लगा, ये तो बस एक छोटा सा जंगल है।",
+   "caps": "कारतलब को *लगा | छोटा सा *जंगल",
+   "scenes": [
+    {
+     "who": "kartalab",
+     "set": "army",
+     "shot": "close",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "chhota",
+     "armyColor": "#2f6a4a",
+     "flagColor": "#2f6a4a",
+     "dense": 0.6,
+     "type": "march"
+    }
+   ]
+  },
+  {
+   "text": "Par Shivaji Maharaj is ghaati ka har pathar jaante the.",
+   "tts": "पर शिवाजी महाराज इस घाटी का हर पत्थर जानते थे।",
+   "caps": "*शिवाजी महाराज | हर *पत्थर | *जानते थे",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "set": "ghat",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "pathar",
+     "set": "ghatDawn",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Maawle pedon par, chattanon ke peeche... chupchaap chhipe the.",
+   "tts": "मावले पेड़ों पर, चट्टानों के पीछे... चुपचाप छिपे थे।",
+   "caps": "*मावले | चट्टानों के *पीछे | *चुपचाप छिपे",
+   "scenes": [
+    {
+     "set": "ghat",
+     "overlay": "leaves",
+     "type": "place"
+    },
+    {
+     "from": "chattanon",
+     "who": "mavla",
+     "set": "ghat",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Jaise hi poori fauj ghaati mein ghusi...",
+   "tts": "जैसे ही पूरी फ़ौज घाटी में घुसी...",
+   "caps": "पूरी *फ़ौज | घाटी में *घुसी",
+   "scenes": [
+    {
+     "who": "kartalab",
+     "set": "ghat",
+     "army": "#2f6a4a",
+     "count": 4,
+     "heartbeat": true,
+     "type": "reveal"
+    }
+   ]
+  },
+  {
+   "text": "Aage ka raasta band. Peeche ka raasta band.",
+   "tts": "आगे का रास्ता बंद। पीछे का रास्ता बंद।",
+   "caps": "आगे का *रास्ता बंद | पीछे का *रास्ता बंद",
+   "scenes": [
+    {
+     "text": "रास्ता बंद",
+     "set": "ghat",
+     "camera": "crash",
+     "type": "bigtext"
+    },
+    {
+     "from": "Peeche",
+     "set": "ghat",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Upar se teeron aur goliyon ki baarish.",
+   "tts": "ऊपर से तीरों और गोलियों की बारिश।",
+   "caps": "*ऊपर से | तीरों की *बारिश",
+   "scenes": [
+    {
+     "set": "ghat",
+     "overlay": "arrows",
+     "camera": "handheld",
+     "type": "place"
+    },
+    {
+     "from": "goliyon",
+     "kind": "maratha",
+     "enemy": "#2f6a4a",
+     "set": "army",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Paani nahi, raasta nahi... aur dushman dikh bhi nahi raha tha.",
+   "tts": "पानी नहीं, रास्ता नहीं... और दुश्मन दिख भी नहीं रहा था।",
+   "caps": "*पानी नहीं | रास्ता *नहीं | दुश्मन *दिख भी नहीं",
+   "scenes": [
+    {
+     "who": "kartalab",
+     "set": "ghat",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "dushman",
+     "set": "ghat",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Tab Mughal fauj mein shaamil ek Marathi sardarni, Raibagan, aage aayi.",
+   "tts": "तब मुग़ल फ़ौज में शामिल एक मराठी सरदारनी, रायबाग़न, आगे आई।",
+   "caps": "एक मराठी *सरदारनी | *रायबाग़न | *आगे आई",
+   "scenes": [
+    {
+     "who": "raibagan",
+     "set": "ghat",
+     "shot": "medium",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Usne kaha... haar maan lo. Ye Shivaji ka jungle hai.",
+   "tts": "उसने कहा... हार मान लो। ये शिवाजी का जंगल है।",
+   "caps": "हार *मान लो | ये *शिवाजी का | *जंगल है",
+   "scenes": [
+    {
+     "who": "raibagan",
+     "set": "ghat",
+     "shot": "close",
+     "mood": "worried",
+     "type": "talk"
+    },
+    {
+     "from": "Shivaji",
+     "set": "ghat",
+     "overlay": "leaves",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Kartalab Khan ne hathiyaar daal diye.",
+   "tts": "कारतलब ख़ान ने हथियार डाल दिए।",
+   "caps": "कारतलब ने *हथियार | *डाल दिए",
+   "scenes": [
+    {
+     "kind": "sword",
+     "grade": "cold",
+     "type": "prop"
+    },
+    {
+     "from": "daal",
+     "kind": "maratha",
+     "flee": true,
+     "enemy": "#2f6a4a",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Maharaj ne khoon nahi bahaya. Jurmana liya, aur jaane diya.",
+   "tts": "महाराज ने ख़ून नहीं बहाया। जुर्माना लिया, और जाने दिया।",
+   "caps": "ख़ून *नहीं बहाया | *जुर्माना लिया | जाने *दिया",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "set": "ghat",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Jurmana",
+     "giver": "kartalab",
+     "receiver": "shivaji",
+     "set": "ghat",
+     "item": "#e2b13c",
+     "at": "liya",
+     "type": "gift"
+    }
+   ]
+  },
+  {
+   "text": "Ek ghaati ne... ek poori fauj haraa di.",
+   "tts": "एक घाटी ने... एक पूरी फ़ौज हरा दी।",
+   "caps": "एक *घाटी ने | पूरी *फ़ौज | *हरा दी",
+   "scenes": [
+    {
+     "set": "ghat",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Yahi tha ganimi kava. Jungle bhi Maharaj ki sena tha.",
+   "tts": "यही था गनिमी कावा। जंगल भी महाराज की सेना था।",
+   "caps": "यही था *गनिमी कावा | जंगल भी *सेना था",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "set": "ghat",
+     "camera": "low",
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "हज़ारों की फ़ौज, एक घाटी, बिना लड़े सरेंडर! | उंबरखिंड 1661 #shorts",
+  "description": "फ़रवरी 1661: कारतलब ख़ान की फ़ौज उंबरखिंड की तंग घाटी में फँस गई। शिवाजी महाराज का गनिमी कावा, और एक मराठी सरदारनी रायबाग़न की सलाह। 🚩\n#ShivajiMaharaj #Umberkhind #GanimiKava #MarathaHistory #shorts",
+  "tags": [
+   "Shivaji Maharaj",
+   "Umberkhind",
+   "Kartalab Khan",
+   "ganimi kava",
+   "Maratha history",
+   "shorts"
+  ]
+ }
+}

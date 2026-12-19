@@ -166,7 +166,7 @@ function charge(t = 0, flee = 0, kind = 'maratha', enemy = '#2f5a3c') {
 }
 /** a running Maratha soldier: red pagdi, cream tunic, sword raised */
 const KINDS = { maratha: ['#efe2c4', '#e8641a', '#c8202f', '#c98a58'], rajput: ['#c8202f', '#ffb02a', '#ff8a1e', '#d09060'], pandava: ['#f4e8cc', '#2f5a8a', GOLD, '#d09060'],
-  kaurava: ['#6a1f2a', '#3a1018', '#8a8f98', '#c58656'], vanara: ['#b0602a', '#7a3a1a', '#b0602a', '#d07a3a'], devta: ['#ffd35a', '#c8202f', GOLD, '#eab68a'] };
+  kaurava: ['#6a1f2a', '#3a1018', '#8a8f98', '#c58656'], vanara: ['#b0602a', '#7a3a1a', '#b0602a', '#d07a3a'], devta: ['#ffd35a', '#c8202f', GOLD, '#eab68a'], sikh: ['#2f3e8a', '#ff8a1e', '#1f2a6a', '#d09060'], mughal: ['#2f6a4a', '#d9a23a', '#f2ede0', '#c58656'] };
 function mavla(x, y, k, ph, kind = 'maratha') {
   const a = Math.sin(ph) * 30, [tunic, belt, hat, skin] = KINDS[kind] || KINDS.maratha;
   if (kind === 'vanara') return `<g transform="translate(${x},${y}) scale(${k})">` + ln(`M-6,0 L${-24 + a * 0.7},62`, 10) + ln(`M6,0 L${24 - a * 0.7},62`, 10) + ln(`M-16,-10 C-70,-20 -80,-90 -50,-110`, 8, '#7a3a1a') +

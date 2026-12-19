@@ -1,0 +1,389 @@
+{
+ "day": 5,
+ "topic": "The bow that 5000 men pulled: Ram breaks Shiva's bow",
+ "series": "Ramayana",
+ "event": null,
+ "niche": false,
+ "cast": {
+  "janak": {
+   "base": "bhishma",
+   "cloth": "#e2b13c",
+   "clothShade": "#b8862a",
+   "turban": "mukut",
+   "turbanColor": "#e2b13c",
+   "beard": "full"
+  },
+  "vishwamitra": {
+   "base": "bhishma",
+   "cloth": "#e8803a",
+   "clothShade": "#c0601a",
+   "turban": "jata",
+   "beard": "full",
+   "hair": "#e8e4dc",
+   "mark": "tripundra"
+  }
+ },
+ "cover": {
+  "title": "5000 लोग खींचकर लाए...|राम ने तोड़ दिया",
+  "sub": "शिव धनुष · मिथिला",
+  "who": "ram",
+  "set": "palace"
+ },
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda, sargas 66-67 (Janaka's bow, the eight-wheeled cart, the breaking)"
+ ],
+ "lines": [
+  {
+   "text": "Ek dhanush... jise paanch hazaar log kheench kar laaye.",
+   "tts": "एक धनुष... जिसे पाँच हज़ार लोग खींच कर लाए।",
+   "caps": "एक *धनुष | *पाँच हज़ार | लोग *खींच कर लाए",
+   "scenes": [
+    {
+     "kind": "bow",
+     "camera": "pushin",
+     "heartbeat": true,
+     "type": "prop"
+    },
+    {
+     "from": "paanch",
+     "text": "५०००",
+     "sub": "लोग",
+     "set": "palace",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Mithila ke Raja Janak ke paas tha Shiv ka dhanush.",
+   "tts": "मिथिला के राजा जनक के पास था शिव का धनुष।",
+   "caps": "*मिथिला | राजा *जनक | *शिव का धनुष",
+   "scenes": [
+    {
+     "set": "palace",
+     "type": "place"
+    },
+    {
+     "from": "Raja",
+     "who": "janak",
+     "set": "palace",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aur unki beti Sita... jo hal chalaate samay dharti se mili thi.",
+   "tts": "और उनकी बेटी सीता... जो हल चलाते समय धरती से मिली थी।",
+   "caps": "उनकी बेटी *सीता | *हल चलाते समय | *धरती से मिली",
+   "scenes": [
+    {
+     "who": "sita",
+     "set": "palace",
+     "shot": "close",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "hal",
+     "text": "धरती की बेटी",
+     "set": "palace",
+     "grade": "flashback",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Janak ka pran tha: jo is dhanush par pratyancha chadha de, Sita usi ki.",
+   "tts": "जनक का प्रण था: जो इस धनुष पर प्रत्यंचा चढ़ा दे, सीता उसी की।",
+   "caps": "जनक का *प्रण | प्रत्यंचा *चढ़ा दे | सीता *उसी की",
+   "scenes": [
+    {
+     "set": "palace",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "pratyancha",
+     "kind": "bow",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Kehte hain, isi dhanush se kabhi Shiv ne Daksh ke yagya mein devtaon ko dara diya tha.",
+   "tts": "कहते हैं, इसी धनुष से कभी शिव ने दक्ष के यज्ञ में देवताओं को डरा दिया था।",
+   "caps": "*कहते हैं | दक्ष के *यज्ञ में | देवताओं को *डरा दिया",
+   "scenes": [
+    {
+     "who": "shiva",
+     "set": "kailash",
+     "arms": "open",
+     "grade": "flashback",
+     "type": "divine"
+    },
+    {
+     "from": "Daksh",
+     "set": "tapasya",
+     "grade": "flashback",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Bade bade raja aaye. Koi use hila bhi nahi paaya.",
+   "tts": "बड़े बड़े राजा आए। कोई उसे हिला भी नहीं पाया।",
+   "caps": "बड़े बड़े *राजा | हिला भी *नहीं पाया",
+   "scenes": [
+    {
+     "armyColor": "#8a1f2a",
+     "flagColor": "#e2b13c",
+     "dense": 0.4,
+     "type": "march"
+    },
+    {
+     "from": "Koi",
+     "text": "नाकाम",
+     "set": "palace",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Phir ek din, rishi Vishwamitra ke saath do raajkumar aaye.",
+   "tts": "फिर एक दिन, ऋषि विश्वामित्र के साथ दो राजकुमार आए।",
+   "caps": "ऋषि *विश्वामित्र | दो *राजकुमार आए",
+   "scenes": [
+    {
+     "who": "vishwamitra",
+     "set": "palace",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "do",
+     "left": "lakshman",
+     "right": "ram",
+     "set": "palace",
+     "talker": "none",
+     "leftMood": "smile",
+     "rightMood": "calm",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Ram aur Lakshman.",
+   "tts": "राम और लक्ष्मण।",
+   "caps": "*राम और लक्ष्मण",
+   "scenes": [
+    {
+     "who": "ram",
+     "set": "palace",
+     "flag": false,
+     "mood": "calm",
+     "type": "hero"
+    }
+   ]
+  },
+  {
+   "text": "Dhanush ko aath pahiyon wali gaadi par laaya gaya.",
+   "tts": "धनुष को आठ पहियों वाली गाड़ी पर लाया गया।",
+   "caps": "आठ *पहियों वाली | *गाड़ी पर",
+   "scenes": [
+    {
+     "armyColor": "#e8dcc0",
+     "flagColor": "#e2b13c",
+     "dense": 0.9,
+     "type": "march"
+    },
+    {
+     "from": "gaadi",
+     "kind": "bow",
+     "glintAt": "gaadi",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Sabki saansein ruk gayin.",
+   "tts": "सबकी साँसें रुक गईं।",
+   "caps": "सबकी *साँसें | *रुक गईं",
+   "scenes": [
+    {
+     "who": "sita",
+     "set": "palace",
+     "shot": "eyes",
+     "mood": "worried",
+     "talk": false,
+     "letterbox": true,
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ram aage badhe... aur dhanush ko aise uthaya jaise koi phool ho.",
+   "tts": "राम आगे बढ़े... और धनुष को ऐसे उठाया जैसे कोई फूल हो।",
+   "caps": "राम *आगे बढ़े | धनुष को *उठाया | जैसे कोई *फूल हो",
+   "scenes": [
+    {
+     "who": "ram",
+     "pace": "walk",
+     "set": "palace",
+     "mood": "calm",
+     "type": "move"
+    },
+    {
+     "from": "dhanush",
+     "kind": "bow",
+     "grade": "gold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Pratyancha chadhayi. Kheencha...",
+   "tts": "प्रत्यंचा चढ़ाई। खींचा...",
+   "caps": "*प्रत्यंचा चढ़ाई | *खींचा",
+   "scenes": [
+    {
+     "who": "ram",
+     "set": "palace",
+     "shot": "close",
+     "mood": "determined",
+     "talk": false,
+     "camera": "pushin",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aur dhanush beech se toot gaya!",
+   "tts": "और धनुष बीच से टूट गया!",
+   "caps": "और धनुष *बीच से | *टूट गया!",
+   "scenes": [
+    {
+     "set": "palace",
+     "at": "toot",
+     "type": "snap"
+    }
+   ]
+  },
+  {
+   "text": "Aisi garjana hui, jaise bijli giri ho. Log behosh ho gaye.",
+   "tts": "ऐसी गर्जना हुई, जैसे बिजली गिरी हो। लोग बेहोश हो गए।",
+   "caps": "ऐसी *गर्जना | जैसे *बिजली गिरी | लोग *बेहोश",
+   "scenes": [
+    {
+     "text": "गर्जना!",
+     "set": "palace",
+     "camera": "crash",
+     "grade": "gold",
+     "type": "bigtext"
+    },
+    {
+     "from": "Log",
+     "set": "palace",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Janak ne haath joda... Sita, Ram ki hui.",
+   "tts": "जनक ने हाथ जोड़ा... सीता, राम की हुई।",
+   "caps": "जनक ने *हाथ जोड़ा | सीता, *राम की हुई",
+   "scenes": [
+    {
+     "who": "janak",
+     "set": "palace",
+     "shot": "medium",
+     "mood": "smile",
+     "type": "talk"
+    },
+    {
+     "from": "Sita",
+     "left": "sita",
+     "right": "ram",
+     "set": "palace",
+     "talker": "none",
+     "leftMood": "smile",
+     "rightMood": "smile",
+     "overlay": "petals",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Sandesh Ayodhya gaya. Raja Dashrath baraat lekar Mithila aaye.",
+   "tts": "संदेश अयोध्या गया। राजा दशरथ बारात लेकर मिथिला आए।",
+   "caps": "संदेश *अयोध्या गया | राजा *दशरथ | *बारात लेकर",
+   "scenes": [
+    {
+     "set": "ayodhya",
+     "type": "place"
+    },
+    {
+     "from": "Raja",
+     "armyColor": "#ffd35a",
+     "flagColor": "#ff8a1e",
+     "dense": 0.5,
+     "type": "march"
+    }
+   ]
+  },
+  {
+   "text": "Aur ek nahi, chaar vivaah hue. Ram aur Sita, Lakshman aur Urmila, Bharat aur Mandavi, Shatrughna aur Shrutakirti.",
+   "tts": "और एक नहीं, चार विवाह हुए। राम और सीता, लक्ष्मण और उर्मिला, भरत और मांडवी, शत्रुघ्न और श्रुतकीर्ति।",
+   "caps": "एक नहीं, *चार विवाह | *राम और सीता | *लक्ष्मण और उर्मिला | *भरत और मांडवी | *शत्रुघ्न और श्रुतकीर्ति",
+   "scenes": [
+    {
+     "text": "चार विवाह",
+     "set": "palace",
+     "grade": "gold",
+     "overlay": "petals",
+     "type": "bigtext"
+    },
+    {
+     "from": "Ram",
+     "set": "palace",
+     "overlay": "petals",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Ek dhanush jo hazaaron se nahi hila... Ram ke liye ek khel tha.",
+   "tts": "एक धनुष जो हज़ारों से नहीं हिला... राम के लिए एक खेल था।",
+   "caps": "हज़ारों से *नहीं हिला | *राम के | लिए *एक खेल",
+   "scenes": [
+    {
+     "who": "ram",
+     "set": "surat",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "5000 लोग खींचकर लाए, राम ने तोड़ दिया! | शिव धनुष की कहानी #shorts",
+  "description": "वाल्मीकि रामायण: शिव का धनुष आठ पहियों वाली गाड़ी पर पाँच हज़ार लोग खींचकर लाए। बड़े बड़े राजा हार गए... और फिर राम आए। 🏹\n#Ram #Sita #Ramayana #ShivDhanush #ValmikiRamayana #shorts",
+  "tags": [
+   "Ram",
+   "Sita",
+   "Ramayana",
+   "Shiv Dhanush",
+   "Sita Swayamvar",
+   "shorts"
+  ]
+ }
+}

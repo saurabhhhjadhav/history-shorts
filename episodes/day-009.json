@@ -1,0 +1,323 @@
+{
+ "day": 9,
+ "topic": "When Ravana lifted Kailash (Uttara Kanda 16)",
+ "series": "Ramayana",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "nandi": {
+   "base": "hanuman",
+   "cloth": "#f2ede0",
+   "clothShade": "#d8ceb8",
+   "fur": "#d8d0c0",
+   "skin": "#c8b8a8",
+   "skinShade": "#a89888",
+   "muzzle": "#f2e8da",
+   "turban": "jata",
+   "hair": "#5a4a3a",
+   "mark": "tripundra",
+   "prop": "trishul"
+  }
+ },
+ "cover": {
+  "title": "रावण ने उठा लिया...|कैलाश पर्वत",
+  "sub": "उत्तर कांड",
+  "left": "ravana",
+  "right": "shiva",
+  "leftSet": "lanka",
+  "rightSet": "kailash"
+ },
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda, sarga 16 (Kailash, Nandishvara's curse, the name Ravana, Chandrahasa)"
+ ],
+ "lines": [
+  {
+   "text": "Ek din Ravan ne Kailash parvat hi utha liya tha.",
+   "tts": "एक दिन रावण ने कैलाश पर्वत ही उठा लिया था।",
+   "caps": "रावण ने *कैलाश पर्वत | ही *उठा लिया",
+   "scenes": [
+    {
+     "who": "ravana",
+     "camera": "pushin",
+     "type": "lift"
+    }
+   ]
+  },
+  {
+   "text": "Kuber ko harakar, Ravan unka Pushpak vimaan chheen laaya tha.",
+   "tts": "कुबेर को हराकर, रावण उनका पुष्पक विमान छीन लाया था।",
+   "caps": "कुबेर को *हराकर | *पुष्पक विमान | *छीन लाया",
+   "scenes": [
+    {
+     "set": "lanka",
+     "type": "place"
+    },
+    {
+     "from": "Pushpak",
+     "set": "devlok",
+     "camera": "panright",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Par Kailash ke upar aate hi, vimaan ruk gaya.",
+   "tts": "पर कैलाश के ऊपर आते ही, विमान रुक गया।",
+   "caps": "*कैलाश के ऊपर | विमान *रुक गया",
+   "scenes": [
+    {
+     "set": "kailash",
+     "type": "place"
+    },
+    {
+     "from": "vimaan",
+     "text": "रुक गया",
+     "set": "kailash",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Saamne the Shiv ke gan, Nandishwar. Unhone kaha: aage mat jaao. Mahadev yahin hain.",
+   "tts": "सामने थे शिव के गण, नंदीश्वर। उन्होंने कहा: आगे मत जाओ। महादेव यहीं हैं।",
+   "caps": "शिव के गण *नंदीश्वर | आगे *मत जाओ | *महादेव यहीं हैं",
+   "scenes": [
+    {
+     "who": "nandi",
+     "set": "kailash",
+     "shot": "medium",
+     "mood": "determined",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Nandi ka chehra bandar jaisa tha. Ravan thahaaka maar kar hansa.",
+   "tts": "नंदी का चेहरा बंदर जैसा था। रावण ठहाका मार कर हँसा।",
+   "caps": "चेहरा *बंदर जैसा | रावण *ठहाका मार कर | *हँसा",
+   "scenes": [
+    {
+     "who": "nandi",
+     "set": "kailash",
+     "shot": "eyes",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Ravan",
+     "who": "ravana",
+     "set": "kailash",
+     "shot": "close",
+     "mood": "sly",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Nandi ne shraap diya: mere jaise bandar hi tera vansh nasht karenge.",
+   "tts": "नंदी ने श्राप दिया: मेरे जैसे बंदर ही तेरा वंश नष्ट करेंगे।",
+   "caps": "नंदी ने *श्राप दिया | मेरे जैसे *बंदर | वंश *नष्ट करेंगे",
+   "scenes": [
+    {
+     "who": "nandi",
+     "set": "kailash",
+     "shot": "close",
+     "mood": "angry",
+     "camera": "pushin",
+     "type": "talk"
+    },
+    {
+     "from": "bandar",
+     "kind": "vanara",
+     "enemy": "#2a2a4a",
+     "grade": "flashback",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Gusse mein Ravan ne parvat ke neeche haath daale... aur use uthaane laga.",
+   "tts": "ग़ुस्से में रावण ने पर्वत के नीचे हाथ डाले... और उसे उठाने लगा।",
+   "caps": "ग़ुस्से में *रावण | पर्वत के *नीचे | *उठाने लगा",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "kailash",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    },
+    {
+     "from": "uthaane",
+     "who": "ravana",
+     "heartbeat": true,
+     "type": "lift"
+    }
+   ]
+  },
+  {
+   "text": "Kailash hilne laga. Parvati ji ghabra gayin.",
+   "tts": "कैलाश हिलने लगा। पार्वती जी घबरा गईं।",
+   "caps": "कैलाश *हिलने लगा | पार्वती जी *घबरा गईं",
+   "scenes": [
+    {
+     "set": "kailash",
+     "camera": "handheld",
+     "type": "place"
+    },
+    {
+     "from": "Parvati",
+     "who": "parvati",
+     "set": "kailash",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Mahadev muskuraaye... aur bas apne pair ka angootha neeche dabaaya.",
+   "tts": "महादेव मुस्कुराए... और बस अपने पैर का अँगूठा नीचे दबाया।",
+   "caps": "*महादेव मुस्कुराए | पैर का *अँगूठा | नीचे *दबाया",
+   "scenes": [
+    {
+     "who": "shiva",
+     "set": "kailash",
+     "shot": "close",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "angootha",
+     "who": "ravana",
+     "pressAt": "dabaaya",
+     "type": "lift"
+    }
+   ]
+  },
+  {
+   "text": "Ravan ki bhujaayein parvat ke neeche dab gayin.",
+   "tts": "रावण की भुजाएँ पर्वत के नीचे दब गईं।",
+   "caps": "रावण की *भुजाएँ | *पर्वत के | नीचे *दब गईं",
+   "scenes": [
+    {
+     "text": "दब गईं",
+     "set": "kailash",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Woh itni zor se chillaaya ki teenon lok kaanp gaye.",
+   "tts": "वो इतनी ज़ोर से चिल्लाया कि तीनों लोक काँप गए।",
+   "caps": "इतनी ज़ोर से *चिल्लाया | तीनों लोक *काँप गए",
+   "scenes": [
+    {
+     "text": "गर्जना",
+     "set": "kailash",
+     "camera": "crash",
+     "type": "bigtext"
+    },
+    {
+     "from": "teenon",
+     "set": "devlok",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Hazaar saal tak, woh dabe haathon se Shiv ki stuti gaata raha.",
+   "tts": "हज़ार साल तक, वो दबे हाथों से शिव की स्तुति गाता रहा।",
+   "caps": "*हज़ार साल | शिव की *स्तुति | *गाता रहा",
+   "scenes": [
+    {
+     "text": "हज़ार साल...",
+     "type": "timecard"
+    },
+    {
+     "from": "Shiv",
+     "who": "ravana",
+     "set": "kailash",
+     "shot": "medium",
+     "mood": "crying",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Mahadev prasann hue. Bole: tu itni zor se roya, aaj se tera naam hai... Ravan.",
+   "tts": "महादेव प्रसन्न हुए। बोले: तू इतनी ज़ोर से रोया, आज से तेरा नाम है... रावण।",
+   "caps": "महादेव *प्रसन्न हुए | तेरा *नाम | *रावण",
+   "scenes": [
+    {
+     "who": "shiva",
+     "set": "kailash",
+     "arms": "bless",
+     "grade": "gold",
+     "type": "divine"
+    },
+    {
+     "from": "Ravan",
+     "text": "रावण",
+     "sub": "जो रुलाए / जो गरजे",
+     "set": "kailash",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Aur use di ek talwaar... Chandrahaas.",
+   "tts": "और उसे दी एक तलवार... चंद्रहास।",
+   "caps": "एक *तलवार | *चंद्रहास",
+   "scenes": [
+    {
+     "kind": "sword",
+     "glintAt": "Chandrahaas",
+     "grade": "gold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Par Nandi ka shraap... ek din bandaron ki sena ban kar Lanka pahuncha.",
+   "tts": "पर नंदी का श्राप... एक दिन बंदरों की सेना बन कर लंका पहुँचा।",
+   "caps": "नंदी का *श्राप | *बंदरों की सेना | *लंका पहुँचा",
+   "scenes": [
+    {
+     "kind": "vanara",
+     "enemy": "#2a2a4a",
+     "type": "charge"
+    },
+    {
+     "from": "Lanka",
+     "set": "lankaFire",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "जब रावण ने कैलाश उठा लिया! | रावण नाम कैसे पड़ा #shorts",
+  "description": "वाल्मीकि रामायण, उत्तर कांड: पुष्पक विमान कैलाश पर रुका, रावण नंदी पर हँसा, और नंदी का श्राप: बंदर ही तेरा वंश मिटाएँगे। फिर शिव के एक अँगूठे ने... 🔱\n#Ravana #Kailash #Shiva #Ramayana #shorts",
+  "tags": [
+   "Ravana",
+   "Kailash",
+   "Shiva",
+   "Nandi",
+   "Ramayana",
+   "Uttara Kanda",
+   "shorts"
+  ]
+ }
+}

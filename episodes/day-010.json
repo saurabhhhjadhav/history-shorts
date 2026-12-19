@@ -1,0 +1,335 @@
+{
+ "day": 10,
+ "topic": "Bahirji Naik: Shivaji Maharaj's master spy",
+ "series": "Shivaji Maharaj",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "bahirji": {
+   "base": "mavla",
+   "cloth": "#e9dcc0",
+   "clothShade": "#cfc0a0",
+   "turbanColor": "#8a2a1a",
+   "turbanShade": "#5a1a10"
+  },
+  "bahirjiBeggar": {
+   "base": "mavla",
+   "cloth": "#8a7a62",
+   "clothShade": "#6a5a46",
+   "turbanColor": "#8a2a1a",
+   "turbanShade": "#5a1a10",
+   "turban": "none",
+   "hair": "#3a2a1a",
+   "beard": "full"
+  },
+  "bahirjiSadhu": {
+   "base": "mavla",
+   "cloth": "#e8803a",
+   "clothShade": "#c0601a",
+   "turbanColor": "#8a2a1a",
+   "turbanShade": "#5a1a10",
+   "turban": "jata",
+   "beard": "full",
+   "mark": "tripundra"
+  },
+  "bahirjiFakir": {
+   "base": "mavla",
+   "cloth": "#2a2a2a",
+   "clothShade": "#1a1a1a",
+   "turbanColor": "#3a5a3a",
+   "turbanShade": "#2a402a",
+   "turban": "round",
+   "beard": "full"
+  }
+ },
+ "cover": {
+  "title": "भिखारी, साधु, फ़कीर...|सब एक ही आदमी",
+  "sub": "बहिर्जी नाईक",
+  "left": "bahirjiSadhu",
+  "right": "bahirji",
+  "leftSet": "village",
+  "rightSet": "raigadWall"
+ },
+ "sources": [
+  "Maratha bakhar tradition on Bahirji Naik Jadhav; Jadunath Sarkar, Shivaji and His Times (Surat 1664 intelligence)",
+  "Note: many details of his disguises come from tradition (कहते हैं)"
+ ],
+ "lines": [
+  {
+   "text": "Ek bhikhaari. Ek saadhu. Ek fakeer. Teenon... ek hi aadmi.",
+   "tts": "एक भिखारी। एक साधु। एक फ़कीर। तीनों... एक ही आदमी।",
+   "caps": "एक *भिखारी | एक *साधु | एक *फ़कीर | एक ही *आदमी",
+   "scenes": [
+    {
+     "who": "bahirjiBeggar",
+     "set": "village",
+     "shot": "close",
+     "mood": "sad",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "saadhu",
+     "who": "bahirjiSadhu",
+     "set": "temple",
+     "shot": "close",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "fakeer",
+     "who": "bahirjiFakir",
+     "set": "mughalCourt",
+     "shot": "close",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Teenon",
+     "who": "bahirji",
+     "set": "raigadWall",
+     "shot": "eyes",
+     "mood": "sly",
+     "talk": false,
+     "camera": "pushin",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Naam tha Bahirji Naik. Shivaji Maharaj ke jasooson ka sardaar.",
+   "tts": "नाम था बहिर्जी नाईक। शिवाजी महाराज के जासूसों का सरदार।",
+   "caps": "*बहिर्जी नाईक | *जासूसों का | *सरदार",
+   "scenes": [
+    {
+     "text": "बहिर्जी नाईक",
+     "sub": "गुप्तहेर प्रमुख",
+     "set": "raigadWall",
+     "type": "bigtext"
+    },
+    {
+     "from": "Shivaji",
+     "left": "bahirji",
+     "right": "shivaji",
+     "set": "raigadWall",
+     "talker": "none",
+     "leftMood": "calm",
+     "rightMood": "calm",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Kehte hain, woh kisi bhi bhesh mein, kisi bhi bhasha mein baat kar leta tha.",
+   "tts": "कहते हैं, वो किसी भी भेस में, किसी भी भाषा में बात कर लेता था।",
+   "caps": "*कहते हैं | किसी भी *भेस में | किसी भी *भाषा में",
+   "scenes": [
+    {
+     "who": "bahirjiFakir",
+     "pace": "walk",
+     "set": "village",
+     "mood": "smile",
+     "type": "move"
+    },
+    {
+     "from": "bhasha",
+     "who": "bahirjiSadhu",
+     "pace": "walk",
+     "set": "temple",
+     "mood": "calm",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Dushman ke darbar mein, uski naak ke neeche... aur kisi ko pata nahi.",
+   "tts": "दुश्मन के दरबार में, उसकी नाक के नीचे... और किसी को पता नहीं।",
+   "caps": "दुश्मन के *दरबार में | नाक के *नीचे | किसी को *पता नहीं",
+   "scenes": [
+    {
+     "set": "mughalCourt",
+     "type": "place"
+    },
+    {
+     "from": "kisi",
+     "who": "bahirjiFakir",
+     "set": "mughalCourt",
+     "shot": "eyes",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Solah sau chausath. Surat, Mughalon ka sabse ameer bandargaah.",
+   "tts": "सोलह सौ चौंसठ। सूरत, मुग़लों का सबसे अमीर बंदरगाह।",
+   "caps": "सोलह सौ *चौंसठ | *सूरत | सबसे अमीर *बंदरगाह",
+   "scenes": [
+    {
+     "big": "१६६४",
+     "sub": "सूरत",
+     "set": "surat",
+     "type": "date"
+    },
+    {
+     "from": "ameer",
+     "set": "surat",
+     "camera": "pullout",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Hafton pehle Bahirji wahan ek vyapari ban kar ghoomte rahe.",
+   "tts": "हफ़्तों पहले बहिर्जी वहाँ एक व्यापारी बन कर घूमते रहे।",
+   "caps": "हफ़्तों *पहले | एक *व्यापारी बन कर | *घूमते रहे",
+   "scenes": [
+    {
+     "who": "bahirjiFakir",
+     "pace": "walk",
+     "set": "surat",
+     "mood": "calm",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Kaunsa seth kahan rehta hai, khazaana kahan hai, pehre kitne hain... sab likh liya.",
+   "tts": "कौनसा सेठ कहाँ रहता है, ख़ज़ाना कहाँ है, पहरे कितने हैं... सब लिख लिया।",
+   "caps": "कौनसा *सेठ | *ख़ज़ाना कहाँ | पहरे *कितने",
+   "scenes": [
+    {
+     "line1": "सेठ · ख़ज़ाना",
+     "line2": "पहरे · रास्ते",
+     "set": "surat",
+     "type": "letter"
+    },
+    {
+     "from": "sab",
+     "set": "suratNight",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aur jab Maharaj ki fauj Surat pahunchi...",
+   "tts": "और जब महाराज की फ़ौज सूरत पहुँची...",
+   "caps": "महाराज की *फ़ौज | सूरत *पहुँची",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "horse": "#f2ece0",
+     "set": "surat",
+     "camera": "handheld",
+     "shot": "wide",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Unhe pata tha, kahan jaana hai. Seedha khazaane par.",
+   "tts": "उन्हें पता था, कहाँ जाना है। सीधा ख़ज़ाने पर।",
+   "caps": "उन्हें *पता था | सीधा *ख़ज़ाने पर",
+   "scenes": [
+    {
+     "kind": "maratha",
+     "enemy": "#2f6a4a",
+     "type": "charge"
+    },
+    {
+     "from": "Seedha",
+     "text": "निशाना",
+     "set": "surat",
+     "camera": "crash",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Lal Mahal mein Shaista Khan par hamla ho, ya Agra se nikalna...",
+   "tts": "लाल महल में शाइस्ता ख़ान पर हमला हो, या आगरा से निकलना...",
+   "caps": "*लाल महल | *शाइस्ता ख़ान | *आगरा से निकलना",
+   "scenes": [
+    {
+     "set": "raigadWallNight",
+     "grade": "night",
+     "type": "place"
+    },
+    {
+     "from": "Agra",
+     "set": "mughalCourt",
+     "grade": "flashback",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Kehte hain, har bade mission ke peeche Bahirji ki aankhein thi.",
+   "tts": "कहते हैं, हर बड़े मिशन के पीछे बहिर्जी की आँखें थीं।",
+   "caps": "हर बड़े *मिशन के | *बहिर्जी की | *आँखें थीं",
+   "scenes": [
+    {
+     "who": "bahirji",
+     "set": "raigadWallNight",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Na koi tasveer bachi, na koi bada smarak.",
+   "tts": "न कोई तस्वीर बची, न कोई बड़ा स्मारक।",
+   "caps": "न कोई *तस्वीर | न कोई *स्मारक",
+   "scenes": [
+    {
+     "set": "raigadDusk",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Bas Baanur ke paas ek chhoti si samadhi... jise kahte hain Bahirji ki.",
+   "tts": "बस बाणूर के पास एक छोटी सी समाधि... जिसे कहते हैं बहिर्जी की।",
+   "caps": "एक *छोटी सी | *समाधि | *बहिर्जी की",
+   "scenes": [
+    {
+     "set": "temple",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Swarajya ki asli taaqat sirf talwaar nahi thi... aankhein aur kaan bhi the.",
+   "tts": "स्वराज्य की असली ताक़त सिर्फ़ तलवार नहीं थी... आँखें और कान भी थे।",
+   "caps": "*स्वराज्य की | सिर्फ़ *तलवार नहीं | *आँखें और कान",
+   "scenes": [
+    {
+     "who": "bahirji",
+     "set": "raigad",
+     "camera": "low",
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "भिखारी, साधु, फ़कीर... सब एक ही जासूस! | बहिर्जी नाईक #shorts",
+  "description": "शिवाजी महाराज के गुप्तहेर प्रमुख बहिर्जी नाईक: सूरत की लूट से पहले हफ़्तों की जासूसी, अनगिनत भेस। स्वराज्य की आँखें और कान। 🚩\n#BahirjiNaik #ShivajiMaharaj #Surat #MarathaHistory #shorts",
+  "tags": [
+   "Bahirji Naik",
+   "Shivaji Maharaj",
+   "Maratha spy",
+   "Surat 1664",
+   "Maratha history",
+   "shorts"
+  ]
+ }
+}

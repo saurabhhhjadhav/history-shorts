@@ -1,0 +1,324 @@
+{
+ "day": 6,
+ "topic": "Hakim Khan Sur: the Afghan who fought for Maharana Pratap",
+ "series": "Maharana Pratap",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "hakim": {
+   "base": "afzal",
+   "cloth": "#2a2a3a",
+   "clothShade": "#1a1a26",
+   "turbanColor": "#3a4a6a",
+   "turbanShade": "#2a3450",
+   "armsOpen": false
+  },
+  "mansingh": {
+   "base": "rajputWarrior",
+   "cloth": "#2f6a4a",
+   "clothShade": "#1f4a33"
+  }
+ },
+ "cover": {
+  "title": "एक अफ़ग़ान...|प्रताप के लिए लड़ा",
+  "sub": "हकीम ख़ान सूर · हल्दीघाटी",
+  "left": "akbar",
+  "right": "hakim",
+  "leftSet": "mughalCourt",
+  "rightSet": "haldighati"
+ },
+ "sources": [
+  "Battle of Haldighati, 18 June 1576: G.N. Sharma, Mewar and the Mughal Emperors",
+  "Satish Chandra, Medieval India (Hakim Khan Sur in Pratap's vanguard)"
+ ],
+ "lines": [
+  {
+   "text": "Haldighati mein ek ajeeb baat hui thi.",
+   "tts": "हल्दीघाटी में एक अजीब बात हुई थी।",
+   "caps": "*हल्दीघाटी में | एक *अजीब बात",
+   "scenes": [
+    {
+     "set": "haldighati",
+     "camera": "pushin",
+     "type": "place"
+    },
+    {
+     "from": "ajeeb",
+     "text": "उल्टा!",
+     "set": "haldighati",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Akbar ki fauj ka senapati ek Rajput tha... Raja Man Singh.",
+   "tts": "अकबर की फ़ौज का सेनापति एक राजपूत था... राजा मान सिंह।",
+   "caps": "अकबर का *सेनापति | एक *राजपूत | *मान सिंह",
+   "scenes": [
+    {
+     "who": "akbar",
+     "set": "mughalCourt",
+     "shot": "medium",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Raja",
+     "who": "mansingh",
+     "set": "haldighati",
+     "shot": "close",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aur Maharana Pratap ki fauj ke aage tha... ek Afghan. Hakim Khan Sur.",
+   "tts": "और महाराणा प्रताप की फ़ौज के आगे था... एक अफ़ग़ान। हकीम ख़ान सूर।",
+   "caps": "प्रताप की *फ़ौज | एक *अफ़ग़ान | *हकीम ख़ान सूर",
+   "scenes": [
+    {
+     "who": "hakim",
+     "set": "haldighati",
+     "kind": "rajput",
+     "count": 4,
+     "type": "reveal"
+    }
+   ]
+  },
+  {
+   "text": "Woh Sher Shah Suri ke khaandaan se tha.",
+   "tts": "वो शेरशाह सूरी के ख़ानदान से था।",
+   "caps": "*शेरशाह सूरी | के *ख़ानदान से",
+   "scenes": [
+    {
+     "who": "hakim",
+     "set": "haldighati",
+     "shot": "close",
+     "mood": "proud",
+     "talk": false,
+     "grade": "warm",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Wahi Sher Shah, jisne kabhi Akbar ke pita Humayun ko Hindustan se bhaga diya tha.",
+   "tts": "वही शेरशाह, जिसने कभी अकबर के पिता हुमायूँ को हिंदुस्तान से भगा दिया था।",
+   "caps": "अकबर के *पिता | *हुमायूँ को | *भगा दिया था",
+   "scenes": [
+    {
+     "text": "कुछ साल पहले...",
+     "type": "timecard"
+    },
+    {
+     "from": "Humayun",
+     "horse": "#2a2420",
+     "set": "haldighati",
+     "shot": "wide",
+     "grade": "flashback",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Mughal us ki dushmani bhoole nahi the. Aur Hakim Khan bhi nahi.",
+   "tts": "मुग़ल उसकी दुश्मनी भूले नहीं थे। और हकीम ख़ान भी नहीं।",
+   "caps": "मुग़ल *भूले नहीं थे | और *हकीम | ख़ान *भी नहीं",
+   "scenes": [
+    {
+     "who": "akbar",
+     "set": "mughalCourt",
+     "shot": "close",
+     "mood": "angry",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Hakim",
+     "who": "hakim",
+     "set": "haldighati",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Atharah June, pandrah sau chhihattar. Ghaati ke tang raaste par...",
+   "tts": "अठारह जून, पंद्रह सौ छिहत्तर। घाटी के तंग रास्ते पर...",
+   "caps": "*अठारह जून | पंद्रह सौ *छिहत्तर | तंग *रास्ते पर",
+   "scenes": [
+    {
+     "big": "१५७६",
+     "sub": "हल्दीघाटी",
+     "set": "haldighati",
+     "type": "date"
+    },
+    {
+     "from": "Ghaati",
+     "set": "haldighati",
+     "heartbeat": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Hakim Khan ki tukdi ne sabse pehla hamla kiya.",
+   "tts": "हकीम ख़ान की टुकड़ी ने सबसे पहला हमला किया।",
+   "caps": "हकीम ख़ान की *टुकड़ी | सबसे *पहला हमला",
+   "scenes": [
+    {
+     "kind": "rajput",
+     "enemy": "#2f6a4a",
+     "type": "charge"
+    },
+    {
+     "from": "pehla",
+     "who": "hakim",
+     "horse": "#6a3a1e",
+     "set": "haldighati",
+     "camera": "handheld",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Mughal fauj ka aage ka hissa toot kar bhaag gaya.",
+   "tts": "मुग़ल फ़ौज का आगे का हिस्सा टूट कर भाग गया।",
+   "caps": "आगे का *हिस्सा | *टूट कर | *भाग गया",
+   "scenes": [
+    {
+     "kind": "rajput",
+     "flee": true,
+     "enemy": "#2f6a4a",
+     "type": "charge"
+    },
+    {
+     "from": "bhaag",
+     "kind": "rajput",
+     "enemy": "#2f6a4a",
+     "set": "haldighati",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Mewar ke Rajputon aur ek Afghan ne... kandhe se kandha milaakar talwaar chalaayi.",
+   "tts": "मेवाड़ के राजपूतों और एक अफ़ग़ान ने... कंधे से कंधा मिलाकर तलवार चलाई।",
+   "caps": "मेवाड़ के *राजपूत | और एक *अफ़ग़ान | कंधे से *कंधा",
+   "scenes": [
+    {
+     "left": "hakim",
+     "right": "pratap",
+     "set": "haldighati",
+     "talker": "none",
+     "leftMood": "fierce",
+     "rightMood": "fierce",
+     "type": "duo"
+    },
+    {
+     "from": "talwaar",
+     "at": "talwaar",
+     "weapon": "sword",
+     "type": "clash"
+    }
+   ]
+  },
+  {
+   "text": "Hakim Khan us din Haldighati mein hi veergati ko praapt hue.",
+   "tts": "हकीम ख़ान उस दिन हल्दीघाटी में ही वीरगति को प्राप्त हुए।",
+   "caps": "उस *दिन | हल्दीघाटी में *ही | *वीरगति",
+   "scenes": [
+    {
+     "set": "haldighati",
+     "grade": "blood",
+     "letterbox": true,
+     "type": "place"
+    },
+    {
+     "from": "veergati",
+     "kind": "sword",
+     "grade": "gold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Kehte hain, unhe unki talwaar ke saath hi dafnaaya gaya. Haath mein talwaar.",
+   "tts": "कहते हैं, उन्हें उनकी तलवार के साथ ही दफ़नाया गया। हाथ में तलवार।",
+   "caps": "*कहते हैं | तलवार के *साथ ही | हाथ में *तलवार",
+   "scenes": [
+    {
+     "text": "तलवार के साथ",
+     "set": "haldighati",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Aaj bhi Haldighati ke paas, unki mazaar hai.",
+   "tts": "आज भी हल्दीघाटी के पास, उनकी मज़ार है।",
+   "caps": "आज *भी | उनकी *मज़ार है",
+   "scenes": [
+    {
+     "set": "haldighati",
+     "camera": "pullout",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Haldighati sirf Hindu aur Mughal ki ladai nahi thi.",
+   "tts": "हल्दीघाटी सिर्फ़ हिंदू और मुग़ल की लड़ाई नहीं थी।",
+   "caps": "सिर्फ़ *हिंदू और मुग़ल | की लड़ाई *नहीं थी",
+   "scenes": [
+    {
+     "who": "pratap",
+     "set": "haldighati",
+     "shot": "close",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Mughal",
+     "kind": "rajput",
+     "enemy": "#2f6a4a",
+     "set": "haldighati",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Ye ladai thi... azaadi aur ghulami ki.",
+   "tts": "ये लड़ाई थी... आज़ादी और ग़ुलामी की।",
+   "caps": "*आज़ादी | और *ग़ुलामी की",
+   "scenes": [
+    {
+     "who": "pratap",
+     "set": "haldighati",
+     "camera": "low",
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "प्रताप के लिए लड़ने वाला अफ़ग़ान! | हकीम ख़ान सूर #shorts",
+  "description": "हल्दीघाटी 1576: अकबर का सेनापति एक राजपूत, और महाराणा प्रताप की फ़ौज के आगे एक अफ़ग़ान, हकीम ख़ान सूर। कहते हैं उन्हें तलवार के साथ ही दफ़नाया गया। ⚔️\n#MaharanaPratap #Haldighati #HakimKhanSur #Mewar #shorts",
+  "tags": [
+   "Maharana Pratap",
+   "Haldighati",
+   "Hakim Khan Sur",
+   "Mewar",
+   "Rajput history",
+   "shorts"
+  ]
+ }
+}

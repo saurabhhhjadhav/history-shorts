@@ -1,0 +1,349 @@
+{
+ "day": 2,
+ "topic": "Why Ravana had ten heads (Valmiki, Uttara Kanda)",
+ "series": "Ramayana",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "brahma": {
+   "base": "bhishma",
+   "cloth": "#e8a040",
+   "clothShade": "#c07a20",
+   "heads": 4,
+   "halo": true,
+   "turban": "mukut",
+   "turbanColor": "#e2b13c",
+   "skin": "#e8b080",
+   "skinShade": "#c89060"
+  }
+ },
+ "cover": {
+  "title": "नौ बार... अपना ही सिर|आग में",
+  "sub": "रावण के दस सिर",
+  "who": "ravana",
+  "set": "tapasya"
+ },
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda, sargas 9-10 (Dashagriva's birth, penance and boon)"
+ ],
+ "lines": [
+  {
+   "text": "Ravan ne apne hi sir... ek ek karke aag mein chadha diye the. Nau baar.",
+   "tts": "रावण ने अपने ही सिर... एक एक करके आग में चढ़ा दिए थे। नौ बार।",
+   "caps": "*रावण ने | *अपने ही सिर | *आग में | *नौ बार",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "lanka",
+     "shot": "close",
+     "mood": "sly",
+     "talk": false,
+     "camera": "pushin",
+     "type": "talk"
+    },
+    {
+     "from": "aag",
+     "set": "tapasya",
+     "heartbeat": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Valmiki Ramayan kehti hai, Ravan janm se hi das sir lekar paida hua tha.",
+   "tts": "वाल्मीकि रामायण कहती है, रावण जन्म से ही दस सिर लेकर पैदा हुआ था।",
+   "caps": "*वाल्मीकि रामायण | *जन्म से | ही *दस सिर",
+   "scenes": [
+    {
+     "big": "उत्तर कांड",
+     "sub": "वाल्मीकि रामायण",
+     "set": "lanka",
+     "type": "date"
+    },
+    {
+     "from": "Ravan",
+     "who": "ravana",
+     "set": "lanka",
+     "shot": "wide",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Isiliye uska naam pada... Dashagriv.",
+   "tts": "इसीलिए उसका नाम पड़ा... दशग्रीव।",
+   "caps": "उसका *नाम पड़ा | *दशग्रीव",
+   "scenes": [
+    {
+     "text": "दशग्रीव",
+     "sub": "दस गर्दनों वाला",
+     "set": "lanka",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Par use chahiye tha... amar hone ka vardaan.",
+   "tts": "पर उसे चाहिए था... अमर होने का वरदान।",
+   "caps": "उसे *चाहिए था | *अमर होने का | *वरदान",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "lanka",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "amar",
+     "set": "devlok",
+     "camera": "tiltup",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Toh woh jungle gaya, aur Brahma ki tapasya shuru ki.",
+   "tts": "तो वो जंगल गया, और ब्रह्मा की तपस्या शुरू की।",
+   "caps": "वो *जंगल गया | ब्रह्मा की *तपस्या",
+   "scenes": [
+    {
+     "set": "nightForest",
+     "type": "place"
+    },
+    {
+     "from": "Brahma",
+     "set": "tapasya",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Hazaar saal beete... Brahma nahi aaye.",
+   "tts": "हज़ार साल बीते... ब्रह्मा नहीं आए।",
+   "caps": "*हज़ार साल बीते | ब्रह्मा *नहीं आए",
+   "scenes": [
+    {
+     "text": "हज़ार साल बाद...",
+     "type": "timecard"
+    },
+    {
+     "from": "Brahma",
+     "who": "ravana",
+     "set": "tapasya",
+     "shot": "close",
+     "mood": "angry",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Tab Ravan ne talwaar uthayi... aur apna ek sir kaatkar aag mein chadha diya.",
+   "tts": "तब रावण ने तलवार उठाई... और अपना एक सिर काटकर आग में चढ़ा दिया।",
+   "caps": "रावण ने *तलवार उठाई | अपना एक *सिर | आग में *चढ़ा दिया",
+   "scenes": [
+    {
+     "kind": "sword",
+     "glintAt": "talwaar",
+     "type": "prop"
+    },
+    {
+     "from": "aag",
+     "set": "tapasya",
+     "grade": "blood",
+     "camera": "crash",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Har hazaar saal par... ek aur sir.",
+   "tts": "हर हज़ार साल पर... एक और सिर।",
+   "caps": "हर *हज़ार साल | एक और *सिर",
+   "scenes": [
+    {
+     "text": "फिर हज़ार साल...",
+     "type": "timecard"
+    },
+    {
+     "from": "ek",
+     "set": "tapasya",
+     "heartbeat": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Ek, do, teen... aath, nau.",
+   "tts": "एक, दो, तीन... आठ, नौ।",
+   "caps": "*एक, दो, तीन | आठ, *नौ",
+   "scenes": [
+    {
+     "text": "९",
+     "set": "tapasya",
+     "letterbox": true,
+     "heartbeat": true,
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Aakhri sir bacha tha. Jaise hi talwaar uthi...",
+   "tts": "आख़िरी सिर बचा था। जैसे ही तलवार उठी...",
+   "caps": "*आख़िरी सिर | जैसे ही *तलवार उठी",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "tapasya",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    },
+    {
+     "from": "talwaar",
+     "kind": "sword",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Brahma prakat hue. Aur saare sir wapas laut aaye.",
+   "tts": "ब्रह्मा प्रकट हुए। और सारे सिर वापस लौट आए।",
+   "caps": "ब्रह्मा *प्रकट हुए | सारे सिर *वापस",
+   "scenes": [
+    {
+     "who": "brahma",
+     "set": "tapasya",
+     "arms": "bless",
+     "grade": "gold",
+     "type": "divine"
+    },
+    {
+     "from": "saare",
+     "who": "ravana",
+     "set": "lanka",
+     "mood": "proud",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  },
+  {
+   "text": "Ravan ne maanga: devta, danav, naag, yaksh... koi mujhe na maar sake.",
+   "tts": "रावण ने माँगा: देवता, दानव, नाग, यक्ष... कोई मुझे न मार सके।",
+   "caps": "*देवता, दानव | *नाग, यक्ष | कोई *मुझे | *न मार सके",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "tapasya",
+     "shot": "medium",
+     "mood": "proud",
+     "type": "talk"
+    },
+    {
+     "from": "koi",
+     "who": "brahma",
+     "set": "devlok",
+     "arms": "bless",
+     "type": "divine"
+    }
+   ]
+  },
+  {
+   "text": "Insaanon ka naam usne liya hi nahi. Unhe woh tinke jaisa samajhta tha.",
+   "tts": "इंसानों का नाम उसने लिया ही नहीं। उन्हें वो तिनके जैसा समझता था।",
+   "caps": "*इंसानों का नाम | लिया ही *नहीं | *तिनके जैसा",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "lanka",
+     "shot": "close",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "tinke",
+     "text": "तिनका",
+     "set": "lanka",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Aur phir... ek insaan aaya. Dhanush lekar.",
+   "tts": "और फिर... एक इंसान आया। धनुष लेकर।",
+   "caps": "और *फिर | एक *इंसान आया | *धनुष लेकर",
+   "scenes": [
+    {
+     "who": "ram",
+     "set": "ocean",
+     "mood": "determined",
+     "flag": false,
+     "camera": "low",
+     "type": "hero"
+    },
+    {
+     "from": "Dhanush",
+     "kind": "bow",
+     "grade": "gold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Saath mein... bandaron ki sena.",
+   "tts": "साथ में... बंदरों की सेना।",
+   "caps": "साथ *में... | *बंदरों की सेना",
+   "scenes": [
+    {
+     "kind": "vanara",
+     "enemy": "#2a2a4a",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Kehte hain, das sir uske das ahankaar the... aur har ahankaar ka ant hota hai.",
+   "tts": "कहते हैं, दस सिर उसके दस अहंकार थे... और हर अहंकार का अंत होता है।",
+   "caps": "*कहते हैं | दस *अहंकार | हर अहंकार का *अंत",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "lankaFire",
+     "shot": "wide",
+     "mood": "shocked",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "har",
+     "text": "अहंकार",
+     "sub": "का अंत",
+     "set": "lankaFire",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "रावण ने नौ बार अपना ही सिर काटा था... | वाल्मीकि रामायण #shorts",
+  "description": "रावण के दस सिर क्यों थे? वाल्मीकि रामायण (उत्तर कांड) की वो कहानी जो कम लोग जानते हैं: ब्रह्मा की तपस्या, नौ सिर, और वो वरदान जिसमें इंसान का नाम ही नहीं था। 🔥\n#Ravana #Ramayana #ValmikiRamayana #Ram #shorts",
+  "tags": [
+   "Ravana",
+   "Ramayana",
+   "Valmiki Ramayana",
+   "Ravana ten heads",
+   "Ram",
+   "shorts"
+  ]
+ }
+}

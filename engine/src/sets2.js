@@ -144,6 +144,9 @@ function setByName(name, t, o = {}) {
     case 'cliff': return cliffSet(t, 'night'); case 'cliffDawn': return cliffSet(t, 'dawn'); case 'cliffTop': return cliffTopSet(t, o.mood || 'night');
     case 'devlok': return devlok(t); case 'nightForest': return nightForest(t); case 'temple': return temple(t);
     case 'mughalCourt': return mughalCourtSet(t);
+    case 'tapasya': return tapasyaSet(t, o.mood || 'night'); case 'chamkaur': return chamkaurSet(t, o.mood || 'dusk'); case 'chamkaurNight': return chamkaurSet(t, 'night');
+    case 'surat': return suratSet(t, o.mood || 'day'); case 'suratNight': return suratSet(t, 'night');
+    case 'thandaBurj': return thandaBurjSet(t); case 'gurdwara': return gurdwaraSet(t, o.mood || 'dawn'); case 'tailPath': return tailPathSet(t, o.mood || 'day');
     default: {
       const m = String(name).match(/^(sinhagad|pratapgad|shivneri|torna|chittor|ghatRain|ghat|panchavati|ayodhya)(Dawn|Dusk|Night|Day)?$/);
       if (m) { const mood = m[2] ? m[2].toLowerCase() : (o.mood || (m[1] === 'chittor' || m[1].startsWith('ghat') || m[1] === 'panchavati' || m[1] === 'ayodhya' ? 'day' : 'dawn'));
@@ -155,7 +158,7 @@ function setByName(name, t, o = {}) {
     }
   }
 }
-const SET_NAMES = ['forest', 'shamiana', 'darbar', 'army', 'fortDusk', 'fortDawn', 'fortNight', 'palace', 'palaceNight', 'lanka', 'lankaFire', 'kurukshetra', 'kailash', 'haldighati', 'ocean', 'devlok', 'nightForest', 'temple', 'cliff', 'cliffDawn', 'cliffTop', 'raigad', 'raigadDawn', 'raigadDusk', 'raigadNight', 'mahaDarwaja', 'mahaDarwajaNight', 'village', 'villageDusk', 'villageNight', 'raigadWall', 'raigadWallNight', 'raigadWallDawn', 'mughalCourt', 'sinhagad', 'sinhagadDawn', 'sinhagadDusk', 'sinhagadNight', 'sinhagadDay', 'pratapgad', 'pratapgadDawn', 'pratapgadDusk', 'pratapgadNight', 'pratapgadDay', 'shivneri', 'shivneriDawn', 'shivneriDusk', 'shivneriNight', 'shivneriDay', 'torna', 'tornaDawn', 'tornaDusk', 'tornaNight', 'tornaDay', 'chittor', 'chittorDawn', 'chittorDusk', 'chittorNight', 'chittorDay', 'ghat', 'ghatDawn', 'ghatDusk', 'ghatNight', 'ghatDay', 'ghatRain', 'ghatRainDawn', 'ghatRainDusk', 'ghatRainNight', 'ghatRainDay', 'panchavati', 'panchavatiDawn', 'panchavatiDusk', 'panchavatiNight', 'panchavatiDay', 'ayodhya', 'ayodhyaDawn', 'ayodhyaDusk', 'ayodhyaNight', 'ayodhyaDay'];
+const SET_NAMES = ['forest', 'shamiana', 'darbar', 'army', 'fortDusk', 'fortDawn', 'fortNight', 'palace', 'palaceNight', 'lanka', 'lankaFire', 'kurukshetra', 'kailash', 'haldighati', 'ocean', 'devlok', 'nightForest', 'temple', 'cliff', 'cliffDawn', 'cliffTop', 'raigad', 'raigadDawn', 'raigadDusk', 'raigadNight', 'mahaDarwaja', 'mahaDarwajaNight', 'village', 'villageDusk', 'villageNight', 'raigadWall', 'raigadWallNight', 'raigadWallDawn', 'mughalCourt', 'tapasya', 'chamkaur', 'chamkaurNight', 'thandaBurj', 'gurdwara', 'tailPath', 'surat', 'suratNight', 'sinhagad', 'sinhagadDawn', 'sinhagadDusk', 'sinhagadNight', 'sinhagadDay', 'pratapgad', 'pratapgadDawn', 'pratapgadDusk', 'pratapgadNight', 'pratapgadDay', 'shivneri', 'shivneriDawn', 'shivneriDusk', 'shivneriNight', 'shivneriDay', 'torna', 'tornaDawn', 'tornaDusk', 'tornaNight', 'tornaDay', 'chittor', 'chittorDawn', 'chittorDusk', 'chittorNight', 'chittorDay', 'ghat', 'ghatDawn', 'ghatDusk', 'ghatNight', 'ghatDay', 'ghatRain', 'ghatRainDawn', 'ghatRainDusk', 'ghatRainNight', 'ghatRainDay', 'panchavati', 'panchavatiDawn', 'panchavatiDusk', 'panchavatiNight', 'panchavatiDay', 'ayodhya', 'ayodhyaDawn', 'ayodhyaDusk', 'ayodhyaNight', 'ayodhyaDay'];
 
 // ---------- STORY MAP (parchment India, places by name, animated route) ----------
 const PLACES = {

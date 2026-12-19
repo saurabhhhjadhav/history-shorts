@@ -1,0 +1,371 @@
+{
+ "day": 7,
+ "topic": "Veer Bal Diwas: the younger Sahibzade at Sirhind",
+ "series": "Sikh history",
+ "event": "Veer Bal Diwas 2026",
+ "niche": false,
+ "cast": {
+  "zorawar": {
+   "mark": null,
+   "tilak": false,
+   "earring": false,
+   "base": "mavla",
+   "beard": null,
+   "moustache": false,
+   "turban": "round",
+   "turbanColor": "#ff8a1e",
+   "turbanShade": "#c8601a",
+   "cloth": "#2f3e8a",
+   "clothShade": "#1f2a6a"
+  },
+  "fateh": {
+   "mark": null,
+   "tilak": false,
+   "earring": false,
+   "base": "mavla",
+   "beard": null,
+   "moustache": false,
+   "turban": "round",
+   "turbanColor": "#2f3e8a",
+   "turbanShade": "#1f2a6a",
+   "cloth": "#ff8a1e",
+   "clothShade": "#c8601a"
+  },
+  "mataGujri": {
+   "mark": null,
+   "base": "jijabai",
+   "cloth": "#f2ede0",
+   "clothShade": "#d8ceb8",
+   "veil": "#f8f4ec",
+   "hair": "#d8d4cc"
+  },
+  "wazirKhan": {
+   "base": "afzal",
+   "cloth": "#5a1f2a",
+   "clothShade": "#3c121b"
+  }
+ },
+ "cover": {
+  "title": "7 और 9 साल...|पर झुके नहीं",
+  "sub": "वीर बाल दिवस · सरहिंद",
+  "left": "wazirKhan",
+  "right": "zorawar",
+  "leftSet": "mughalCourt",
+  "rightSet": "thandaBurj"
+ },
+ "sources": [
+  "Government of India, Veer Baal Diwas background note (26 December)",
+  "Sikh tradition; Hari Ram Gupta, History of the Sikhs vol. 1 (Sirhind, December 1704)"
+ ],
+ "lines": [
+  {
+   "text": "Saat aur nau saal ke do bachche... jinhe ek deewar bhi jhuka na saki.",
+   "tts": "सात और नौ साल के दो बच्चे... जिन्हें एक दीवार भी झुका न सकी।",
+   "caps": "सात और *नौ साल | दो *बच्चे | *दीवार भी | *झुका न सकी",
+   "scenes": [
+    {
+     "left": "fateh",
+     "right": "zorawar",
+     "set": "thandaBurj",
+     "talker": "none",
+     "leftMood": "proud",
+     "rightMood": "proud",
+     "camera": "pushin",
+     "type": "duo"
+    },
+    {
+     "from": "deewar",
+     "text": "दीवार",
+     "set": "thandaBurj",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Sarsa nadi par Guru Gobind Singh ji ka parivar bichhad gaya.",
+   "tts": "सरसा नदी पर गुरु गोबिंद सिंह जी का परिवार बिछड़ गया।",
+   "caps": "*सरसा नदी | गुरु जी का *परिवार | *बिछड़ गया",
+   "scenes": [
+    {
+     "set": "ghatRain",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "parivar",
+     "who": "mataGujri",
+     "pace": "walk",
+     "set": "ghatRain",
+     "mood": "scared",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Chhote Sahibzade, Zorawar Singh aur Fateh Singh, apni daadi Mata Gujri ke saath the.",
+   "tts": "छोटे साहिबज़ादे, ज़ोरावर सिंह और फ़तेह सिंह, अपनी दादी माता गुजरी के साथ थे।",
+   "caps": "*ज़ोरावर सिंह | *फ़तेह सिंह | दादी *माता गुजरी",
+   "scenes": [
+    {
+     "left": "zorawar",
+     "right": "fateh",
+     "set": "village",
+     "talker": "none",
+     "leftMood": "calm",
+     "rightMood": "smile",
+     "type": "duo"
+    },
+    {
+     "from": "Mata",
+     "who": "mataGujri",
+     "pace": "walk",
+     "set": "village",
+     "mood": "calm",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Ek purane naukar ne lalach mein unhe pakadwa diya.",
+   "tts": "एक पुराने नौकर ने लालच में उन्हें पकड़वा दिया।",
+   "caps": "पुराने *नौकर ने | *लालच में | *पकड़वा दिया",
+   "scenes": [
+    {
+     "text": "लालच",
+     "set": "villageNight",
+     "camera": "dutch",
+     "type": "bigtext"
+    },
+    {
+     "from": "pakadwa",
+     "kind": "chains",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Unhe Sirhind ke Thande Burj mein rakha gaya. December ki thandi raat. Na kambal, na aag.",
+   "tts": "उन्हें सरहिंद के ठंडे बुर्ज में रखा गया। दिसंबर की ठंडी रात। न कंबल, न आग।",
+   "caps": "सरहिंद का *ठंडा बुर्ज | दिसंबर की *ठंडी रात | न *कंबल, न आग",
+   "scenes": [
+    {
+     "set": "thandaBurj",
+     "camera": "tiltup",
+     "type": "place"
+    },
+    {
+     "from": "December",
+     "who": "mataGujri",
+     "set": "thandaBurj",
+     "shot": "close",
+     "mood": "worried",
+     "talk": false,
+     "grade": "cold",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Daadi ne unhe gale lagaaya, aur Guru ki kahaaniyan sunaayin.",
+   "tts": "दादी ने उन्हें गले लगाया, और गुरु की कहानियाँ सुनाईं।",
+   "caps": "दादी ने *गले लगाया | गुरु की *कहानियाँ",
+   "scenes": [
+    {
+     "who": "mataGujri",
+     "set": "thandaBurj",
+     "shot": "medium",
+     "mood": "smile",
+     "grade": "warm",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Subah unhe Nawab Wazir Khan ke darbar mein laaya gaya.",
+   "tts": "सुबह उन्हें नवाब वज़ीर ख़ान के दरबार में लाया गया।",
+   "caps": "नवाब *वज़ीर ख़ान | के *दरबार में",
+   "scenes": [
+    {
+     "set": "mughalCourt",
+     "type": "place"
+    },
+    {
+     "from": "Nawab",
+     "who": "wazirKhan",
+     "set": "mughalCourt",
+     "shot": "medium",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Laalach diya gaya. Daulat, aaraam... bas dharm badal lo.",
+   "tts": "लालच दिया गया। दौलत, आराम... बस धर्म बदल लो।",
+   "caps": "*लालच दिया | *दौलत, आराम | बस *धर्म बदल लो",
+   "scenes": [
+    {
+     "giver": "wazirKhan",
+     "receiver": "zorawar",
+     "set": "mughalCourt",
+     "item": "#e2b13c",
+     "at": "Daulat",
+     "type": "gift"
+    },
+    {
+     "from": "dharm",
+     "text": "धर्म बदलो?",
+     "set": "mughalCourt",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Nanhe Sahibzadon ne ek hi jawaab diya... Jo Bole So Nihal!",
+   "tts": "नन्हे साहिबज़ादों ने एक ही जवाब दिया... जो बोले सो निहाल!",
+   "caps": "एक ही *जवाब | जो बोले *सो निहाल!",
+   "scenes": [
+    {
+     "who": "zorawar",
+     "set": "mughalCourt",
+     "shot": "close",
+     "mood": "proud",
+     "type": "talk"
+    },
+    {
+     "from": "Jo",
+     "text": "जो बोले",
+     "sub": "सो निहाल!",
+     "set": "mughalCourt",
+     "grade": "gold",
+     "camera": "crash",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Gusse mein faisla sunaaya gaya... unhe zinda deewar mein chunwa do.",
+   "tts": "ग़ुस्से में फ़ैसला सुनाया गया... उन्हें ज़िंदा दीवार में चुनवा दो।",
+   "caps": "ग़ुस्से में *फ़ैसला | ज़िंदा *दीवार में | *चुनवा दो",
+   "scenes": [
+    {
+     "who": "wazirKhan",
+     "set": "mughalCourt",
+     "shot": "eyes",
+     "mood": "angry",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    },
+    {
+     "from": "zinda",
+     "set": "thandaBurj",
+     "heartbeat": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Eent par eent rakhi jaane lagi. Par chehron par darr nahi tha.",
+   "tts": "ईंट पर ईंट रखी जाने लगी। पर चेहरों पर डर नहीं था।",
+   "caps": "ईंट पर *ईंट | चेहरों पर *डर नहीं",
+   "scenes": [
+    {
+     "left": "zorawar",
+     "right": "fateh",
+     "set": "thandaBurj",
+     "mood": "proud",
+     "at": "Eent",
+     "heartbeat": true,
+     "type": "wall"
+    }
+   ]
+  },
+  {
+   "text": "Unhone Japji Sahib ka paath kiya... aur wahi rahe, jo the. Sikh.",
+   "tts": "उन्होंने जपजी साहिब का पाठ किया... और वही रहे, जो थे। सिख।",
+   "caps": "*जपजी साहिब | वही *रहे | *सिख",
+   "scenes": [
+    {
+     "who": "fateh",
+     "set": "thandaBurj",
+     "shot": "close",
+     "mood": "calm",
+     "talk": false,
+     "grade": "gold",
+     "type": "talk"
+    },
+    {
+     "from": "Sikh",
+     "text": "सिख",
+     "set": "thandaBurj",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Mata Gujri ji ne bhi usi Thande Burj mein praan tyaag diye.",
+   "tts": "माता गुजरी जी ने भी उसी ठंडे बुर्ज में प्राण त्याग दिए।",
+   "caps": "माता *गुजरी जी | उसी *ठंडे बुर्ज | प्राण *त्याग दिए",
+   "scenes": [
+    {
+     "set": "thandaBurj",
+     "grade": "cold",
+     "letterbox": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aaj wahan Gurdwara Fatehgarh Sahib hai.",
+   "tts": "आज वहाँ गुरुद्वारा फ़तेहगढ़ साहिब है।",
+   "caps": "आज *वहाँ | *फ़तेहगढ़ साहिब",
+   "scenes": [
+    {
+     "set": "gurdwara",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aur chhabbees December... Veer Bal Diwas. Kyunki veerta umar nahi dekhti.",
+   "tts": "और छब्बीस दिसंबर... वीर बाल दिवस। क्योंकि वीरता उम्र नहीं देखती।",
+   "caps": "*छब्बीस दिसंबर | *वीर बाल दिवस | वीरता *उम्र नहीं देखती",
+   "scenes": [
+    {
+     "big": "वीर बाल दिवस",
+     "sub": "२६ दिसंबर",
+     "set": "gurdwara",
+     "type": "date"
+    },
+    {
+     "from": "Kyunki",
+     "who": "zorawar",
+     "set": "gurdwara",
+     "mood": "proud",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "7 और 9 साल के बच्चे, जो दीवार में भी नहीं झुके | वीर बाल दिवस #shorts",
+  "description": "छोटे साहिबज़ादे बाबा ज़ोरावर सिंह जी और बाबा फ़तेह सिंह जी: सरहिंद का ठंडा बुर्ज, वज़ीर ख़ान का दरबार, और वो जवाब जो इतिहास बन गया। 26 दिसंबर, वीर बाल दिवस। 🙏\n#VeerBalDiwas #Sahibzade #FatehgarhSahib #SikhHistory #shorts",
+  "tags": [
+   "Veer Bal Diwas",
+   "Sahibzade",
+   "Zorawar Singh",
+   "Fateh Singh",
+   "Mata Gujri",
+   "Fatehgarh Sahib",
+   "shorts"
+  ]
+ }
+}
