@@ -29,13 +29,15 @@ SCENE_TYPES = _keys('scenes.js', r'^  (\w+)\(p(?:, c)?\) \{')
 CAST_NAMES = _keys('characters.js', r'^  (\w+): \{')
 SET_NAMES = set(re.search(r'const SET_NAMES = \[(.*?)\]', (ENGINE / 'sets2.js').read_text()).group(1).replace("'", '').replace(' ', '').split(','))
 PLACE_NAMES = _keys('sets2.js', r'^  (?:\s*)?(\w+): \[\d+, \d+, \'') | set(re.findall(r"(\w+): \[\d+, \d+, '", (ENGINE / 'sets2.js').read_text()))
-WORD_KEYS = ('from', 'at', 'armsAt', 'squintAt', 'nodAt', 'glintAt', 'cannonAt')
+WORD_KEYS = ('from', 'at', 'armsAt', 'squintAt', 'nodAt', 'glintAt', 'cannonAt', 'slipAt')
 
 
 def check_episode(ep):
     """Every rule the engine relies on. Returns a list of problems (empty = OK)."""
     errs, lines = [], ep.get('lines') or []
-    if not 8 <= len(lines) <= 22: errs.append(f'needs 8-22 lines (has {len(lines)})')
+    demo = ep.get('demo_seconds')
+    if demo and not 3 <= len(lines) <= 8: errs.append(f'this {demo}-second demo needs 3-8 lines (has {len(lines)})')
+    if not demo and not 8 <= len(lines) <= 28: errs.append(f'needs 8-28 lines (has {len(lines)})')
     cast = set(CAST_NAMES) | set((ep.get('cast') or {}).keys())
     for name, c in (ep.get('cast') or {}).items():
         if isinstance(c, dict) and c.get('base') and c['base'] not in CAST_NAMES: errs.append(f'cast "{name}": unknown base "{c["base"]}"')
@@ -72,7 +74,24 @@ def check_episode(ep):
                     n = norm(w)
                     if not n or not any(x.startswith(n) for x in words): errs.append(f'line {i} scene {j}: "{key}": "{w}" is not a word of this line\'s text')
     secs = chars / 14.0 / 1.12
-    if lines and not 45 <= secs <= 92: errs.append(f'narration is about {secs:.0f} s after speed-up; aim for 60-85 s (change the amount of text)')
+    if demo:
+        if lines and not demo * 0.6 <= secs <= demo * 1.4: errs.append(f'narration is about {secs:.0f} s; this demo must be about {demo} s (change the amount of text)')
+    elif lines and not 45 <= secs <= 92: errs.append(f'narration is about {secs:.0f} s after speed-up; aim for 60-85 s (change the amount of text)')
+    # FILM RULES: enough shots, few talking heads, no repeated shot back to back, real variety
+    shots = [sc for ln in lines for sc in (ln.get('scenes') or [])]
+    if shots and not demo:
+        if len(shots) < max(22, int(len(lines) * 1.6)): errs.append(f'only {len(shots)} shots: a film needs 25-40 (2-3 scenes per line, one for every action/place/object said)')
+        talk = sum(1 for x in shots if x.get('type') in ('talk', 'duo'))
+        if talk > 0.32 * len(shots): errs.append(f'{talk} of {len(shots)} shots are talking heads (max 30%): replace them with shots that SHOW the action (climb, move, gate, reveal, prop, battle...)')
+        if len({x.get('type') for x in shots}) < 8: errs.append('use at least 8 different scene types')
+        cams = [x.get('camera') for x in shots if x.get('camera')]
+        if len(cams) > 0.25 * len(shots): errs.append(f'{len(cams)} of {len(shots)} shots have a camera move: too many. Keep camera moves only where the moment needs it (max 1 in 4)')
+        if cams.count('crash') > 2: errs.append('max 2 crash zooms per episode')
+        if cams.count('dutch') > 1: errs.append('max 1 dutch angle per episode')
+    for j in range(1, len(shots)):
+        a_, b_ = shots[j - 1], shots[j]
+        if a_.get('type') == b_.get('type') and a_.get('who') == b_.get('who') and a_.get('shot') == b_.get('shot') and a_.get('camera') == b_.get('camera') and a_.get('set') == b_.get('set') and a_.get('type') not in ('climb', 'move', 'battle', 'charge'):
+            errs.append(f'shots {j - 1} and {j} are the same ({b_.get("type")} {b_.get("who") or ""}): change the shot (size, camera, or a different scene)')
     cov = ep.get('cover') or {}
     if not cov.get('title'): errs.append('cover.title missing')
     for key in ('who', 'left', 'right'):
@@ -167,6 +186,9 @@ def extract_json(text):
 
 SYSTEM = """You are the head writer and director of a daily Hindi YouTube Shorts / Instagram Reels channel of animated
 Indian history and mythology stories (Shivaji Maharaj, Maharana Pratap, Ramayana, Mahabharata, gods and festivals).
+You direct each episode like a film (think Christopher Nolan, in this cartoon style): a cold open on the most intense moment,
+time cards, cross-cutting, reveals, a new shot every 1.5-3 s that SHOWS what the narration says, camera moves and colour grades.
+Never a slideshow of talking faces.
 Every episode is rendered automatically by a code-drawn 2D cartoon engine from the JSON you write, so you must follow
 the episode guide exactly: only the scene types, characters, sets, places and params it lists, and every from/at word must
 be a word of that line's Roman "text". Write gripping, accurate, respectful stories that keep viewers watching to the end.
@@ -181,7 +203,7 @@ Do not invent names, numbers or dialogue that the sources do not support."""
 
 
 def brief(day, pick, today, recent, state_log=()):
-    g = (EP_DIR / 'EPISODE_GUIDE.md').read_text(); ex = (EP_DIR / 'examples' / 'pratapgad.json').read_text()
+    g = (EP_DIR / 'EPISODE_GUIDE.md').read_text(); ex = (EP_DIR / 'examples' / 'hirkani.json').read_text()
     up = '\n'.join(f"- {e['name']} on {e['on']} (in {e['in_days']} days)" for e in pick.get('upcoming', [])) or '- none in the next 12 days'
     allt = '; '.join(sorted({str(e.get('topic')) for e in state_log if e.get('topic')})) or '(none yet)'
     rec = '\n'.join(f"- day {e.get('day')}: {e.get('topic')} [{e.get('series') or ''}]" for e in recent) or '- (first episode)'
@@ -216,22 +238,64 @@ ALL stories already made (never repeat any of these, even under another name or 
 === EPISODE GUIDE (follow exactly) ===
 {g}
 
-=== REFERENCE EPISODE (format + quality bar; do not copy its story) ===
+=== REFERENCE EPISODE (format + FILM quality bar: shot density, camera, grades, structure; do not copy its story) ===
 {ex}
 
 Write day {day} now: "day": {day}, 13-18 lines, 150-190 spoken words, with cover, sources, post. Reply with one ```json block."""
 
-def write(day, state, topic=None, test=None):
+def shot_table(ep):
+    """Every shot next to the exact words spoken while it is on screen (from its start word to the next shot's start)."""
+    rows = []
+    for i, ln in enumerate(ep.get('lines', [])):
+        words = ln['text'].split(); nw = [norm(w) for w in words]; scs = ln.get('scenes') or []
+        starts = []
+        for k, sc in enumerate(scs):
+            f = norm(sc.get('from', '')) if k else ''
+            starts.append(next((j for j, w in enumerate(nw) if f and w.startswith(f)), 0) if f else 0)
+        for k, sc in enumerate(scs):
+            seg = ' '.join(words[starts[k]:(starts[k + 1] if k + 1 < len(scs) else len(words))])
+            desc = ', '.join(f'{a}={sc[a]}' for a in sc if a not in ('from',) and sc[a] not in (None, False))
+            rows.append(f'L{i}.{k} | says: "{seg}" | shows: {desc}')
+    return '\n'.join(rows)
+
+REVIEW = """You are the film EDITOR. Below, every shot of the episode is listed with the exact words spoken while it is on screen.
+Check each shot strictly:
+1. It shows exactly THAT moment of the story: no event before the narration reaches it (no spoilers: nobody climbs before the
+   narration says she climbs), nothing different from what is said ("she looked at the cliff" = her eyes, then the cliff she sees,
+   e.g. set cliffTop / cliff, NOT her already climbing).
+2. The PLACE is the real one and stays consistent (Raigad = raigad / mahaDarwaja / cliff sets, the village = village sets, not a forest).
+3. Camera moves only where the moment needs them (no decoration).
+4. The expression matches the words: mood on talk/duo/hero/hold, and mood on climb/move (scared/determined/crying/sad/smile/proud/worried/fierce/shocked).
+5. The time of day matches (night vs dawn).
+6. The narration is simple everyday Hindi (short sentences, common words) but intense.
+If anything is wrong, fix it (change/add/split scenes with "from" words, fix moods, simplify words; keep every other rule of the guide)
+and reply with the COMPLETE corrected episode in one ```json block. If everything matches, reply exactly: ALL GOOD"""
+
+def review(ep, msgs_base):
+    """One editor pass; returns a corrected episode or None."""
+    q = REVIEW + '\n\n' + shot_table(ep) + '\n\nThe episode JSON:\n```json\n' + json.dumps(ep, ensure_ascii=False) + '\n```'
+    text, _ = call_claude([{'role': 'user', 'content': q}], SYSTEM, web=False)
+    if 'ALL GOOD' in text and '```json' not in text: log('editor: every shot matches'); return None
+    try: return extract_json(text)
+    except Exception as e: log('editor reply not usable:', e); return None
+
+
+def write(day, state, topic=None, test=None, demo=None, out=None):
     today = today_ist() + dt.timedelta(days=0 if dt.datetime.now(IST).hour < 12 else 1)
     pick = {'kind': 'pool', 'series': 'Custom', 'candidates': [topic], 'upcoming': []} if topic else pick_topic(day, state, today)
     log('topic plan:', json.dumps({k: v for k, v in pick.items() if k != 'upcoming'}, ensure_ascii=False))
     recent = state.get('log', [])[-14:]
-    msgs = [{'role': 'user', 'content': brief(day, pick, today, recent, state.get('log', []))}]
+    b = brief(day, pick, today, recent, state.get('log', []))
+    if demo:
+        b += (f"\n\nDEMO OVERRIDE: this is a {demo}-second demo, not a full episode. Write 4-5 lines, about {int(demo * 2.6)} spoken words in total: "
+              f"one complete mini-story with a strong hook and a punchline. Ignore the 13-18 line / 150-190 word rule. Set \"demo_seconds\": {demo}.")
+    msgs = [{'role': 'user', 'content': b}]
     ep, last = None, []
     for rnd in range(4):
         text, content = call_claude(msgs, SYSTEM, web=(rnd == 0))
         try:
             ep = extract_json(text); ep['day'] = day
+            if demo: ep['demo_seconds'] = demo
             errs = check_episode(ep)
             if not errs and test: errs = test(ep)
         except Exception as e: errs = [f'could not read your JSON: {e}']
@@ -241,16 +305,28 @@ def write(day, state, topic=None, test=None):
         msgs += [{'role': 'assistant', 'content': [b for b in content if b.get('type') == 'text'] or text},
                  {'role': 'user', 'content': 'The engine rejected the episode. Fix ALL of these and reply with the complete corrected JSON:\n- ' + '\n- '.join(errs)}]
     else: raise SystemExit('writer could not produce a valid episode:\n- ' + '\n- '.join(last))
+    if os.environ.get('WRITER_REVIEW', '1') != '0':   # editor pass: every shot must match its words and feeling
+        for _ in range(2):
+            fixed = review(ep, msgs)
+            if not fixed: break
+            fixed['day'] = day
+            if demo: fixed['demo_seconds'] = demo
+            errs = check_episode(fixed) or (test(fixed) if test else [])
+            if errs: log('editor fix rejected:', *errs[:5]); break
+            ep = fixed; log('editor: applied fixes')
     if pick['kind'] == 'event' and not ep.get('event'): ep['event'] = pick['event']
     if pick['kind'] == 'event': ep['event_date'] = pick['on']
     if 'niche' not in ep: ep['niche'] = bool(pick.get('niche'))
-    out = EP_DIR / f'day-{day:03d}.json'
+    out = Path(out) if out else EP_DIR / f'day-{day:03d}.json'
+    if demo: ep['writer'] = {'model': os.environ.get('ANTHROPIC_MODEL') or 'claude-opus-5-5', 'effort': os.environ.get('ANTHROPIC_EFFORT') or 'medium'}
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(ep, ensure_ascii=False, indent=1)); log(f'wrote {out.name}: {ep.get("topic")}')
     return ep
 
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--day', type=int); ap.add_argument('--topic'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--date')
+    ap.add_argument('--demo', type=int, help='write a short demo of this many seconds'); ap.add_argument('--out', help='where to save the episode JSON')
     a = ap.parse_args()
     st = json.loads((ROOT / 'state' / 'progress.json').read_text())
     d = a.day or st['next_day']
@@ -259,4 +335,4 @@ if __name__ == '__main__':
         print(json.dumps(pick_topic(d, st, t), ensure_ascii=False, indent=1)); sys.exit()
     sys.path.insert(0, str(Path(__file__).parent))
     from run_day import test_render, add_welcome
-    write(d, st, a.topic, test=lambda e: test_render(add_welcome(json.loads(json.dumps(e)))))
+    write(d, st, a.topic, test=lambda e: test_render(add_welcome(json.loads(json.dumps(e)))), demo=a.demo, out=a.out)

@@ -18,6 +18,9 @@ function buildShots(script) {
       const at = (w, dflt = null) => (w == null ? dflt : Wd(String(w), i) - st);
       const shot = make(sc, { at, line: i, st, lineEnd: Le(i) });
       shot.id = `L${i}${String.fromCharCode(97 + k)}:${sc.type}`; shot.at = st;
+      // film controls on ANY scene: camera move, colour grade, letterbox bars, heartbeat
+      if (sc.camera) shot.camera = sc.camera; if (sc.grade) shot.grade = sc.grade; if (sc.letterbox) shot.letterbox = true;
+      if (sc.heartbeat) for (let b = 0; st + b * 0.8 < Le(i) + 0.4; b++) cue(st + 0.1 + b * 0.8, 'heartbeat', { gain: 0.8 });
       S.push(shot);
       if (!(i === 0 && k === 0)) cue(st - 0.1, 'whip', { gain: 0.32 });
       (shot.cues || []).forEach(([dt, type, o]) => cue(st + dt, type, o));

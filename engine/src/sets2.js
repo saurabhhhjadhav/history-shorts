@@ -137,11 +137,16 @@ function setByName(name, t, o = {}) {
     case 'palace': return palace(t, o.mood || 'day', o.flagColor); case 'palaceNight': return palace(t, 'night', o.flagColor);
     case 'lanka': return lanka(t, 0); case 'lankaFire': return lanka(t, 1); case 'kurukshetra': return kurukshetra(t, o.arrows || 0);
     case 'kailash': return kailash(t); case 'haldighati': return haldighati(t, o.mood); case 'ocean': return ocean(t, o.build ?? 1);
+    case 'raigad': return raigadSet(t, o.mood || 'dawn'); case 'raigadDawn': return raigadSet(t, 'dawn'); case 'raigadDusk': return raigadSet(t, 'dusk'); case 'raigadNight': return raigadSet(t, 'night');
+    case 'mahaDarwaja': return mahaDarwajaSet(t, o.mood || 'dusk', 0); case 'mahaDarwajaNight': return mahaDarwajaSet(t, 'night', 1);
+    case 'raigadWall': return raigadWallSet(t, o.mood || 'dusk'); case 'raigadWallNight': return raigadWallSet(t, 'night'); case 'raigadWallDawn': return raigadWallSet(t, 'dawn');
+    case 'village': return villageSet(t, o.mood || 'dawn'); case 'villageDusk': return villageSet(t, 'dusk'); case 'villageNight': return villageSet(t, 'night');
+    case 'cliff': return cliffSet(t, 'night'); case 'cliffDawn': return cliffSet(t, 'dawn'); case 'cliffTop': return cliffTopSet(t, o.mood || 'night');
     case 'devlok': return devlok(t); case 'nightForest': return nightForest(t); case 'temple': return temple(t);
     default: return forest(t);
   }
 }
-const SET_NAMES = ['forest', 'shamiana', 'darbar', 'army', 'fortDusk', 'fortDawn', 'fortNight', 'palace', 'palaceNight', 'lanka', 'lankaFire', 'kurukshetra', 'kailash', 'haldighati', 'ocean', 'devlok', 'nightForest', 'temple'];
+const SET_NAMES = ['forest', 'shamiana', 'darbar', 'army', 'fortDusk', 'fortDawn', 'fortNight', 'palace', 'palaceNight', 'lanka', 'lankaFire', 'kurukshetra', 'kailash', 'haldighati', 'ocean', 'devlok', 'nightForest', 'temple', 'cliff', 'cliffDawn', 'cliffTop', 'raigad', 'raigadDawn', 'raigadDusk', 'raigadNight', 'mahaDarwaja', 'mahaDarwajaNight', 'village', 'villageDusk', 'villageNight', 'raigadWall', 'raigadWallNight', 'raigadWallDawn'];
 
 // ---------- STORY MAP (parchment India, places by name, animated route) ----------
 const PLACES = {

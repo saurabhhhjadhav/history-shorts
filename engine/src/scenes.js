@@ -17,6 +17,7 @@ const MOODS = {
   calm: { squint: 0.1, smile: 0.3 }, smile: { squint: 0.2, smile: 1 }, sly: { squint: 0.6, smile: 0.5, tilt: 4, mouth: 4 },
   angry: { squint: 0.75 }, shocked: { mouth: 18, squint: 0, tilt: -6 }, determined: { squint: 0.45 }, sad: { squint: 0.3, smile: -1, tilt: 4 },
   divine: { squint: 0.15, smile: 0.6 }, proud: { squint: 0.25, smile: 0.4, tilt: -2 },
+  scared: { mouth: 10, squint: 0, smile: -0.8, tilt: -4 }, crying: { squint: 0.55, smile: -1, tilt: 5, tears: 1 }, worried: { squint: 0.2, smile: -0.6, tilt: 2 }, fierce: { squint: 0.85, mouth: 6, tilt: -2 },
 };
 const SHOTS_FRAME = { wide: [880, 0.64, 1.0, 1.06, 960], medium: [840, 0.86, 1.0, 1.1, 930], close: [800, 1.12, 1.5, 1.8, 790], eyes: [800, 1.12, 3.2, 3.6, 765] };
 const ARMS = { down: 72, open: 0, raised: -28, bless: -10 };
@@ -34,7 +35,7 @@ function actor(p, o, lt, d, t, x, y, k) {
   if (o.nodAt != null) st.tilt += 4 * ramp(lt, o.nodAt, o.nodAt + 0.4);
   if (o.look) st.look = o.look;
   if (o.arms) { const a = ARMS[o.arms] ?? 72; st.armA = o.arms === 'opening' ? 72 * (1 - ramp(lt, o.armsAt ?? 0.2, (o.armsAt ?? 0.2) + 0.8)) : a + (o.arms === 'raised' ? Math.sin(t * 6) * 4 : 0); }
-  st.t = t;
+  st.t = t; st.tears = m.tears || 0;
   return character(ch, x, y, k, st);
 }
 /** where the right hand is (set coords) for a character drawn at (x, y, k) with arms at angle armA */
@@ -120,7 +121,7 @@ const SCENES = {
               trishul: `<g transform="translate(0,350) scale(0.75)">${trishulSVG()}</g>`, gada: `<g transform="translate(0,200) rotate(20) scale(0.9)">${gadaSVG()}</g>`,
               conch: `<g transform="scale(3)">${S('M-80,0 C-80,-70 60,-90 100,-20 C120,20 80,60 20,60 C-40,60 -80,40 -80,0 Z', '#fbf6ea')}${ln('M-40,0 C0,-30 50,-30 80,-10', 3, '#c9b48a')}</g>`,
               flute: `<g transform="rotate(-20) scale(1.8)">${S('M-260,-12 L260,-12 L260,12 L-260,12 Z', '#8a5a2a')}${[-150, -100, -50, 0, 50].map((x) => circ(x, 0, 5, OL, 'none', 0)).join('')}${S('M180,-30 C200,-70 240,-80 250,-40 C240,-20 210,-10 190,-10 Z', '#1f6aa8')}</g>`,
-              crown: `<g transform="translate(0,250) scale(2.2)">${mukut({ hair: '#1c120c', turbanColor: GOLD }, false)}</g>` }[p.kind] || '';
+              crown: `<g transform="translate(0,250) scale(2.2)">${mukut({ hair: '#1c120c', turbanColor: GOLD }, false)}</g>`, pot: potSVG(0, 0, 2.6) }[p.kind] || '';
             return darkBg() + `<g transform="translate(540,900) scale(${sc})">${body}</g>` + gl; } } },
       cues: [[Math.max(0, (g ?? 0.9)), 'flash', { gain: 0.35 }]] };
   },
@@ -211,6 +212,109 @@ const SCENES = {
         return cam(1.05, 540, 930, setByName(p.set || 'fortDawn', t, p) + actor(null, { who: p.who || 'narrator', mood: 'smile', talk: true, talkEnd: c.lineEnd - c.st }, lt, d, t, 540, 820, 0.9)) +
           (k > 0 ? `<g transform="translate(540,1180) scale(${k})"><rect x="-330" y="-70" width="660" height="140" rx="70" fill="#c8202f" stroke="${OL}" stroke-width="6"/>${titleText(-30, 26, 70, p.text || 'फ़ॉलो करो', '#fff4dc', 10)}<g transform="translate(230,0) rotate(${ring})">${S('M-34,30 C-34,-30 -20,-50 0,-50 C20,-50 34,-30 34,30 L44,40 L-44,40 Z', '#ffcc33')}${circ(0, 48, 10, '#ffcc33')}</g></g>` + (p.sub ? titleText(540, 1340, 56, p.sub, '#ffcc33', 12) : '') : ''); },
       cues: [[a, 'pop'], [a + 0.4, 'sparkle', { dur: 0.6 }]] };
+  },
+  // ---------------- ACTION SHOTS (film language: show what is said) ----------------
+  /** the fort gate swings shut (or open). at word = the slam, mood (night/dusk/dawn), view (inside = the doors from the inner side / outside = Maha Darwaja with its two bastions), bar true, open true */
+  gate(p, c) {
+    const a = c.at(p.at) ?? 0.9, open = !!p.open;
+    return { note: `gate ${open ? 'opens' : 'shuts'}`, flash: p.flash,
+      draw: (lt, d, t) => { const u = open ? 1 - ramp(lt, a - 0.9, a) : ramp(lt, a - 0.9, a), bar = !open && p.bar !== false ? ramp(lt, a + 0.15, a + 0.55) : 0;
+        if (p.view === 'outside') return shaken(lt, [open ? null : a], 18, cam(1.02 + 0.06 * ease(lt / d), 540, 1100, mahaDarwajaSet(t, p.mood || 'dusk', u)));
+        return shaken(lt, [open ? null : a, bar ? a + 0.55 : null], 26, cam(1.04 + 0.1 * ease(lt / d), 540, 1080, gateSet(t, u, p.mood || 'dusk', bar))); },
+      cues: open ? [[a - 0.8, 'slide', { gain: 0.5 }]] : [[a - 0.8, 'slide', { gain: 0.4 }], [a, 'slam', { gain: 0.9 }], [a + 0.55, 'thud', { gain: 0.7 }]] };
+  },
+  /** someone climbs down (or up) a sheer cliff. who, mood (night/dawn), dir (down/up), shot (follow = camera tracks them / wide = tiny on the huge rock), slipAt word */
+  climb(p, c) {
+    const s = c.at(p.slipAt), ch = castOf(p.who), up = p.dir === 'up', wide = p.shot === 'wide', LIGHT = ['night', 'dawn', 'day', 'dusk'];
+    const time = LIGHT.includes(p.mood) ? p.mood : (p.time || 'night'), feel = LIGHT.includes(p.mood) ? (p.face || 'scared') : (p.mood || 'scared');
+    return { note: `climb ${p.who} ${up ? 'up' : 'down'}`, flash: p.flash,
+      draw: (lt, d, t) => { const u = lt / Math.max(d, 0.5), slip = s != null ? ramp(lt, s, s + 0.25) * (1 - ramp(lt, s + 0.6, s + 1.4)) : 0;
+        const y0 = wide ? 560 : 760, y1 = wide ? 1500 : 1500, fy = (up ? y1 + (y0 - y1) * u : y0 + (y1 - y0) * u) + slip * 70, fx = 540 + Math.sin(u * 5) * (wide ? 120 : 40);
+        let o = cliffSet(t, time) + figure(ch, fx, fy, wide ? 0.42 : 0.9, { kind: 'climb', ph: t * 5, mood: slip > 0.1 ? 'scared' : feel });
+        for (let i = 0; i < 4; i++) { const ph = (t * 1.3 + i / 4) % 1; o += circ(fx + (i - 1.5) * 26, fy + ph * 520, 5 + (i % 2) * 3, '#8a7a62', OL, 2); }
+        if (slip) o += circ(fx, fy - 150, 90 * slip, 'none', '#ff6a3a', 6);
+        return shaken(lt, [s], 22, wide ? cam(1.02, 540, 960, o) : cam(1.5, fx, fy - 120, o)); },
+      cues: [[0.2, 'slide', { gain: 0.25, dur: 0.8 }], ...(s != null ? [[s, 'thud', { gain: 0.8 }]] : [])] };
+  },
+  /** someone walks or runs. who, pace (walk/run), carry (pot), set (background), shot (follow = camera tracks / wide = crosses the frame / feet = close-up of running feet), dir (1 = to the right, -1 = left) */
+  move(p, c) {
+    const ch = castOf(p.who), run = p.pace === 'run', shot = p.shot || 'follow', dir = p.dir === -1 || p.dir === 'left' ? -1 : 1;
+    return { note: `${run ? 'run' : 'walk'} ${p.who}${shot !== 'follow' ? ' ' + shot : ''}`, flash: p.flash,
+      draw: (lt, d, t) => { const sp = run ? 900 : 380, ph = t * (run ? 14 : 8);
+        const x = shot === 'wide' ? (dir > 0 ? -150 + (1230 * lt) / Math.max(d, 1) : 1230 - (1230 * lt) / Math.max(d, 1)) : 540;
+        let o = cam(1.08, 540 + dir * 40 * Math.sin(t * 0.3), 900, setByName(p.set || 'forest', t, p)) + groundStrip(t * dir, sp, p.ground || '#6a5a3a', 1460);
+        if (run) for (let i = 0; i < 3; i++) { const q = (t * 3 + i / 3) % 1; o += `<circle cx="${x - dir * (60 + q * 160)}" cy="${1440 - q * 30}" r="${20 + q * 40}" fill="#e0c89a" opacity="${0.5 * (1 - q)}"/>`; }
+        o += `<g transform="translate(${x},0) scale(${dir},1) translate(${-x},0)">${figure(ch, x, 1470, 1.25, { kind: run ? 'run' : 'walk', ph, carry: p.carry, mood: p.mood || (run ? 'scared' : 'calm') })}</g>`;
+        return shot === 'feet' ? cam(2.6, 540, 1380, o) : o; },
+      cues: run ? [[0.05, 'whoosh', { gain: 0.4 }]] : [] };
+  },
+  /** a baby in a cradle in a lamp-lit hut. cry (true/false) */
+  baby(p, c) {
+    const cry = p.cry !== false;
+    return { note: `baby ${cry ? 'crying' : 'asleep'}`, flash: p.flash,
+      draw: (lt, d, t) => cam(1.05 + 0.3 * ease(lt / d), 470, 980, babySet(t, cry ? 1 : 0)), cues: [] };
+  },
+  /** a bastion / tower: the camera tilts up from its base, the name plaque appears. title (≤ 14 chars), mood (dawn/day/night), at word = plaque appears */
+  tower(p, c) {
+    const a = c.at(p.at) ?? 0.5;
+    return { note: `tower ${p.title || ''}`, flash: p.flash ?? true,
+      draw: (lt, d, t) => { const u = ease(lt / Math.max(d, 0.8)); return cam(1.35 - 0.3 * u, 540, 1350 - 450 * u, towerSet(t, p.title || '', p.mood || 'dawn', ramp(lt, a, a + 0.35))); },
+      cues: [[a, 'stamp', { gain: 0.6 }]] };
+  },
+  /** an honour: giver hands a gift to receiver. giver, receiver, set, item colour, at word = the hand-over */
+  gift(p, c) {
+    const a = c.at(p.at) ?? 0.6;
+    return { note: `gift ${p.giver} → ${p.receiver}`, flash: p.flash,
+      draw: (lt, d, t) => { const u = ramp(lt, a - 0.2, a + 0.6), gx = 760 + (300 - 760) * u, gy = 1180 - Math.sin(u * Math.PI) * 220;
+        return cam(1 + 0.1 * ease(lt / d), 540, 960, setByName(p.set || 'darbar', t, p) +
+          actor(null, { who: p.receiver, mood: u > 0.9 ? 'smile' : 'calm', talk: false }, lt, d, t, 300, 860, 0.62) +
+          actor(null, { who: p.giver, mood: 'proud', talk: false }, lt, d, t, 770, 800, 0.72) +
+          giftSVG(gx, gy, 1.1, p.item || '#c8202f') + (u > 0.95 ? star(gx + 60, gy - 50, 60 * ramp(lt, a + 0.6, a + 0.9), '#fff6c8') : '')) + petals(t); },
+      cues: [[a + 0.6, 'sparkle', { gain: 0.5 }]] };
+  },
+  /** REVEAL: start tight on a face (eyes), pull back to show what they face: a whole army, a fort, a city.
+   *  who, set (backdrop), army (enemy colour, e.g. "#2f5a3c" Mughal green) or kind (maratha/rajput/pandava/kaurava/vanara),
+   *  view ("face" = zoom out from the eyes / "back" = over the shoulder), count (rows 3-6), mood */
+  reveal(p, c) {
+    const rows = Math.max(2, Math.min(6, p.count || 5)), back = p.view === 'back';
+    return { note: `reveal ${p.who} → army`, flash: p.flash ?? true,
+      draw: (lt, d, t) => {
+        let w = setByName(p.set || 'fortDusk', t, p);
+        // the host, row by row (further = smaller), slight sway
+        for (let r = 0; r < rows; r++) { const y = 1080 + r * 150, k = 0.45 + r * 0.22, n = 9 - r;
+          for (let i = 0; i < n + 2; i++) { const x = (i + (r % 2) * 0.5) * (1180 / n) - 60, sway = Math.sin(t * 2 + i + r) * 3;
+            w += p.army ? soldier(x, y + sway, k, p.army, i + r * 7, 1, 0) : mavla(x, y + sway, k, 0.3 + i, p.kind || 'maratha'); } }
+        if (back) {   // over the shoulder: the hero's back fills the foreground
+          const u = ease(lt / Math.max(d, 0.8));
+          w += figure(castOf(p.who), 260 - 60 * u, 2350, 3.2, { kind: 'stand', back: true });
+          return cam(1.25 - 0.2 * u, 560, 1000, w);
+        }
+        // from the eyes: hero stands on the ridge above the host
+        w += actor(null, { who: p.who, mood: p.mood || 'determined', talk: false }, lt, d, t, 540, 470, 0.34);
+        const u = ease(cl((lt - 0.35) / Math.max(0.6, d * 0.75))), z = 5.5 - 4.5 * u;
+        return cam(z, 540, 455 + (960 - 455) * u, w);
+      },
+      cues: [[0.3, 'whoosh', { gain: 0.5 }], [Math.max(0.6, (c.lineEnd - c.st) * 0.6), 'boom', { gain: 0.4 }]] };
+  },
+  /** a time card on black, Nolan-style: "तीन घंटे पहले..." words appear one by one. text, sub */
+  timecard(p, c) {
+    const words = String(p.text || '').split(' ');
+    return { note: `timecard ${p.text}`, flash: false,
+      draw: (lt, d, t) => { const n = Math.min(words.length, Math.floor(lt / 0.22) + 1);
+        return `<rect width="1080" height="1920" fill="#07070a"/>` + txt(540, 900, 92, words.slice(0, n).join(' '), '#f2ecdc', 0) +
+          (p.sub ? `<g opacity="${ramp(lt, 0.6, 1.0)}">${txt(540, 1000, 48, p.sub, '#e2b13c', 0)}</g>` : '') + ln(`M340,1050 L${340 + 400 * ramp(lt, 0.2, 1.2)},1050`, 3, '#e2b13c'); },
+      cues: words.map((_, i) => [i * 0.22, 'tock', { gain: 0.5 }]) };
+  },
+  /** a parent holds a baby (bundle) to the chest. who, set, mood (smile/crying/calm), shot (medium/close) */
+  hold(p, c) {
+    const close = p.shot === 'close';
+    return { note: `hold ${p.who} + baby`, flash: p.flash,
+      draw: (lt, d, t) => { const k = close ? 1.25 : 0.95, y = close ? 760 : 820, rock = Math.sin(t * 2) * 4;
+        return cam(1 + 0.12 * ease(lt / d), 540, close ? 900 : 960, setByName(p.set || 'fortDawn', t, p) + actor(null, { who: p.who, mood: p.mood || 'smile', talk: false }, lt, d, t, 540, y, k) +
+          `<g transform="translate(540,${y + 560 * k}) rotate(${rock}) scale(${k})">` + S('M-200,-40 C-180,-130 160,-140 210,-50 C240,40 140,110 0,110 C-150,110 -230,50 -200,-40 Z', '#f2e6cc') +
+          circ(120, -70, 70, '#e9b07a', OL, 4) + ln('M92,-74 C100,-66 110,-66 116,-74', 4) + ln('M128,-74 C134,-66 144,-66 150,-74', 4) + ln('M112,-40 C120,-34 128,-34 134,-40', 4) +
+          ln('M-150,20 C-60,60 60,60 170,10', 5, '#d8c8a0') + '</g>'); },
+      cues: [] };
   },
   /** the thumbnail (rendered with ?cover=1). title, sub, left + right (face-off) or who (hero), set */
   cover(p) {

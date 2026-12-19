@@ -6,8 +6,9 @@ Every day at **9:00 AM IST** GitHub Actions:
    - **Festival or anniversary coming up?** It makes 1–3 videos in the days before, each with a different story. Examples: Shiv Jayanti, Ram Navami, Hanuman Jayanti, Janmashtami, Ganesh Chaturthi, Dussehra, Diwali, Maha Shivratri, Holi, Shivrajyabhishek, Haldighati… (see `episodes/CALENDAR.json`).
    - **Otherwise** it rotates through the series: Shivaji Maharaj → Ramayana → Maharana Pratap → Mahabharata → Gods & Devotion → … It takes the next topic not made yet from `episodes/TOPICS.md`, which has over 100 topics.
    - **About 60% are niche stories** most people have never heard, like Umberkhind, Hirkani, Hakim Khan Sur, Bhim and Hanuman, or Rani Naiki Devi. The rest are the famous ones. Change the share with `niche_share` in `episodes/SERIES.json`.
-2. **Writes the episode** with Claude Opus 5.5 at medium effort (`pipeline/write_episode.py`).
+2. **Writes and directs the episode like a film** with Claude Opus 5.5 at medium effort (`pipeline/write_episode.py`).
    - Covers the Hindi narration, captions, scenes timed to spoken words, cover, sources, post title and description.
+   - 25–40 shots that show what is said (climb, run, gate, reveal of an army…), with camera moves, colour grades, heartbeat and time cards. Scripts with too many talking heads are rejected automatically.
    - It follows `episodes/EPISODE_GUIDE.md` and the reference `episodes/examples/pratapgad.json`.
    - It is checked and test-rendered. Any error goes back to Claude to fix (up to 3 rounds).
 3. **Voices it** with your ElevenLabs voice (word timestamps), sped up ×1.12.

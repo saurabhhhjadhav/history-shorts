@@ -219,11 +219,15 @@ def main():
     ap.add_argument('--day', type=int); ap.add_argument('--audio'); ap.add_argument('--estimate', action='store_true')
     ap.add_argument('--no-upload', action='store_true'); ap.add_argument('--draft', action='store_true')
     ap.add_argument('--no-write', action='store_true', help='fail instead of writing a missing episode')
+    ap.add_argument('--episode', help='render this episode JSON file (demo/test): never uploads, never changes progress')
     a = ap.parse_args()
     state = json.loads(STATE.read_text()) if STATE.exists() else {'next_day': 1, 'log': []}
     day = a.day or state['next_day']
     epf = ROOT / 'episodes' / f'day-{day:03d}.json'
-    if epf.exists() and not a.day:   # a festival script that waited (failed days) until after its festival is dropped and rewritten
+    if a.episode:
+        epf = Path(a.episode).resolve(); a.no_upload = True; a.no_write = True; day = json.loads(epf.read_text()).get('day') or day
+    name = epf.stem if a.episode else f'day-{day:03d}'
+    if epf.exists() and not a.day and not a.episode:   # a festival script that waited (failed days) until after its festival is dropped and rewritten
         old_ep = json.loads(epf.read_text()); ed = old_ep.get('event_date')
         from write_episode import today_ist
         if ed and today_ist().isoformat() > ed:
@@ -236,7 +240,7 @@ def main():
     ep = add_welcome(json.loads(epf.read_text())); validate(ep)
     # variety check: today's opening must not start like any of the previous 6 episodes
     first = lambda e: ' '.join(norm(w) for w in e['lines'][0]['text'].split()[:2])
-    for back in range(1, 7):
+    for back in (range(1, 7) if not a.episode else []):
         pf = ROOT / 'episodes' / f'day-{day - back:03d}.json'
         if pf.exists() and first(json.loads(pf.read_text())) == first(ep):
             raise SystemExit(f'opening of day {day} starts like day {day - back} ("{first(ep)}"): write a different hook')
@@ -283,14 +287,14 @@ def main():
     sh('node', 'tools/capture.mjs', 'cues', cwd=BUILD)
     sh(sys.executable, 'tools/mix.py', '.', cwd=BUILD)
     RENDERS.mkdir(exist_ok=True)
-    out = RENDERS / f'day-{day:03d}.mp4'
+    out = RENDERS / f'{name}.mp4'
     sh('node', 'tools/capture.mjs', 'video', str(out), *(['--draft'] if a.draft else []), cwd=BUILD)
     thumb_dir = BUILD / 'thumb'
     r = subprocess.run(['node', 'tools/capture.mjs', 'frames', str(thumb_dir), '1.0'], cwd=BUILD, capture_output=True, text=True, env={**os.environ, 'QS': '&cover=1'})
-    thumb = RENDERS / f'day-{day:03d}-thumbnail.jpg'
+    thumb = RENDERS / f'{name}-thumbnail.jpg'
     if r.returncode == 0 and list(thumb_dir.glob('*.jpg')): shutil.copy(sorted(thumb_dir.glob('*.jpg'))[0], thumb)
     else: log('thumbnail failed (video still fine):', (r.stderr or '')[-300:]); thumb = None
-    sh('node', 'tools/capture.mjs', 'sheet', str(RENDERS / f'day-{day:03d}-sheet.jpg'), '1', '10', cwd=BUILD)
+    sh('node', 'tools/capture.mjs', 'sheet', str(RENDERS / f'{name}-sheet.jpg'), '1', '10', cwd=BUILD)
     vd = duration(out); log(f'rendered {out.name} ({vd:.1f}s, {out.stat().st_size / 1e6:.1f} MB)')
     if abs(vd - dur) > 1.0: raise SystemExit('rendered length does not match the timeline')
 

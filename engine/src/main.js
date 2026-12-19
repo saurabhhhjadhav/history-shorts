@@ -7,6 +7,22 @@ function draw(t) {
   const S = OP._shots; let i = S.length - 1; while (i > 0 && S[i].at > t) i--;
   const sh = S[i], end = i < S.length - 1 ? S[i + 1].at : T.dur, d = Math.max(0.2, end - sh.at), lt = t - sh.at;
   let out = sh.draw(lt, d, t);
+  if (sh.camera) { const u = ease(cl(lt / d)), C = sh.camera;
+    const tf = C === 'pushin' ? `translate(540,960) scale(${1 + 0.28 * u}) translate(-540,-960)`
+      : C === 'pullout' ? `translate(540,960) scale(${1.32 - 0.32 * u}) translate(-540,-960)`
+      : C === 'crash' ? `translate(540,900) scale(${1 + 0.6 * ease(cl(lt / 0.3))}) translate(-540,-900)`
+      : C === 'panleft' ? `translate(${90 - 180 * u},0) translate(540,960) scale(1.2) translate(-540,-960)`
+      : C === 'panright' ? `translate(${-90 + 180 * u},0) translate(540,960) scale(1.2) translate(-540,-960)`
+      : C === 'tiltup' ? `translate(0,${-160 + 320 * u}) translate(540,960) scale(1.22) translate(-540,-960)`
+      : C === 'tiltdown' ? `translate(0,${160 - 320 * u}) translate(540,960) scale(1.22) translate(-540,-960)`
+      : C === 'low' ? `translate(540,1900) scale(${1.25 + 0.08 * u}) translate(-540,-1900)`
+      : C === 'dutch' ? `translate(540,960) rotate(${-6 + 2 * u}) scale(1.22) translate(-540,-960)`
+      : C === 'handheld' ? `translate(${Math.sin(t * 7.3) * 7 + Math.sin(t * 2.1) * 9},${Math.sin(t * 5.7) * 6}) translate(540,960) scale(1.06) translate(-540,-960)` : '';
+    if (tf) out = `<g transform="${tf}">${out}</g>`; }
+  if (sh.grade) { const G = { night: ['#2a3a7a', 0.45, 'multiply'], cold: ['#5a86b8', 0.3, 'multiply'], warm: ['#ffb060', 0.22, 'overlay'], blood: ['#a00a0a', 0.35, 'multiply'],
+      gold: ['#ffcc66', 0.25, 'overlay'], flashback: ['#c8a070', 0.5, 'color'] }[sh.grade];
+    if (G) out += `<rect width="1080" height="1920" fill="${G[0]}" opacity="${G[1]}" style="mix-blend-mode:${G[2]}"/>`; }
+  if (sh.letterbox) { const h = 170 * ease(cl(lt / 0.4)); out += `<rect width="1080" height="${h}" fill="#000"/><rect y="${1920 - h}" width="1080" height="${h}" fill="#000"/>`; }
   if (sh.zoomIn) out = `<g transform="translate(540,900) scale(${sh.zoomIn}) translate(-540,-900)">${out}</g>`;
   if (sh.red) out += `<rect width="1080" height="1920" fill="#8a0a0a" opacity="${sh.red}" style="mix-blend-mode:multiply"/>`;
   out += `<defs><radialGradient id="vig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#vig)"/>`;

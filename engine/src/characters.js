@@ -109,6 +109,8 @@ function head(p, A, skin, skinS, extra) {
   // eyebrows
   const bw = p.female ? 0.55 : 1;
   for (const s of [-1, 1]) g.push(F(`M${s * 18},-58 C${s * 40},${-62 - p.browUp + A.squint * 14} ${s * 80},${-72 - p.browUp + A.squint * 8} ${s * 108},${-58 - p.browUp * 0.5 + A.squint * 4} C${s * 80},${-60 - p.browUp + A.squint * 12 * bw + (1 - bw) * 6} ${s * 45},${-50 - (1 - bw) * 4} ${s * 20},-46 Z`, p.hair, `stroke="${OL}" stroke-width="2"`));
+  // tears (crying mood)
+  if (A.tears) for (const s2 of [-1, 1]) for (let i = 0; i < 2; i++) { const ph = ((A.t || 0) * 0.9 + i * 0.5 + (s2 > 0 ? 0.25 : 0)) % 1; g.push(S(`M${s2 * 62},${-4 + ph * 120} c-9,13 -9,24 0,26 c9,-2 9,-13 0,-26 Z`, '#9fd8ff', `stroke-width="2" opacity="${(1 - ph) * 0.95}"`)); }
   // eyes
   for (const s of [-1, 1]) {
     const ex = s * 55, ey = -22; const sy = Math.max(0.07, (1 - A.blink) * (1 - 0.5 * A.squint));

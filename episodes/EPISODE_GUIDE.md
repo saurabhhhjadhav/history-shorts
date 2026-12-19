@@ -1,8 +1,36 @@
 # How every episode is written (the automatic writer follows this file exactly)
 
-One story per video, told like the Pratapgad reel ("गले मिलने आया था... या मारने?"): a dramatic Hindi narration,
-a new picture every 1.5–3.5 s, word-synced captions, flashes and shakes on the big moments. 60–85 s after the 1.12x
+One story per video, told like a **film, not a book reading** (reference: episodes/examples/hirkani.json): a dramatic Hindi
+narration over a NEW SHOT every 1.5–3 s that SHOWS what is being said, with camera moves, colour grades and sound. 60–85 s after the 1.12x
 voice speed-up = **about 150–190 spoken words in 13–18 lines**. Never over 88 s.
+
+## FILM RULES (most important: an episode that breaks these is rejected)
+Think like a film director (Christopher Nolan, in this cartoon style), not a narrator.
+1. **Show what is said.** Every concrete action, place or object in a line gets a shot of exactly that: she climbs → `climb`;
+   the gate shuts → `gate`; he runs → `move` (pace run); a baby cries → `baby`; "बुरुज" / tower → `tower`; an army → `reveal`/`march`/`charge`;
+   a gift or honour → `gift`; an object → `prop`. A `talk` shot only when the character's face/emotion IS the point.
+2. **A new shot every 1.5–3 s:** 2–3 scenes per line (use `from` words), **25–40 shots** per episode. Never the same type + character twice in a row.
+3. **`talk` ≤ 30% of all shots.** Vary shot sizes: wide → medium → close → eyes; inserts (prop, feet) between faces.
+4. **Structure like a film:** cold open on the most intense moment (often the climax) → `timecard` ("तीन घंटे पहले...", "उसी सुबह...")
+   → setup → rising tension → cross-cutting between two places (e.g. mother on the cliff ↔ crying baby) → climax → payoff.
+5. **Camera only with a reason**, like a good film or anime, never decoration. Every scene already has a gentle built-in drift,
+   so most shots need NO `camera` param. Use one only when the moment asks for it, at most ~1 shot in 5:
+   `pushin` (slow, growing tension or a decision), `pullout` (reveal / loneliness), `tiltup` (grandeur), `tiltdown` (looking down a drop),
+   `low` (heroic final shot), `handheld` (only during real danger or a chase), `crash` (one big shock, max 2 per episode),
+   `dutch` (max 1, real unease), `panleft`/`panright` (follow something). The `reveal` scene = tight on a face, pull out to the army / fort.
+6. **Mood:** `grade` on any scene: `night`, `cold`, `warm`, `blood` (violence/shock), `gold` (glory/ending), `flashback`.
+   `letterbox: true` for the most intense shots; `heartbeat: true` for suspense (adds heartbeats under that line).
+
+7. **Real, consistent places.** Use the set that looks like the real place, and the SAME set every time the story is there:
+   Raigad → `raigad` / `raigadNight` (the flat-topped basalt mountain), people inside it → `raigadWall…`, its main gate → `mahaDarwaja` or `gate` (view outside/inside),
+   its cliffs → `cliff` / `cliffTop`, the village at its foot → `village` / `villageNight`, a home → `baby`/`hold` with set `village`.
+   Never use a generic set when a real one exists, and never put a village scene in a forest.
+8. **Shot = the words under it.** A shot shows exactly what is said WHILE it is on screen: no spoilers (no climbing before
+   the narration says she climbs), and "she looked at X" = her eyes (`talk` shot eyes) then X as she sees it (`place` set cliffTop / cliff…).
+9. **Expression = the feeling of the words.** Set `mood` on every face: scared, crying, worried, determined, fierce, angry, shocked, sad,
+   smile, proud, calm. Full-body shots (`climb`, `move`) take `mood` too (climb lighting = `time`: night/dawn).
+10. **Simple, intense Hindi:** everyday spoken words, sentences under 10 words, concrete details (काँटे, ठंडी हवा, रोता बच्चा). No heavy Sanskrit/Urdu.
+   An editor pass checks every shot against its words and the expressions, and fixes mismatches.
 
 ## The 6 beats
 1. **Hook (line 0, ≤ 3 s):** a shocking line that makes people stop scrolling. Rotate styles, never the same twice in a row:
@@ -18,7 +46,6 @@ voice speed-up = **about 150–190 spoken words in 13–18 lines**. Never over 8
 4. **Climax (3–5 short lines):** the turn. Short punchy lines ("कटार टकराई... लोहे से।"), each with `strike`/`clash`/`slash`/`battle`/`attack`.
 5. **Payoff (1–2 lines):** the result + a famous saying, verse or name if one exists ("होता जीवा, म्हणून वाचला शिवा").
 6. **Ending (last line):** a punchy moral that loops back to the hook ("याद रखना... शेर से गले मिलना, आसान नहीं होता।").
-   About every third episode, end with a follow line instead ("ऐसी कहानियों के लिए फ़ॉलो करो!") using the `endcard` scene.
 
 ## Writing rules
 - Simple, dramatic **Hindi** as a storyteller speaks (Marathi only for famous sayings). Short sentences. `...` for a dramatic pause.
@@ -67,7 +94,7 @@ tan #d09060/#ad7046, blue #5f95d8/#4677b8 for Ram/Krishna/Vishnu, ash #9fbcd8/#7
 `forest` (Sahyadri dawn, Pratapgad) · `shamiana` (red-gold tent) · `darbar` (royal court) · `army` · `fortDusk` `fortDawn` `fortNight`
 · `palace` (Ayodhya/Hastinapur; `mood`: day|dusk|night) `palaceNight` (diyas) · `lanka` `lankaFire` · `kurukshetra` (chariots)
 · `kailash` (snow, moon) · `haldighati` (Aravalli hills, fort) · `ocean` (Ram Setu; `build` 0..1 or "grow") · `devlok` (divine sky)
-· `nightForest` (moonlit, fireflies) · `temple` (dawn, bells, diyas).
+· `nightForest` (moonlit, fireflies) · `temple` (dawn, bells, diyas) · `raigad` `raigadDawn` `raigadDusk` `raigadNight` (REAL Raigad: flat-topped basalt mesa, walls + buruj on the rim) · `mahaDarwaja` `mahaDarwajaNight` (Raigad's main gate: two massive round bastions, spiked doors) · `raigadWall` `raigadWallNight` `raigadWallDawn` (INSIDE Raigad on the rampart: for people inside the fort) · `village` `villageDusk` `villageNight` (Konkan village at the fort's foot: huts, paddy, tulsi, cow) · `cliff` `cliffDawn` (empty sheer cliff face) · `cliffTop` (POV looking straight down from a fort wall: the drop, village lamps far below).
 `overlay` on most scenes: leaves | dust | petals | snow | arrows | fire | diyas.
 
 ## Places (`map`)
@@ -86,7 +113,7 @@ chittor udaipur haldighati kumbhalgarh raigad pratapgad pune sinhagad bijapur sh
 | `place` | establishing shot of a set | `set`, `mood`, `build`, `title` (short text), `overlay` |
 | `date` | big gold date/title card | `big` ("१६५९", "त्रेता युग"), `sub`, `set` |
 | `letter` | a scroll unrolls | `line1`, `line2`, `set` |
-| `prop` | close-up object + glint | `kind` (katar/chainmail/steelcap/baghnakh/chains/sword/bow/chakra/trishul/gada/conch/flute/crown), `glintAt` word |
+| `prop` | close-up object + glint | `kind` (katar/chainmail/steelcap/baghnakh/chains/sword/bow/chakra/trishul/gada/conch/flute/crown/pot), `glintAt` word |
 | `strike` | weapon thrust on red | `weapon` (katar/sword/arrow), `at` word (impact) |
 | `clash` | metal hits metal, sparks | `at` word or [words], `bg` (chainmail/dark), `weapon` (katar/sword) |
 | `slash` | claw/blade marks over a shocked face | `who` (victim), `set`, `at` word |
@@ -98,6 +125,16 @@ chittor udaipur haldighati kumbhalgarh raigad pratapgad pune sinhagad bijapur sh
 | `hero` | hero in glory with a flag | `who`, `set` (fortDawn), `flag` (false to hide), `overlay` (petals), `mood` |
 | `divine` | a god appears in light | `who`, `set` (devlok/kailash/ocean), `arms` (bless/open) |
 | `endcard` | follow button with bell | `who`, `set`, `text` ("फ़ॉलो करो"), `sub` (tomorrow's topic), `at` word |
+| `gate` | fort gate swings shut with a slam | `mood` (dusk/night/dawn), `at` word = slam, `view` (inside = doors + beam / outside = Maha Darwaja), `open` true (opens instead) |
+| `climb` | full body climbing a sheer cliff, pebbles fall | `who`, `time` (night/dawn), `mood` (expression), `dir` (down/up), `shot` (follow/wide), `slipAt` word |
+| `move` | full body walking / running, ground scrolls | `who`, `pace` (walk/run), `carry` (pot), `set`, `shot` (follow/wide/feet), `dir` (right/left), `mood` |
+| `hold` | a parent holds a baby to the chest | `who`, `set`, `mood` (smile/crying/calm), `shot` (medium/close) |
+| `baby` | baby in a rocking cradle, lamp-lit hut | `cry` (true/false) |
+| `tower` | a bastion/tower, camera tilts up, name plaque | `title` (≤ 14 chars), `mood` (dawn/day/night), `at` word = plaque |
+| `gift` | an honour: giver hands a gift to receiver | `giver`, `receiver`, `set`, `item` (colour), `at` word |
+| `reveal` | tight on a face → pull out to the whole army | `who`, `set`, `kind` (maratha/rajput/...) or `army` (enemy colour "#2f5a3c"), `view` (face/back), `count` 3-6 |
+| `timecard` | black card, words appear one by one | `text` ("तीन घंटे पहले..."), `sub` |
+| *any scene* | film controls | `camera` (pushin/pullout/crash/panleft/panright/tiltup/tiltdown/low/dutch/handheld), `grade` (night/cold/warm/blood/gold/flashback), `letterbox` true, `heartbeat` true |
 Every scene also takes `from` (the word where it starts; default = line start) and `flash` true/false.
 
 ## Example line
