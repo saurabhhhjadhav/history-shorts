@@ -1,0 +1,226 @@
+// SCENE LIBRARY: every shot type of the Pratapgad reel, reusable and driven by JSON params from the episode.
+// SCENES[type](params, { at, line, st, lineEnd }) → { note, red, flash, draw(lt, d, t) → svg, cues: [[dt, type, opts]] }
+//   lt = seconds since the scene started, d = scene length, t = film time.  at("word") = seconds from scene start to that
+//   spoken word in the same line (null when the param is missing). Keep faces/props between y 200 and 1400 (captions below).
+// The full parameter list per type is in episodes/EPISODE_GUIDE.md (the writer reads it from there).
+
+/** a character by name: CAST entry, or an episode "cast" entry ({ base: 'ram', ...overrides } or full params) */
+function castOf(name) {
+  if (name && typeof name === 'object') return Object.assign({}, CAST[name.base] || {}, name);
+  const ep = (window.EP_CAST || {})[name];
+  if (ep) return Object.assign({}, CAST[ep.base] || {}, ep);
+  return CAST[name] || CAST.narrator;
+}
+const KIND_OF_SET = { haldighati: 'rajput', lanka: 'vanara', lankaFire: 'vanara', ocean: 'vanara', kurukshetra: 'pandava', devlok: 'devta' };
+const kindOf = (p) => p.kind || KIND_OF_SET[p.set] || 'maratha';
+const MOODS = {
+  calm: { squint: 0.1, smile: 0.3 }, smile: { squint: 0.2, smile: 1 }, sly: { squint: 0.6, smile: 0.5, tilt: 4, mouth: 4 },
+  angry: { squint: 0.75 }, shocked: { mouth: 18, squint: 0, tilt: -6 }, determined: { squint: 0.45 }, sad: { squint: 0.3, smile: -1, tilt: 4 },
+  divine: { squint: 0.15, smile: 0.6 }, proud: { squint: 0.25, smile: 0.4, tilt: -2 },
+};
+const SHOTS_FRAME = { wide: [880, 0.64, 1.0, 1.06, 960], medium: [840, 0.86, 1.0, 1.1, 930], close: [800, 1.12, 1.5, 1.8, 790], eyes: [800, 1.12, 3.2, 3.6, 765] };
+const ARMS = { down: 72, open: 0, raised: -28, bless: -10 };
+
+/** draws one character with mood/talk/arms/blink for this scene; returns svg (in set coordinates) */
+function actor(p, o, lt, d, t, x, y, k) {
+  const c = castOf(o.who); const m = MOODS[o.mood || 'calm'] || MOODS.calm;
+  const ch = o.arms ? Object.assign({}, c, { armsOpen: true }) : c;
+  if (c.heads > 1) k *= 0.8;
+  if (ch.armsOpen && k > 0.7 && (o.shot || 'medium') !== 'close' && (o.shot || 'medium') !== 'eyes') k = Math.min(k, 0.64);
+  const st = { t, blink: autoBlink(t, x), squint: m.squint || 0, smile: m.smile || 0, tilt: m.tilt || 0, mouth: m.mouth ?? c.mouthOpen ?? 0, breathe: Math.sin(t * 2.1 + x) };
+  if (o.squintAt != null) st.squint = Math.max(st.squint, 0.85 * ramp(lt, o.squintAt, o.squintAt + 0.4));
+  if (o.talk !== false && lt < (o.talkEnd ?? d)) st.mouth = (st.mouth || 0) * 0.4 + talkMouth(t, o.mood === 'angry' ? 16 : 12);
+  if (o.headShake) st.tilt += Math.sin(lt * 7) * 6 * (1 - ramp(lt, 1.4, 2.2));
+  if (o.nodAt != null) st.tilt += 4 * ramp(lt, o.nodAt, o.nodAt + 0.4);
+  if (o.look) st.look = o.look;
+  if (o.arms) { const a = ARMS[o.arms] ?? 72; st.armA = o.arms === 'opening' ? 72 * (1 - ramp(lt, o.armsAt ?? 0.2, (o.armsAt ?? 0.2) + 0.8)) : a + (o.arms === 'raised' ? Math.sin(t * 6) * 4 : 0); }
+  st.t = t;
+  return character(ch, x, y, k, st);
+}
+/** where the right hand is (set coords) for a character drawn at (x, y, k) with arms at angle armA */
+function handPos(p, x, y, k, armA, side = 1) {
+  const sw = p.broad ? 330 : p.female ? 250 : 280, px = side * (sw - 30), py = 360, dx = side * (sw + 345) - px, dy = 150 - py, a = side * armA * Math.PI / 180;
+  return [x + (px + dx * Math.cos(a) - dy * Math.sin(a)) * k, y + (py + dx * Math.sin(a) + dy * Math.cos(a)) * k];
+}
+const darkBg = (col = '#1c100c') => `<rect width="1080" height="1920" fill="${col}"/><radialGradient id="dbg" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="#ffb070" stop-opacity="0.38"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/></radialGradient><rect width="1080" height="1920" fill="url(#dbg)"/>`;
+const titleText = (x, y, size, txt, fill = '#fff4dc', sw = 16) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="${DEVA}" font-weight="700" font-size="${size}" fill="${fill}" stroke="#120806" stroke-width="${sw}" stroke-linejoin="round" paint-order="stroke">${esc(txt)}</text>`;
+const fit = (txt, max, base) => Math.min(base, Math.floor(max / Math.max(1, String(txt).length) * 1.9));
+
+const SCENES = {
+  /** one character speaking in a set. who, set, shot (wide|medium|close|eyes), mood, arms (down|open|opening|raised|bless), armsAt, squintAt, nodAt, headShake, overlay, red */
+  talk(p, c) {
+    const [y, k, z0, z1, fy] = SHOTS_FRAME[p.shot || 'medium'] || SHOTS_FRAME.medium;
+    const o = { ...p, squintAt: c.at(p.squintAt), nodAt: c.at(p.nodAt), armsAt: c.at(p.armsAt), talkEnd: c.lineEnd - c.st };
+    return { note: `talk ${p.who} ${p.shot || 'medium'} in ${p.set || 'forest'}`, red: p.red ?? (p.shot === 'eyes' ? 0.3 : 0), flash: p.flash,
+      draw: (lt, d, t) => cam(z0 + (z1 - z0) * ease(lt / d), 540, fy, setByName(p.set || 'forest', t, p) + actor(null, o, lt, d, t, 540, y, k)) + overlay(p.overlay, t),
+      cues: o.armsAt != null ? [[o.armsAt, 'whip', { gain: 0.3 }]] : [] };
+  },
+  /** two characters side by side. left, right, set, leftMood, rightMood, talker (left|right|both|none) */
+  duo(p, c) {
+    const te = c.lineEnd - c.st;
+    return { note: `duo ${p.left} + ${p.right}`, flash: p.flash,
+      draw: (lt, d, t) => cam(1 + 0.12 * ease(lt / d), 540, 960, setByName(p.set || 'forest', t, p) +
+        actor(null, { who: p.left, mood: p.leftMood || 'calm', talk: ['left', 'both'].includes(p.talker), talkEnd: te }, lt, d, t, 300, 860, 0.62) +
+        actor(null, { who: p.right, mood: p.rightMood || 'calm', talk: ['right', 'both'].includes(p.talker ?? 'right'), talkEnd: te }, lt, d, t, 770, 800, 0.72)) + overlay(p.overlay, t), cues: [] };
+  },
+  /** split-screen face-off with a lightning split: left (villain, red), right (hero). leftSet, rightSet, leftMood, rightMood */
+  faceoff(p, c) {
+    return { note: `faceoff ${p.left} vs ${p.right}`, flash: true,
+      draw: (lt, d, t) => { const z = 1 + 0.06 * ease(lt / d), bolt = '640,-10 600,420 660,520 560,960 620,1080 500,1500 540,1600 430,1930';
+        return `<defs><clipPath id="cL"><polygon points="0,0 640,0 440,1920 0,1920"/></clipPath><clipPath id="cR"><polygon points="640,0 1080,0 1080,1920 440,1920"/></clipPath></defs>` +
+          `<g clip-path="url(#cL)"><g transform="translate(-250,40)">${cam(2.2 * z, 540, 860, setByName(p.leftSet || 'shamiana', t, p) + actor(null, { who: p.left, mood: p.leftMood || 'sly', talk: false }, lt, d, t, 540, 860, 0.64))}</g><rect width="1080" height="1920" fill="#8a0a0a" opacity="0.32" style="mix-blend-mode:multiply"/></g>` +
+          `<g clip-path="url(#cR)"><g transform="translate(270,60)">${cam(1.6 * z, 540, 790, setByName(p.rightSet || 'forest', t, p) + actor(null, { who: p.right, mood: p.rightMood || 'determined', talk: false, shot: 'close' }, lt, d, t, 540, 800, 1.12))}</g></g>` +
+          `<polyline points="${bolt}" fill="none" stroke="#120806" stroke-width="30" stroke-linejoin="round"/><polyline points="${bolt}" fill="none" stroke="#fff6dc" stroke-width="14" stroke-linejoin="round"/>`; },
+      cues: [[0.05, 'boom', { gain: 0.5 }]] };
+  },
+  /** an army on the march. dense ("grow" = forest closes in), dark (0..1), armyColor, flagColor */
+  march(p, c) {
+    return { note: 'army march', flash: p.flash,
+      draw: (lt, d, t) => { const u = lt / d, dense = p.dense === 'grow' ? ramp(lt, 0, d - 0.3) : +(p.dense || 0); return cam(1.22 - 0.1 * ease(u), 480 + 120 * u, 1300, army(t, dense, p.dark || 0, p.armyColor || '#2f5a3c', p.flagColor || '#2f6a4a')) + overlay(p.overlay, t); },
+      cues: [[0.05, 'tank', { gain: 0.45 }]] };
+  },
+  /** warriors charging. kind (maratha|rajput|pandava|kaurava|vanara|devta), flee (enemies running), enemy colour */
+  charge(p, c) {
+    return { note: `charge ${kindOf(p)}`, flash: p.flash ?? true,
+      draw: (lt, d, t) => cam(1.15 - 0.08 * ease(lt / d), 600 - 100 * (lt / d), 1400, charge(t, p.flee ? 1 : 0, kindOf(p), p.enemy || '#2f5a3c')) + overlay(p.overlay, t),
+      cues: [[0.05, 'tank', { gain: 0.5 }], [0.1, 'whip', { gain: 0.3 }]] };
+  },
+  /** the fort on its hill. mood (dusk|dawn|night), cannonAt (word: cannon fires + shake), flag */
+  fort(p, c) {
+    const fire = c.at(p.cannonAt);
+    return { note: `fort ${p.mood || 'dusk'}`, flash: p.flash ?? true,
+      draw: (lt, d, t) => shaken(lt, [fire], 26, cam(1.02 + 0.08 * ease(lt / d), 540, 960, fortWide(lt, fire == null ? -1 : fire, p.mood || 'dusk'))) + overlay(p.overlay, t),
+      cues: fire != null ? [[fire, 'boom', { gain: 0.9 }], [fire + 0.3, 'burst', { gain: 0.4 }]] : [] };
+  },
+  /** an establishing shot of any set, slow push. set, mood, build (ocean bridge 0..1 or "grow"), arrows, title, overlay */
+  place(p, c) {
+    return { note: `place ${p.set}`, flash: p.flash,
+      draw: (lt, d, t) => { const q = { ...p }; if (p.build === 'grow') q.build = ramp(lt, 0.2, d - 0.2); return cam(1 + 0.12 * ease(lt / d), 540, p.focusY || 960, setByName(p.set || 'forest', t, q)) + overlay(p.overlay, t) + (p.title ? titleText(540, 430, fit(p.title, 980, 110), p.title, '#ffcc33', 18) : ''); },
+      cues: [] };
+  },
+  /** big gold date / title card over a darkened set. big ("१६५९"), sub, set */
+  date(p, c) {
+    return { note: `date ${p.big}`, flash: true,
+      draw: (lt, d, t) => setByName(p.set || 'darbar', t, p) + dateCard(t, lt / 0.6, p.big || '', p.sub || ''), cues: [[0.1, 'stamp', { gain: 0.5 }]] };
+  },
+  /** a parchment message unrolling. line1, line2, set */
+  letter(p, c) {
+    return { note: 'letter', flash: true, draw: (lt, d, t) => setByName(p.set || 'shamiana', t, p) + scroll(t, lt / 0.9, esc(p.line1 || ''), esc(p.line2 || '')), cues: [[0.05, 'paper', { gain: 0.5 }]] };
+  },
+  /** a close-up object with a glint. kind (katar|chainmail|steelcap|baghnakh|chains|sword|bow|chakra|trishul|gada|conch|flute|crown) */
+  prop(p, c) {
+    const g = c.at(p.glintAt);
+    return { note: `prop ${p.kind}`, flash: true,
+      draw: (lt, d, t) => { const u = g != null ? cl((lt - g + 0.9) / 1.0) : lt / Math.min(0.6, d * 0.5);
+        switch (p.kind) {
+          case 'katar': return katarSleeve(t, u); case 'chainmail': return chainmail(t, u); case 'steelcap': return steelCap(t, u);
+          case 'baghnakh': return cam(1 + 0.1 * (lt / d), 540, 960, baghNakh(t, u)); case 'chains': return darkBg() + chains(t);
+          default: { const sc = 0.9 + 0.25 * ease(lt / d), gl = u > 0.85 ? star(760, 640, 90 * cl((u - 0.85) * 7), '#fff') : '';
+            const body = { sword: `<g transform="translate(0,300) rotate(25) scale(1.6)">${swordSVG()}</g>`, bow: `<g transform="rotate(-20) scale(0.8)">${bowSVG()}</g>`, chakra: chakraSVG(0, 0, 220, t),
+              trishul: `<g transform="translate(0,350) scale(0.75)">${trishulSVG()}</g>`, gada: `<g transform="translate(0,200) rotate(20) scale(0.9)">${gadaSVG()}</g>`,
+              conch: `<g transform="scale(3)">${S('M-80,0 C-80,-70 60,-90 100,-20 C120,20 80,60 20,60 C-40,60 -80,40 -80,0 Z', '#fbf6ea')}${ln('M-40,0 C0,-30 50,-30 80,-10', 3, '#c9b48a')}</g>`,
+              flute: `<g transform="rotate(-20) scale(1.8)">${S('M-260,-12 L260,-12 L260,12 L-260,12 Z', '#8a5a2a')}${[-150, -100, -50, 0, 50].map((x) => circ(x, 0, 5, OL, 'none', 0)).join('')}${S('M180,-30 C200,-70 240,-80 250,-40 C240,-20 210,-10 190,-10 Z', '#1f6aa8')}</g>`,
+              crown: `<g transform="translate(0,250) scale(2.2)">${mukut({ hair: '#1c120c', turbanColor: GOLD }, false)}</g>` }[p.kind] || '';
+            return darkBg() + `<g transform="translate(540,900) scale(${sc})">${body}</g>` + gl; } } },
+      cues: [[Math.max(0, (g ?? 0.9)), 'flash', { gain: 0.35 }]] };
+  },
+  /** a weapon thrust across a red screen at a word. weapon (katar|sword|arrow), at */
+  strike(p, c) {
+    const a = c.at(p.at) ?? 0.5;
+    return { note: `strike ${p.weapon || 'katar'}`, red: 0.2, flash: true,
+      draw: (lt, d, t) => { const k = ramp(lt, a - 0.6, a); const w = p.weapon === 'sword' ? `<g transform="rotate(90) scale(1.2)">${swordSVG()}</g>` : p.weapon === 'arrow' ? `<g transform="scale(3)">${ln('M-70,0 L70,0', 4, '#3a2a1a')}${S('M70,-9 L92,0 L70,9 Z', '#c9ced6', 'stroke-width="2"')}${S('M-70,0 L-86,-10 L-80,0 L-86,10 Z', '#c8202f', 'stroke-width="2"')}</g>` : katar(0, 0, 1.6);
+        return shaken(lt, [a], 30, `<rect width="1080" height="1920" fill="#3a0a0a"/>` + [0, 1, 2, 3].map((i) => ln(`M${-200 + i * 40},${700 + i * 160} L${300 + 500 * k},${720 + i * 150}`, 6, '#ff9a7a', `opacity="${0.5 * k}"`)).join('') + `<g transform="translate(${-500 + 780 * k},980) rotate(-8)">${w}</g>`); },
+      cues: [[a - 0.5, 'whip', { gain: 0.45 }], [a, 'burst', { gain: 0.5 }]] };
+  },
+  /** metal on metal: sparks + shake at each word. at: ["katar", "lohe"], bg (chainmail|dark), weapon */
+  clash(p, c) {
+    const ts = [].concat(p.at || []).map((w) => c.at(w)).filter((x) => x != null); if (!ts.length) ts.push(0.15);
+    return { note: 'clash', flash: true,
+      draw: (lt, d, t) => shaken(lt, ts, 32, (p.bg === 'dark' ? darkBg('#140c0a') : chainmail(t, 1)) + `<g transform="translate(-80,900) rotate(-12)">${p.weapon === 'sword' ? `<g transform="rotate(90)">${swordSVG()}</g>` : katar(0, 0, 1.4)}</g>` + ts.map((x, i) => sparks(540 + i * 20, 900 + i * 60, lt - x)).join('')),
+      cues: ts.flatMap((x) => [[x, 'burst', { gain: 0.6 }], [x, 'stamp', { gain: 0.45 }]]) };
+  },
+  /** claw / blade slashes over a shocked face. who (victim), set, at */
+  slash(p, c) {
+    const a = c.at(p.at) ?? 0.15;
+    return { note: `slash ${p.who}`, red: 0.15, flash: true,
+      draw: (lt, d, t) => shaken(lt, [a + 0.15], 30, cam(2.4, 540, 850, setByName(p.set || 'shamiana', t, p) + actor(null, { who: p.who || 'afzal', mood: lt > a ? 'shocked' : 'sly', talk: false, arms: castOf(p.who || 'afzal').armsOpen ? 'open' : undefined }, lt, d, t, 540, 860, 0.64)) + slashes((lt - a) / 0.5)),
+      cues: [[a, 'whip', { gain: 0.5 }], [a + 0.15, 'burst', { gain: 0.55 }]] };
+  },
+  /** a warrior charges at the camera with a raised weapon. who, set, weapon (sword|gada|none) */
+  attack(p, c) {
+    const who = castOf(p.who);
+    return { note: `attack ${p.who}`, red: 0.12, flash: p.flash,
+      draw: (lt, d, t) => { const z = 0.95 + 0.9 * ease(lt / d), armA = -28 + Math.sin(t * 6) * 4, [hx, hy] = handPos(who, 540, 860, 0.64, armA, 1);
+        const wpn = p.weapon === 'none' ? '' : p.weapon === 'gada' ? `<g transform="translate(${hx},${hy}) rotate(20) scale(0.5)">${S('M-12,-200 L12,-200 L14,600 L-14,600 Z', GOLD_D) + S('M0,-520 C150,-520 170,-260 0,-190 C-170,-260 -150,-520 0,-520 Z', GOLD)}</g>` : talwar(hx, hy - 60, 22, 0.8);
+        return shaken(lt, [0.2], 16, cam(z, 540, 900, setByName(p.set || 'shamiana', t, p) + actor(null, { who: p.who, mood: 'angry', arms: 'raised', shot: 'wide' }, lt, d, t, 540, 860, 0.64) + wpn)); },
+      cues: [[0.1, 'whip', { gain: 0.4 }]] };
+  },
+  /** a hero blocks with a sword: swing + sparks at a word. who, set, at */
+  block(p, c) {
+    const a = c.at(p.at) ?? 0.5;
+    return { note: `block ${p.who}`, flash: true,
+      draw: (lt, d, t) => shaken(lt, [a], 30, cam(1.35, 540, 900, setByName(p.set || 'forest', t, p) + actor(null, { who: p.who, mood: 'determined', shot: 'medium', talk: false }, lt, d, t, 540, 800, 1.0)) + talwar(300, 1250, 35 + 20 * ramp(lt, a - 0.3, a), 1.3) + sparks(620, 760, lt - a)),
+      cues: [[a, 'stamp', { gain: 0.55 }], [a, 'burst', { gain: 0.45 }]] };
+  },
+  /** the story map: a red route between places. route [start, (via), end], places (extra labels), at (route starts on this word) */
+  map(p, c) {
+    const a = c.at(p.at) ?? 0.2, r = p.route || [], r0 = r[0], r1 = r[r.length - 1], via = r.length > 2 ? r[1] : null;
+    return { note: `map ${r.join(' → ')}`, flash: p.flash,
+      draw: (lt, d, t) => { const P0 = PLACES[r0] || [540, 900], P1 = PLACES[r1] || P0; const u = ramp(lt, a, a + Math.min(1.6, Math.max(0.8, d - a - 0.2)));
+        const fx = P0[0] + (P1[0] - P0[0]) * u, fy = P0[1] + (P1[1] - P0[1]) * u; return cam(1.15 + 0.1 * u, fx, fy, storyMap(t, u, r0, r1, p.places || [], via)); },
+      cues: [[a, 'pen', { gain: 0.5 }]] };
+  },
+  /** quick battle montage (cuts every ~0.6 s with shakes). kind, enemy, set (kurukshetra|haldighati|army) */
+  battle(p, c) {
+    return { note: `battle ${kindOf(p)}`, flash: true,
+      draw: (lt, d, t) => { const seg = Math.floor(lt / 0.6), u = lt - seg * 0.6; let o;
+        switch (seg % 4) {
+          case 0: o = cam(1.2, 540, 1400, charge(t, 0, kindOf(p), p.enemy || '#2f5a3c')); break;
+          case 1: o = darkBg('#140c0a') + `<g transform="translate(540,900)"><g transform="rotate(-40)">${swordSVG()}</g><g transform="rotate(40) scale(-1,1)">${swordSVG()}</g></g>` + sparks(540, 560, u); break;
+          case 2: o = cam(1.1, 540, 960, setByName(p.set || 'kurukshetra', t, { arrows: 1 })) + arrows(t, 1); break;
+          default: o = cam(1.15, 540, 1400, charge(t, 1, kindOf(p), p.enemy || '#2f5a3c'));
+        }
+        return shaken(u, [0.02], 20, o) + (u < 0.06 ? `<rect width="1080" height="1920" fill="#fff" opacity="0.5"/>` : ''); },
+      cues: Array.from({ length: 8 }, (_, i) => [i * 0.6, i % 2 ? 'burst' : 'whip', { gain: 0.4 }]) };
+  },
+  /** big text slammed over a darkened set. text, sub, set, color */
+  bigtext(p, c) {
+    const a = c.at(p.at) ?? 0.1;
+    return { note: `bigtext ${p.text}`, flash: true,
+      draw: (lt, d, t) => { const k = lt < a ? 0 : Math.min(1, (lt - a) / 0.18), sc = 1.6 - 0.6 * ease(k);
+        return setByName(p.set || 'darbar', t, p) + `<rect width="1080" height="1920" fill="#0b0a12" opacity="0.55"/>` + (k > 0 ? `<g transform="translate(540,860) scale(${sc}) translate(-540,-860)" opacity="${k}">${titleText(540, 860, fit(p.text, 1000, 170), p.text || '', p.color === 'white' ? '#fff4dc' : '#ffcc33', 20)}${p.sub ? titleText(540, 990, 64, p.sub, '#fff4dc', 12) : ''}</g>` : ''); },
+      cues: [[a, 'stamp', { gain: 0.6 }]] };
+  },
+  /** the hero shot: a character in glory with a flag. who, set (fortDawn), flag (true), overlay (petals), mood */
+  hero(p, c) {
+    return { note: `hero ${p.who}`, flash: p.flash ?? true,
+      draw: (lt, d, t) => cam(1 + 0.12 * ease(lt / d), 540, 930, setByName(p.set || 'fortDawn', t, p) + (p.flag !== false ? bhagwa(820, 340, t, 1.1) : '') + actor(null, { who: p.who, mood: p.mood || 'proud', talk: p.talk ?? false }, lt, d, t, 540, 820, 1.0)) + overlay(p.overlay, t),
+      cues: [[0.1, 'boom', { gain: 0.35 }]] };
+  },
+  /** a god appears in divine light: halo, rays, petals. who, set (devlok), arms (bless) */
+  divine(p, c) {
+    return { note: `divine ${p.who}`, flash: true,
+      draw: (lt, d, t) => { const k = ease(lt / 0.8); return cam(1 + 0.1 * ease(lt / d), 540, 930, setByName(p.set || 'devlok', t, p) + `<circle cx="540" cy="760" r="${520 * k}" fill="#fff6c8" opacity="0.45"/>` + `<g opacity="${k}">` + actor(null, { who: p.who, mood: p.mood || 'divine', arms: p.arms, talk: p.talk ?? false, shot: 'wide' }, lt, d, t, 540, 820, castOf(p.who).armsOpen || p.arms ? 0.64 : 0.9) + '</g>') + petals(t); },
+      cues: [[0.05, 'flash', { gain: 0.4 }]] };
+  },
+  /** follow card at the end: hero + "Follow करो" button with a bell. who, set, text, sub */
+  endcard(p, c) {
+    const a = c.at(p.at) ?? 0.3;
+    return { note: 'end card', flash: p.flash,
+      draw: (lt, d, t) => { const k = ease((lt - a) / 0.3), ring = Math.sin(t * 18) * 14 * (1 - ramp(lt, a + 0.4, a + 1.2));
+        return cam(1.05, 540, 930, setByName(p.set || 'fortDawn', t, p) + actor(null, { who: p.who || 'narrator', mood: 'smile', talk: true, talkEnd: c.lineEnd - c.st }, lt, d, t, 540, 820, 0.9)) +
+          (k > 0 ? `<g transform="translate(540,1180) scale(${k})"><rect x="-330" y="-70" width="660" height="140" rx="70" fill="#c8202f" stroke="${OL}" stroke-width="6"/>${titleText(-30, 26, 70, p.text || 'फ़ॉलो करो', '#fff4dc', 10)}<g transform="translate(230,0) rotate(${ring})">${S('M-34,30 C-34,-30 -20,-50 0,-50 C20,-50 34,-30 34,30 L44,40 L-44,40 Z', '#ffcc33')}${circ(0, 48, 10, '#ffcc33')}</g></g>` + (p.sub ? titleText(540, 1340, 56, p.sub, '#ffcc33', 12) : '') : ''); },
+      cues: [[a, 'pop'], [a + 0.4, 'sparkle', { dur: 0.6 }]] };
+  },
+  /** the thumbnail (rendered with ?cover=1). title, sub, left + right (face-off) or who (hero), set */
+  cover(p) {
+    return { note: 'cover', draw: (lt, d, t) => {
+      let o = p.left && p.right ? SCENES.faceoff({ left: p.left, right: p.right, leftSet: p.leftSet, rightSet: p.rightSet }, { at: () => null }).draw(0.01, 1, 2) : cam(1.25, 540, 860, setByName(p.set || 'fortDawn', 2, p) + (p.flag ? bhagwa(820, 340, 2, 1.1) : '') + actor(null, { who: p.who || 'shivaji', mood: p.mood || 'determined', talk: false }, 0, 1, 2, 540, 820, 1.0));
+      o += `<defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0604" stop-opacity="0.95"/><stop offset="1" stop-color="#0a0604" stop-opacity="0"/></linearGradient><linearGradient id="bg2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0a0604" stop-opacity="0.95"/><stop offset="1" stop-color="#0a0604" stop-opacity="0"/></linearGradient></defs><rect width="1080" height="560" fill="url(#tg)"/><rect y="1400" width="1080" height="520" fill="url(#bg2)"/>`;
+      const [t1, t2] = String(p.title || '').split('|');
+      o += titleText(540, 200, fit(t1, 1000, 120), t1 || '', '#fff4dc', 18) + (t2 ? titleText(540, 350, fit(t2, 1000, 134), t2, '#ffcc33', 20) : '');
+      if (p.sub) o += titleText(540, 1760, fit(p.sub, 1000, 72), p.sub, '#ff8a1e', 14);
+      return o; }, cues: [] };
+  },
+};
+const SCENE_TYPES = Object.keys(SCENES);

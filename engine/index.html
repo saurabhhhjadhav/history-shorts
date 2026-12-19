@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>History Shorts</title>
+<style>
+@font-face { font-family: 'NotoDeva'; font-weight: 700; src: url('fonts/noto-sans-devanagari-700.ttf') format('truetype'); }
+html, body { margin: 0; background: #111; }
+#root { width: 1080px; height: 1920px; }
+body:not(.capture) #root { transform-origin: 0 0; transform: scale(calc(100vh / 1920px)); }
+#lbl { position: fixed; left: 0; top: 0; background: #000; color: #fff; font: 700 60px sans-serif; padding: 8px 18px; display: none; }
+#play { position: fixed; left: 50%; top: 40%; font: 700 28px sans-serif; padding: 18px 36px; border: 0; border-radius: 40px; background: #FFCC33; cursor: pointer; }
+</style></head>
+<body>
+<div id="root"></div><div id="lbl"></div><button id="play" hidden>▶ PLAY</button>
+<script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+<script src="src/core.js"></script>
+<script src="src/characters.js"></script>
+<script src="src/sets.js"></script>
+<script src="src/sets2.js"></script>
+<script src="src/captions.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body></html>

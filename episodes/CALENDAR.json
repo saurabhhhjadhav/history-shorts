@@ -1,0 +1,263 @@
+{
+ "note": "MM-DD = every year; YYYY-MM-DD = that date only (lunar festivals move: add next year's dates, or let the writer's web search find them). lead = start this many days before; max = number of videos.",
+ "events": [
+  {
+   "date": "02-19",
+   "name": "Shiv Jayanti",
+   "series": "Shivaji Maharaj",
+   "lead": 3,
+   "max": 3,
+   "angles": [
+    "birth at Shivneri and Jijabai's dreams",
+    "the oath at Rohideshwar (Torna, age 16)",
+    "how a boy built Swarajya"
+   ]
+  },
+  {
+   "date": "02-04",
+   "name": "Sinhagad Din (Tanaji Malusare)",
+   "series": "Maratha Empire",
+   "lead": 1,
+   "max": 1,
+   "angles": [
+    "Tanaji at Kondhana: \"Gad aala pan Sinha gela\""
+   ]
+  },
+  {
+   "date": "03-11",
+   "name": "Chhatrapati Sambhaji Maharaj Balidan Din",
+   "series": "Maratha Empire",
+   "lead": 1,
+   "max": 1,
+   "angles": [
+    "Sambhaji Maharaj's courage before Aurangzeb"
+   ]
+  },
+  {
+   "date": "05-09",
+   "name": "Maharana Pratap Jayanti (9 May 1540)",
+   "series": "Maharana Pratap",
+   "lead": 2,
+   "max": 2,
+   "angles": [
+    "the vow never to bow to the Mughals",
+    "Chetak and Haldighati"
+   ]
+  },
+  {
+   "date": "05-14",
+   "name": "Chhatrapati Sambhaji Maharaj Jayanti",
+   "series": "Maratha Empire",
+   "lead": 1,
+   "max": 1,
+   "angles": [
+    "the warrior-scholar prince who wrote Budhbhushan"
+   ]
+  },
+  {
+   "date": "06-06",
+   "name": "Shivrajyabhishek Din (Raigad, 1674)",
+   "series": "Shivaji Maharaj",
+   "lead": 2,
+   "max": 2,
+   "angles": [
+    "the coronation at Raigad",
+    "why Shivaji Maharaj needed a coronation"
+   ]
+  },
+  {
+   "date": "06-18",
+   "name": "Battle of Haldighati anniversary (1576)",
+   "series": "Maharana Pratap",
+   "lead": 1,
+   "max": 1,
+   "angles": [
+    "Haldighati: Pratap vs Man Singh"
+   ]
+  },
+  {
+   "date": "11-10",
+   "name": "Shivpratap Din (Afzal Khan vadh, 1659)",
+   "series": "Shivaji Maharaj",
+   "lead": 1,
+   "max": 1,
+   "angles": [
+    "the Pratapgad meeting from Jiva Mahala's eyes"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "name": "Makar Sankranti",
+   "series": "Mahabharata",
+   "lead": 2,
+   "max": 1,
+   "angles": [
+    "Bhishma waited on the bed of arrows for Uttarayan"
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "name": "Vasant Panchami",
+   "series": "Gods & Devotion",
+   "lead": 1,
+   "max": 1,
+   "angles": [
+    "Saraswati: why the goddess of knowledge holds a veena"
+   ]
+  },
+  {
+   "date": "2027-03-06",
+   "name": "Maha Shivratri",
+   "series": "Gods & Devotion",
+   "lead": 3,
+   "max": 3,
+   "angles": [
+    "Shiva drinks the poison (Neelkanth)",
+    "Shiva and Parvati's wedding",
+    "Ganga in Shiva's hair"
+   ]
+  },
+  {
+   "date": "2027-03-22",
+   "name": "Holi",
+   "series": "Gods & Devotion",
+   "lead": 3,
+   "max": 2,
+   "angles": [
+    "Prahlad and Holika",
+    "Narasimha saves Prahlad"
+   ]
+  },
+  {
+   "date": "2027-04-07",
+   "name": "Gudi Padwa",
+   "series": "Maratha Empire",
+   "lead": 2,
+   "max": 1,
+   "angles": [
+    "why Maharashtra raises the gudi"
+   ]
+  },
+  {
+   "date": "2027-04-15",
+   "name": "Ram Navami",
+   "series": "Ramayana",
+   "lead": 3,
+   "max": 3,
+   "angles": [
+    "birth of Ram in Ayodhya",
+    "Ram breaks Shiva's bow at Sita's swayamvar",
+    "Ram chooses exile for his father's word"
+   ]
+  },
+  {
+   "date": "2027-04-20",
+   "name": "Hanuman Jayanti",
+   "series": "Ramayana",
+   "lead": 3,
+   "max": 2,
+   "angles": [
+    "Hanuman leaps to Lanka",
+    "Hanuman lifts the Sanjeevani mountain"
+   ]
+  },
+  {
+   "date": "2027-05-08",
+   "name": "Parshuram Jayanti",
+   "series": "Gods & Devotion",
+   "lead": 1,
+   "max": 1,
+   "angles": [
+    "Parshuram, the warrior sage"
+   ]
+  },
+  {
+   "date": "2027-05-14",
+   "name": "Sita Navami",
+   "series": "Ramayana",
+   "lead": 1,
+   "max": 1,
+   "angles": [
+    "Sita in the Ashoka Vatika"
+   ]
+  },
+  {
+   "date": "2027-06-07",
+   "name": "Maharana Pratap Jayanti (tithi)",
+   "series": "Maharana Pratap",
+   "lead": 2,
+   "max": 1,
+   "angles": [
+    "Pratap's years in the Aravalli forests"
+   ]
+  },
+  {
+   "date": "2027-08-17",
+   "name": "Raksha Bandhan",
+   "series": "Mahabharata",
+   "lead": 2,
+   "max": 1,
+   "angles": [
+    "Krishna and Draupadi's rakhi"
+   ]
+  },
+  {
+   "date": "2027-08-25",
+   "name": "Krishna Janmashtami",
+   "series": "Mahabharata",
+   "lead": 3,
+   "max": 3,
+   "angles": [
+    "Krishna's birth in Kamsa's prison",
+    "Krishna lifts Govardhan",
+    "Krishna's Gita on the battlefield"
+   ]
+  },
+  {
+   "date": "2027-09-04",
+   "name": "Ganesh Chaturthi",
+   "series": "Gods & Devotion",
+   "lead": 3,
+   "max": 3,
+   "angles": [
+    "how Ganesha got the elephant head",
+    "Ganesha writes the Mahabharata",
+    "Lokmanya Tilak's public Ganeshotsav (1893)"
+   ]
+  },
+  {
+   "date": "2027-10-01",
+   "name": "Navratri begins",
+   "series": "Gods & Devotion",
+   "lead": 1,
+   "max": 2,
+   "angles": [
+    "Durga and Mahishasura"
+   ]
+  },
+  {
+   "date": "2027-10-09",
+   "name": "Dussehra (Vijayadashami)",
+   "series": "Ramayana",
+   "lead": 3,
+   "max": 3,
+   "angles": [
+    "Ram vs Ravana: the final battle",
+    "why Ravana had ten heads",
+    "Shami tree and the Pandavas' weapons"
+   ]
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Diwali",
+   "series": "Ramayana",
+   "lead": 3,
+   "max": 3,
+   "angles": [
+    "Ram returns to Ayodhya",
+    "Krishna defeats Narakasura",
+    "Shivaji Maharaj's Diwali at Raigad (shown only if well sourced)"
+   ]
+  }
+ ]
+}

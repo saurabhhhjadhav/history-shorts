@@ -1,0 +1,58 @@
+{
+ "name": "Itihaas ki Kahaniyan",
+ "badge": "DAY {n}",
+ "welcome": false,
+ "welcomes": [],
+ "rotation": [
+  "Shivaji Maharaj",
+  "Ramayana",
+  "Maharana Pratap",
+  "Mahabharata",
+  "Gods & Devotion",
+  "Shivaji Maharaj",
+  "Indian Heroes",
+  "Ramayana",
+  "Mahabharata",
+  "Maratha Empire"
+ ],
+ "niche_share": 0.6,
+ "outro": true,
+ "outros": [
+  [
+   "Itihaas se judi aur romaanchak story ke liye... follow karein!",
+   "इतिहास से जुड़ी और रोमांचक स्टोरी के लिए... फ़ॉलो करें!",
+   "*इतिहास से जुड़ी | और *रोमांचक स्टोरी | *फ़ॉलो करें!"
+  ]
+ ],
+ "outro_post": "\n\n🚩 इतिहास से जुड़ी और रोमांचक स्टोरी के लिए फॉलो करें!",
+ "series_hero": {
+  "Shivaji Maharaj": [
+   "shivaji",
+   "fortDawn"
+  ],
+  "Maratha Empire": [
+   "shivaji",
+   "fortDawn"
+  ],
+  "Maharana Pratap": [
+   "pratap",
+   "haldighati"
+  ],
+  "Ramayana": [
+   "hanuman",
+   "palace"
+  ],
+  "Mahabharata": [
+   "krishna",
+   "kurukshetra"
+  ],
+  "Gods & Devotion": [
+   "shiva",
+   "kailash"
+  ],
+  "Indian Heroes": [
+   "narrator",
+   "fortDawn"
+  ]
+ }
+}

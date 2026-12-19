@@ -1,0 +1,397 @@
+{
+ "topic": "Afzal Khan vadh - Pratapgad 1659",
+ "series": "Shivaji Maharaj",
+ "event": null,
+ "music": "none",
+ "cover": {
+  "title": "गले मिलने आया...|या मारने?",
+  "sub": "अफ़ज़ल ख़ान वध · प्रतापगढ़ 1659",
+  "left": "afzal",
+  "right": "shivaji",
+  "leftSet": "shamiana",
+  "rightSet": "forest"
+ },
+ "sources": [
+  "Jadunath Sarkar, Shivaji and His Times (1919)",
+  "Encyclopaedia Britannica: Shivaji",
+  "Sabhasad Bakhar (1697)"
+ ],
+ "lines": [
+  {
+   "text": "Ek aadmi gale milne aaya... aur uski aasteen mein maut chhupi thi.",
+   "tts": "एक आदमी गले मिलने आया... और उसकी आस्तीन में मौत छिपी थी।",
+   "caps": "एक *आदमी | गले *मिलने आया | उसकी *आस्तीन में | *मौत छिपी थी",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "afzal",
+     "set": "shamiana",
+     "shot": "eyes",
+     "mood": "sly",
+     "talk": false,
+     "red": 0.15
+    },
+    {
+     "type": "prop",
+     "from": "aasteen",
+     "kind": "katar",
+     "glintAt": "thi"
+    }
+   ]
+  },
+  {
+   "text": "Solah sau unsath. Bijapur ka sabse khoonkhaar sardaar, Afzal Khan... hazaaron sainikon ke saath, Shivaji Maharaj ko khatm karne nikla.",
+   "tts": "सोलह सौ उनसठ। बीजापुर का सबसे ख़ूँख़ार सरदार, अफ़ज़ल ख़ान... हज़ारों सैनिकों के साथ, शिवाजी महाराज को ख़त्म करने निकला।",
+   "caps": "सोलह सौ *उनसठ | *बीजापुर का | सबसे *ख़ूँख़ार सरदार | *अफ़ज़ल ख़ान | *हज़ारों सैनिक | *ख़त्म करने",
+   "scenes": [
+    {
+     "type": "date",
+     "big": "१६५९",
+     "sub": "बीजापुर",
+     "set": "darbar"
+    },
+    {
+     "type": "talk",
+     "from": "sabse",
+     "who": "afzal",
+     "set": "darbar",
+     "shot": "wide",
+     "arms": "down",
+     "mood": "sly"
+    },
+    {
+     "type": "march",
+     "from": "hazaaron"
+    }
+   ]
+  },
+  {
+   "text": "Usne qasam khaai thi... Shivaji ko zanjeeron mein baandhkar laaunga.",
+   "tts": "उसने क़सम खाई थी... शिवाजी को ज़ंजीरों में बाँधकर लाऊँगा।",
+   "caps": "उसने *क़सम | शिवाजी को *ज़ंजीरों | *बाँधकर लाऊँगा",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "afzal",
+     "set": "darbar",
+     "shot": "close",
+     "mood": "angry",
+     "red": 0.12
+    },
+    {
+     "type": "prop",
+     "from": "zanjeeron",
+     "kind": "chains"
+    }
+   ]
+  },
+  {
+   "text": "Uske paas thi vishaal sena. Aur Shivaji ke paas? Sirf Sahyadri ke jungle... aur tez dimaag.",
+   "tts": "उसके पास थी विशाल सेना। और शिवाजी के पास? सिर्फ़ सह्याद्रि के जंगल... और तेज़ दिमाग़।",
+   "caps": "*विशाल सेना | और *शिवाजी के पास? | *सह्याद्रि के जंगल | तेज़ *दिमाग़",
+   "scenes": [
+    {
+     "type": "march"
+    },
+    {
+     "type": "talk",
+     "from": "Aur",
+     "who": "shivaji",
+     "set": "forest",
+     "shot": "medium",
+     "talk": false,
+     "mood": "calm",
+     "overlay": "leaves"
+    },
+    {
+     "type": "talk",
+     "from": "tez",
+     "who": "shivaji",
+     "set": "forest",
+     "shot": "close",
+     "talk": false,
+     "mood": "determined"
+    }
+   ]
+  },
+  {
+   "text": "Maharaj ne khule maidaan mein ladne se inkaar kar diya. Woh Khan ko kheench laaye... Pratapgad ke ghane junglon mein.",
+   "tts": "महाराज ने खुले मैदान में लड़ने से इनकार कर दिया। वो ख़ान को खींच लाए... प्रतापगढ़ के घने जंगलों में।",
+   "caps": "खुले *मैदान में | *इनकार कर दिया | ख़ान को *खींच लाए | *घने जंगलों में",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "shivaji",
+     "set": "forest",
+     "shot": "close",
+     "talk": false,
+     "headShake": true,
+     "mood": "determined",
+     "flash": true
+    },
+    {
+     "type": "map",
+     "at": "kheench",
+     "route": [
+      "bijapur",
+      "pratapgad"
+     ],
+     "from": "Woh"
+    },
+    {
+     "type": "march",
+     "from": "ghane",
+     "dense": "grow",
+     "dark": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Tab Khan ne chaal chali. Sandesh bheja... aao, gale milkar sulah kar lete hain.",
+   "tts": "तब ख़ान ने चाल चली। संदेश भेजा... आओ, गले मिलकर सुलह कर लेते हैं।",
+   "caps": "ख़ान ने *चाल चली | *संदेश भेजा | आओ, *गले मिलकर | *सुलह कर लें",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "afzal",
+     "set": "shamiana",
+     "shot": "medium",
+     "mood": "sly",
+     "arms": "down"
+    },
+    {
+     "type": "letter",
+     "from": "aao",
+     "line1": "आओ, गले मिलकर",
+     "line2": "सुलह कर लें",
+     "set": "shamiana"
+    }
+   ]
+  },
+  {
+   "text": "Sab jaante the, yeh jaal hai. Phir bhi Maharaj ne haan kaha.",
+   "tts": "सब जानते थे, ये जाल है। फिर भी महाराज ने हाँ कहा।",
+   "caps": "सब *जानते थे | ये *जाल है | फिर भी *हाँ कहा",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "shivaji",
+     "set": "forest",
+     "shot": "close",
+     "talk": false,
+     "squintAt": "jaal",
+     "nodAt": "haan",
+     "mood": "calm"
+    }
+   ]
+  },
+  {
+   "text": "Das November. Pratapgad ke neeche, ek shamiyana. Dono akele... bina hathiyaar.",
+   "tts": "दस नवंबर। प्रतापगढ़ के नीचे, एक शामियाना। दोनों अकेले... बिना हथियार।",
+   "caps": "*दस नवंबर | *प्रतापगढ़ के नीचे | एक *शामियाना | दोनों *अकेले | बिना *हथियार",
+   "scenes": [
+    {
+     "type": "fort",
+     "mood": "dusk"
+    },
+    {
+     "type": "place",
+     "from": "ek",
+     "set": "shamiana",
+     "overlay": "dust"
+    }
+   ]
+  },
+  {
+   "text": "Par Maharaj taiyaar the. Angarkhe ke neeche lohe ka kavach, pagdi mein faulaad... aur mutthi mein chhupe baghnakh.",
+   "tts": "पर महाराज तैयार थे। अंगरखे के नीचे लोहे का कवच, पगड़ी में फ़ौलाद... और मुट्ठी में छिपे बाघनख।",
+   "caps": "पर महाराज *तैयार थे | लोहे का *कवच | पगड़ी में *फ़ौलाद | मुट्ठी में *बाघनख",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "shivaji",
+     "set": "forest",
+     "shot": "close",
+     "talk": false,
+     "mood": "determined"
+    },
+    {
+     "type": "prop",
+     "from": "Angarkhe",
+     "kind": "chainmail"
+    },
+    {
+     "type": "prop",
+     "from": "pagdi",
+     "kind": "steelcap"
+    },
+    {
+     "type": "prop",
+     "from": "mutthi",
+     "kind": "baghnakh"
+    }
+   ]
+  },
+  {
+   "text": "Khan ne baahen phailaai... gale lagaaya... aur agle hi pal, kataar chala di!",
+   "tts": "ख़ान ने बाँहें फैलाईं... गले लगाया... और अगले ही पल, कटार चला दी!",
+   "caps": "बाँहें *फैलाईं | *गले लगाया | अगले ही *पल | कटार *चला दी!",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "afzal",
+     "set": "shamiana",
+     "shot": "wide",
+     "arms": "opening",
+     "mood": "sly"
+    },
+    {
+     "type": "talk",
+     "from": "gale",
+     "who": "shivaji",
+     "set": "shamiana",
+     "shot": "medium",
+     "talk": false,
+     "mood": "determined"
+    },
+    {
+     "type": "talk",
+     "from": "agle",
+     "who": "afzal",
+     "set": "shamiana",
+     "shot": "eyes",
+     "mood": "sly",
+     "talk": false,
+     "red": 0.3
+    },
+    {
+     "type": "strike",
+     "from": "kataar",
+     "weapon": "katar",
+     "at": "chala"
+    }
+   ]
+  },
+  {
+   "text": "Kataar takraai... lohe se.",
+   "tts": "कटार टकराई... लोहे से।",
+   "caps": "कटार *टकराई | *लोहे से",
+   "scenes": [
+    {
+     "type": "clash",
+     "at": [
+      "takraai",
+      "lohe"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Aur phir... sher ne panja maara.",
+   "tts": "और फिर... शेर ने पंजा मारा।",
+   "caps": "और *फिर | शेर ने *पंजा मारा",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "shivaji",
+     "set": "forest",
+     "shot": "eyes",
+     "talk": false,
+     "mood": "angry",
+     "red": 0.3
+    },
+    {
+     "type": "slash",
+     "from": "sher",
+     "who": "afzal",
+     "set": "shamiana",
+     "at": "panja"
+    }
+   ]
+  },
+  {
+   "text": "Khan ka angrakshak Sayyid Banda talwaar lekar jhapta... par Jiva Mahala ne use wahin rok diya.",
+   "tts": "ख़ान का अंगरक्षक सैयद बंडा तलवार लेकर झपटा... पर जीवा महाला ने उसे वहीं रोक दिया।",
+   "caps": "अंगरक्षक *सैयद बंडा | तलवार लेकर *झपटा | पर *जीवा महाला ने | वहीं *रोक दिया",
+   "scenes": [
+    {
+     "type": "attack",
+     "who": "sayyid",
+     "set": "shamiana",
+     "weapon": "sword"
+    },
+    {
+     "type": "block",
+     "from": "par",
+     "who": "jiva",
+     "set": "forest",
+     "at": "rok"
+    }
+   ]
+  },
+  {
+   "text": "Isiliye aaj bhi kehte hain... hota Jiva, mhanun vaachla Shiva.",
+   "tts": "इसीलिए आज भी कहते हैं... होता जीवा, म्हणून वाचला शिवा।",
+   "caps": "आज भी *कहते हैं | होता *जीवा | म्हणून वाचला *शिवा",
+   "scenes": [
+    {
+     "type": "duo",
+     "left": "jiva",
+     "right": "shivaji",
+     "set": "forest",
+     "leftMood": "proud",
+     "rightMood": "smile",
+     "talker": "none",
+     "overlay": "leaves"
+    }
+   ]
+  },
+  {
+   "text": "Top garji. Jungle se maawle toot pade. Aur jo sena Shivaji ko pakadne aayi thi... woh khud bikhar gayi.",
+   "tts": "तोप गरजी। जंगल से मावले टूट पड़े। और जो सेना शिवाजी को पकड़ने आई थी... वो ख़ुद बिखर गई।",
+   "caps": "तोप *गरजी | *मावले टूट पड़े | जो सेना *पकड़ने आई | ख़ुद *बिखर गई",
+   "scenes": [
+    {
+     "type": "fort",
+     "mood": "dusk",
+     "cannonAt": "garji"
+    },
+    {
+     "type": "charge",
+     "from": "Jungle",
+     "kind": "maratha"
+    },
+    {
+     "type": "charge",
+     "from": "Aur",
+     "kind": "maratha",
+     "flee": true
+    }
+   ]
+  },
+  {
+   "text": "Yaad rakhna... sher se gale milna, aasaan nahi hota.",
+   "tts": "याद रखना... शेर से गले मिलना, आसान नहीं होता।",
+   "caps": "याद *रखना | शेर से *गले मिलना | *आसान नहीं होता",
+   "scenes": [
+    {
+     "type": "hero",
+     "who": "shivaji",
+     "set": "fortDawn"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "गले मिलने आया था... या मारने? | अफ़ज़ल ख़ान वध 1659 #shorts",
+  "description": "1659, प्रतापगढ़: अफ़ज़ल ख़ान का धोखा, शिवाजी महाराज का बाघनख और जीवा महाला की बहादुरी। होता जीवा, म्हणून वाचला शिवा! 🚩\n#ShivajiMaharaj #AfzalKhan #Pratapgad #MarathaHistory #shorts",
+  "tags": [
+   "Shivaji Maharaj",
+   "Afzal Khan",
+   "Pratapgad",
+   "Maratha history",
+   "Hindi story",
+   "shorts"
+  ]
+ }
+}
