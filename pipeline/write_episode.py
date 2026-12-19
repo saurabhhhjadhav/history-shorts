@@ -10,7 +10,7 @@ Then: Claude writes the episode JSON (rules: episodes/EPISODE_GUIDE.md, referenc
 check_episode() validates it, run_day.test_render() renders it once with estimated timing; any error goes back to Claude
 (up to 3 rounds). The result is saved as episodes/day-XXX.json (committed by the workflow).
 
-Env: ANTHROPIC_API_KEY (required) · ANTHROPIC_MODEL (default claude-sonnet-5-5) · WRITER_WEB_SEARCH (1 = allowed, default)
+Env: ANTHROPIC_API_KEY (required) · ANTHROPIC_MODEL (default claude-opus-5-5) · ANTHROPIC_EFFORT (default medium) · WRITER_WEB_SEARCH (1 = allowed, default)
 Manual: python pipeline/write_episode.py --day 7 [--topic "Tanaji at Sinhagad"] [--dry] (print the chosen topic only)
 """
 import argparse, datetime as dt, json, os, re, sys, time
@@ -144,13 +144,16 @@ def call_claude(messages, system, web=True):
     import requests
     key = os.environ.get('ANTHROPIC_API_KEY')
     if not key: raise SystemExit('ANTHROPIC_API_KEY is not set (GitHub secret): the writer cannot write the episode')
-    body = {'model': os.environ.get('ANTHROPIC_MODEL', 'claude-sonnet-5-5'), 'max_tokens': 16000, 'system': system, 'messages': messages}
+    body = {'model': os.environ.get('ANTHROPIC_MODEL') or 'claude-opus-5-5', 'max_tokens': 16000, 'system': system, 'messages': messages}
+    eff = os.environ.get('ANTHROPIC_EFFORT') or 'medium'
+    if eff != 'none': body['output_config'] = {'effort': eff}
     if web and os.environ.get('WRITER_WEB_SEARCH', '1') == '1': body['tools'] = [{'type': 'web_search_20250305', 'name': 'web_search', 'max_uses': 5}]
     for attempt in range(4):
         r = requests.post('https://api.anthropic.com/v1/messages', headers={'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'}, json=body, timeout=600)
         if r.ok: break
         log(f'Claude API {r.status_code}: {r.text[:300]}')
         if r.status_code == 400 and 'tools' in body and 'web_search' in r.text: body.pop('tools'); continue
+        if r.status_code == 400 and 'output_config' in body and 'effort' in r.text: body.pop('output_config'); continue
         if r.status_code in (401, 403, 404): raise SystemExit(f'Claude API refused the request ({r.status_code}): check ANTHROPIC_API_KEY / ANTHROPIC_MODEL')
         time.sleep(15 * (attempt + 1))
     else: raise SystemExit('Claude API failed 4 times')

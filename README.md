@@ -6,7 +6,7 @@ Every day at **9:00 AM IST** GitHub Actions:
    - **Festival or anniversary coming up?** It makes 1–3 videos in the days before, each with a different story. Examples: Shiv Jayanti, Ram Navami, Hanuman Jayanti, Janmashtami, Ganesh Chaturthi, Dussehra, Diwali, Maha Shivratri, Holi, Shivrajyabhishek, Haldighati… (see `episodes/CALENDAR.json`).
    - **Otherwise** it rotates through the series: Shivaji Maharaj → Ramayana → Maharana Pratap → Mahabharata → Gods & Devotion → … It takes the next topic not made yet from `episodes/TOPICS.md`, which has over 100 topics.
    - **About 60% are niche stories** most people have never heard, like Umberkhind, Hirkani, Hakim Khan Sur, Bhim and Hanuman, or Rani Naiki Devi. The rest are the famous ones. Change the share with `niche_share` in `episodes/SERIES.json`.
-2. **Writes the episode** with Claude (`pipeline/write_episode.py`).
+2. **Writes the episode** with Claude Opus 5.5 at medium effort (`pipeline/write_episode.py`).
    - Covers the Hindi narration, captions, scenes timed to spoken words, cover, sources, post title and description.
    - It follows `episodes/EPISODE_GUIDE.md` and the reference `episodes/examples/pratapgad.json`.
    - It is checked and test-rendered. Any error goes back to Claude to fix (up to 3 rounds).
@@ -27,13 +27,14 @@ Nothing to do by hand. To check on it: **Actions** tab → latest run → `rende
 
    | Secret | What |
    |---|---|
-   | `ANTHROPIC_API_KEY` | Claude API key (console.anthropic.com). Writes the daily script, roughly a few US cents per episode. |
+   | `ANTHROPIC_API_KEY` | Claude API key (console.anthropic.com). Writes the daily script. |
    | `ELEVENLABS_API_KEY` | ElevenLabs API key (same as ai-100-days) |
    | `ELEVENLABS_VOICE_ID` | The voice you used for the Pratapgad reel |
    | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REFRESH_TOKEN` | Same Google OAuth values as ai-100-days |
 
    Optional *variables*:
-   - `ANTHROPIC_MODEL` (default `claude-sonnet-5-5`)
+   - `ANTHROPIC_MODEL` (default `claude-opus-5-5`)
+   - `ANTHROPIC_EFFORT` (default `medium`; `low`, `high` also work)
    - `VOICE_SPEED` (default `1.12`)
    - `DRIVE_FOLDER_NAME` (default `History Series - Ready to post`)
    - `ELEVENLABS_MODEL`
