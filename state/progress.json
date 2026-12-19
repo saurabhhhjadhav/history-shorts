@@ -1,1 +1,14 @@
-{"next_day": 1, "log": []}
+{
+ "next_day": 1,
+ "log": [
+  {
+   "day": 30,
+   "topic": "Ram Setu: how the bridge to Lanka was built",
+   "event": null,
+   "series": "Ramayana",
+   "niche": false,
+   "at": "2026-12-19 20:49 UTC",
+   "drive": "https://drive.google.com/file/d/1x4nG_r9FcwmfUh976rwZmkPhgaDk73gU/view?usp=drivesdk"
+  }
+ ]
+}
