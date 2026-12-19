@@ -1,0 +1,324 @@
+{
+ "day": 26,
+ "topic": "Makar Sankranti: Bhishma waits on a bed of arrows for Uttarayan",
+ "series": "Festivals",
+ "event": "Makar Sankranti 2027",
+ "event_date": "2027-01-14",
+ "niche": false,
+ "cast": {
+  "shikhandi": {
+   "base": "arjun",
+   "cloth": "#7a2a6a",
+   "clothShade": "#561a4a",
+   "turbanColor": "#c8a040"
+  },
+  "yudhishthir": {
+   "base": "arjun",
+   "cloth": "#f4e8cc",
+   "clothShade": "#d8c8a8",
+   "prop": null,
+   "beard": "full"
+  }
+ },
+ "cover": {
+  "title": "तीरों की शय्या पर|58 रातें",
+  "sub": "भीष्म · मकर संक्रांति",
+  "who": "bhishma",
+  "set": "kurukshetra"
+ },
+ "sources": [
+  "Mahabharata, Bhishma Parva 114-120 (the fall of Bhishma, pillow of arrows, Arjuna draws water)",
+  "Anushasana Parva 167-168 (Bhishma departs at Uttarayana; 58 nights on the bed of arrows)"
+ ],
+ "lines": [
+  {
+   "text": "Sau se zyaada teer shareer mein. Aur woh maut ka intezaar kar rahe the... apni marzi ke din ka.",
+   "tts": "सौ से ज़्यादा तीर शरीर में। और वो मौत का इंतज़ार कर रहे थे... अपनी मर्ज़ी के दिन का।",
+   "caps": "सौ से ज़्यादा *तीर | मौत का *इंतज़ार | अपनी *मर्ज़ी",
+   "scenes": [
+    {
+     "who": "bhishma",
+     "set": "kurukshetra",
+     "type": "arrowbed"
+    },
+    {
+     "from": "marzi",
+     "who": "bhishma",
+     "set": "kurukshetra",
+     "shot": "eyes",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Bhishma Pitamah. Pita Shantanu ka vardaan tha: maut tabhi aayegi, jab tum chaahoge.",
+   "tts": "भीष्म पितामह। पिता शांतनु का वरदान था: मौत तभी आएगी, जब तुम चाहोगे।",
+   "caps": "*भीष्म पितामह | शांतनु का *वरदान | जब *तुम चाहोगे",
+   "scenes": [
+    {
+     "text": "इच्छा मृत्यु",
+     "set": "kurukshetra",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Kurukshetra ka dasvaan din. Bhishma ko koi hara nahi pa raha tha.",
+   "tts": "कुरुक्षेत्र का दसवाँ दिन। भीष्म को कोई हरा नहीं पा रहा था।",
+   "caps": "दसवाँ *दिन | कोई *हरा | *नहीं पा रहा",
+   "scenes": [
+    {
+     "big": "१०",
+     "sub": "वाँ दिन",
+     "set": "kurukshetra",
+     "type": "date"
+    },
+    {
+     "from": "Bhishma",
+     "kind": "kaurava",
+     "enemy": "#2f5a8a",
+     "set": "kurukshetra",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Arjun ne Shikhandi ko apne rath ke aage rakha. Bhishma ne pran liya tha, Shikhandi par shastra nahi uthaayenge.",
+   "tts": "अर्जुन ने शिखंडी को अपने रथ के आगे रखा। भीष्म ने प्रण लिया था, शिखंडी पर शस्त्र नहीं उठाएँगे।",
+   "caps": "*शिखंडी आगे | भीष्म का *प्रण | शस्त्र *नहीं",
+   "scenes": [
+    {
+     "left": "shikhandi",
+     "right": "arjun",
+     "set": "kurukshetra",
+     "talker": "none",
+     "leftMood": "determined",
+     "rightMood": "sad",
+     "type": "duo"
+    },
+    {
+     "from": "Bhishma",
+     "who": "bhishma",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Unhone dhanush neeche kar diya. Aur Arjun ke teer barasne lage.",
+   "tts": "उन्होंने धनुष नीचे कर दिया। और अर्जुन के तीर बरसने लगे।",
+   "caps": "धनुष *नीचे | तीर *बरसने लगे",
+   "scenes": [
+    {
+     "kind": "bow",
+     "grade": "cold",
+     "type": "prop"
+    },
+    {
+     "from": "teer",
+     "set": "kurukshetra",
+     "overlay": "arrows",
+     "camera": "handheld",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Pitamah rath se gire... par zameen ko chhua nahi. Teeron ne unhe thaam liya.",
+   "tts": "पितामह रथ से गिरे... पर ज़मीन को छुआ नहीं। तीरों ने उन्हें थाम लिया।",
+   "caps": "रथ से *गिरे | ज़मीन को *छुआ नहीं | तीरों ने *थामा",
+   "scenes": [
+    {
+     "text": "गिरे",
+     "set": "kurukshetra",
+     "camera": "crash",
+     "grade": "blood",
+     "type": "bigtext"
+    },
+    {
+     "from": "teeron",
+     "who": "bhishma",
+     "set": "kurukshetra",
+     "letterbox": true,
+     "type": "arrowbed"
+    }
+   ]
+  },
+  {
+   "text": "Yuddh ruk gaya. Kaurav aur Pandav, dono rote hue unke paas aaye.",
+   "tts": "युद्ध रुक गया। कौरव और पांडव, दोनों रोते हुए उनके पास आए।",
+   "caps": "युद्ध *रुक गया | दोनों *रोते हुए",
+   "scenes": [
+    {
+     "who": "arjun",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Pandav",
+     "who": "duryodhan",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "sad",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Pitamah ne takiya maanga. Arjun ne teen teer zameen mein gaad diye. Sir unpar tik gaya.",
+   "tts": "पितामह ने तकिया माँगा। अर्जुन ने तीन तीर ज़मीन में गाड़ दिए। सिर उन पर टिक गया।",
+   "caps": "तकिया *माँगा | *तीन तीर | सिर *टिक गया",
+   "scenes": [
+    {
+     "who": "bhishma",
+     "set": "kurukshetra",
+     "grade": "warm",
+     "type": "arrowbed"
+    }
+   ]
+  },
+  {
+   "text": "Phir pyaas lagi. Arjun ne dharti mein teer maara... aur wahan se Ganga ki dhaara phooti.",
+   "tts": "फिर प्यास लगी। अर्जुन ने धरती में तीर मारा... और वहाँ से गंगा की धारा फूटी।",
+   "caps": "फिर *प्यास | धरती में *तीर | गंगा की *धारा",
+   "scenes": [
+    {
+     "who": "bhishma",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "sad",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Arjun",
+     "who": "bhishma",
+     "set": "kurukshetra",
+     "springAt": "Ganga",
+     "grade": "gold",
+     "type": "arrowbed"
+    }
+   ]
+  },
+  {
+   "text": "Ganga Bhishma ki maa thi. Maa khud bete ki pyaas bujhaane aayi.",
+   "tts": "गंगा भीष्म की माँ थी। माँ ख़ुद बेटे की प्यास बुझाने आई।",
+   "caps": "गंगा *माँ थी | बेटे की *प्यास",
+   "scenes": [
+    {
+     "text": "गंगा",
+     "sub": "भीष्म की माँ",
+     "set": "kurukshetra",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Par unhone praan nahi tyaage. Sooraj dakshinaayan mein tha. Woh uttaraayan ka intezaar karne lage.",
+   "tts": "पर उन्होंने प्राण नहीं त्यागे। सूरज दक्षिणायन में था। वो उत्तरायण का इंतज़ार करने लगे।",
+   "caps": "प्राण *नहीं त्यागे | *दक्षिणायन | *उत्तरायण का इंतज़ार",
+   "scenes": [
+    {
+     "set": "skyDusk",
+     "camera": "tiltup",
+     "type": "place"
+    },
+    {
+     "from": "uttaraayan",
+     "text": "उत्तरायण",
+     "set": "sky",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Attthaavan raatein. Teeron par. Isi beech Yudhishthir ko raajdharm sikhaaya.",
+   "tts": "अट्ठावन रातें। तीरों पर। इसी बीच युधिष्ठिर को राजधर्म सिखाया।",
+   "caps": "*अट्ठावन रातें | *तीरों पर | *राजधर्म",
+   "scenes": [
+    {
+     "text": "५८ रातें",
+     "type": "timecard"
+    },
+    {
+     "from": "Yudhishthir",
+     "who": "yudhishthir",
+     "set": "kurukshetra",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aur jab sooraj uttar ki or mudaa, Pitamah ne shaanti se aankhein moond li.",
+   "tts": "और जब सूरज उत्तर की ओर मुड़ा, पितामह ने शांति से आँखें मूँद लीं।",
+   "caps": "सूरज *उत्तर की ओर | शांति से *आँखें मूँदीं",
+   "scenes": [
+    {
+     "set": "sky",
+     "grade": "gold",
+     "camera": "pullout",
+     "type": "place"
+    },
+    {
+     "from": "Pitamah",
+     "who": "bhishma",
+     "set": "kurukshetra",
+     "shot": "eyes",
+     "mood": "calm",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Makar Sankraanti par sooraj ki yahi yaatra hum manaate hain. Andhere se ujaale ki taraf.",
+   "tts": "मकर संक्रांति पर सूरज की यही यात्रा हम मनाते हैं। अँधेरे से उजाले की तरफ़।",
+   "caps": "*मकर संक्रांति | सूरज की *यात्रा | *उजाले की तरफ़",
+   "scenes": [
+    {
+     "set": "raigadDawn",
+     "overlay": "petals",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Andhere",
+     "who": "bhishma",
+     "set": "sky",
+     "camera": "low",
+     "flag": false,
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "तीरों की शय्या पर 58 रातें | भीष्म और मकर संक्रांति #shorts",
+  "description": "महाभारत: इच्छा-मृत्यु का वरदान पाए भीष्म पितामह तीरों पर लेटे रहे और उत्तरायण का इंतज़ार किया। अर्जुन के तीर से गंगा की धारा फूटी। मकर संक्रांति की शुभकामनाएँ! ☀️\n#MakarSankranti #Bhishma #Mahabharata #Uttarayan #shorts",
+  "tags": [
+   "Makar Sankranti",
+   "Bhishma Pitamah",
+   "Mahabharata",
+   "Uttarayan",
+   "Arjun",
+   "shorts"
+  ]
+ }
+}

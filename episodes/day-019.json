@@ -102,7 +102,7 @@
     {
      "from": "Ram",
      "who": "ram",
-     "set": "ocean",
+     "set": "oceanOpen",
      "mood": "calm",
      "flag": false,
      "grade": "gold",
@@ -157,7 +157,7 @@
      "from": "Lanka",
      "who": "vibhishan",
      "pace": "walk",
-     "set": "ocean",
+     "set": "oceanOpen",
      "mood": "sad",
      "type": "move"
     }

@@ -99,12 +99,17 @@ tan #d09060/#ad7046, blue #5f95d8/#4677b8 for Ram/Krishna/Vishnu, ash #9fbcd8/#7
 · `panchavati` (hut under five banyans by the Godavari) · `ayodhya` (palaces on the Sarayu ghats) · `mughalCourt` (Agra, red sandstone arches, throne).
   Any of sinhagad/pratapgad/shivneri/torna/chittor/ghat/panchavati/ayodhya takes a suffix `Dawn` `Dusk` `Night` `Day` (e.g. `sinhagadNight`).
 · `cliff` `cliffDawn` (empty sheer cliff face) · `cliffTop` (POV looking straight down from a fort wall: the drop, village lamps far below).
+· `oceanOpen` (open sea, NO bridge: use before Ram Setu is built) · `sky` `skyDusk` `skyNight` (open sky, for flights) · `manthan` `manthanPoison` (Samudra Manthan: Mandara, Vasuki, devas and asuras; poison cloud)
+· `vishalgad` `vishalgadNight` · `panhala` `panhalaNight` (siege camp below) · `surat` `suratNight` (Mughal port city) · `chamkaur` `chamkaurNight` · `thandaBurj` · `gurdwara` · `tailPath`
+· `gajendraLake` (elephant held by a crocodile in a lotus lake) `gajendraFree` · `punjab` `punjabNight` (mustard fields, village) · `lohri` (bonfire night) · `purandar` `purandarNight`
+· `kumbhSleep` `kumbhAwake` (Kumbhakarna's cave) · `peepal` (one big peepal tree) · `tapasya` (meditation spot)
 `overlay` on most scenes: leaves | dust | petals | snow | arrows | fire | diyas | rain.
 If the story needs a place that is NOT in this list, the pipeline draws it first (automatic asset step) and adds it to this list for you.
 
 ## Places (`map`)
 ayodhya lanka rameshwaram chitrakoot panchavati kishkindha mithila kurukshetra hastinapur mathura dwarka indraprastha delhi agra
 chittor udaipur haldighati kumbhalgarh raigad pratapgad pune sinhagad bijapur shivneri panhala surat kashi kailash ujjain prayag
+sindkhed tarain lahore ghazni purandar khatu
 
 ## Scene types (params; words = words from this line's `text`)
 | type | what it shows | params |
@@ -118,7 +123,7 @@ chittor udaipur haldighati kumbhalgarh raigad pratapgad pune sinhagad bijapur sh
 | `place` | establishing shot of a set | `set`, `mood`, `build`, `title` (short text), `overlay` |
 | `date` | big gold date/title card | `big` ("१६५९", "त्रेता युग"), `sub`, `set` |
 | `letter` | a scroll unrolls | `line1`, `line2`, `set` |
-| `prop` | close-up object + glint | `kind` (katar/chainmail/steelcap/baghnakh/chains/sword/bow/chakra/trishul/gada/conch/flute/crown/pot), `glintAt` word |
+| `prop` | close-up object + glint | `kind` (katar/chainmail/steelcap/baghnakh/chains/sword/bow/chakra/trishul/gada/conch/flute/crown/pot/chhatra/plough), `glintAt` word |
 | `strike` | weapon thrust on red | `weapon` (katar/sword/arrow), `at` word (impact) |
 | `clash` | metal hits metal, sparks | `at` word or [words], `bg` (chainmail/dark), `weapon` (katar/sword) |
 | `slash` | claw/blade marks over a shocked face | `who` (victim), `set`, `at` word |
@@ -140,6 +145,11 @@ chittor udaipur haldighati kumbhalgarh raigad pratapgad pune sinhagad bijapur sh
 | `gift` | an honour: giver hands a gift to receiver | `giver`, `receiver`, `set`, `item` (colour), `at` word |
 | `reveal` | tight on a face → pull out to the whole army | `who`, `set`, `kind` (maratha/rajput/...) or `army` (enemy colour "#2f5a3c"), `view` (face/back), `count` 3-6 |
 | `timecard` | black card, words appear one by one | `text` ("तीन घंटे पहले..."), `sub` |
+| `animal` | an animal | `kind` (deer/boar/elephant/vulture), `action` (stand/walk/run/charge/fly), `set`, `shot` (close), `hitAt` word (arrow hits), `rider` (who rides the elephant), `howdah` false |
+| `aerial` | Pushpak vimana with Ravana and Sita, Jatayu attacking | `set` (skyDusk), `cutAt` word (wings cut, Jatayu falls) |
+| `leap` | someone flies across the sky | `who` (hanuman), `set` (oceanOpen/sky), `obstacle` (mainak/surasa), `at` word |
+| `arrowbed` | Bhishma lying on a bed of arrows | `who`, `set` (kurukshetra), `springAt` word (water bursts from the earth) |
+| `snap` / `lift` / `wall` | a bow breaks / Ravana lifts Kailash / defenders on a rampart | see examples in batches/ |
 | *any scene* | film controls | `camera` (pushin/pullout/crash/panleft/panright/tiltup/tiltdown/low/dutch/handheld), `grade` (night/cold/warm/blood/gold/flashback), `letterbox` true, `heartbeat` true |
 Every scene also takes `from` (the word where it starts; default = line start) and `flash` true/false.
 

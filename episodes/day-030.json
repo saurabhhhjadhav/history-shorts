@@ -1,0 +1,313 @@
+{
+ "day": 30,
+ "topic": "Ram Setu: how the bridge to Lanka was built",
+ "series": "Ramayana",
+ "event": null,
+ "niche": false,
+ "cast": {
+  "nal": {
+   "base": "hanuman",
+   "cloth": "#5a6a3a",
+   "clothShade": "#3e4a26",
+   "fur": "#8a5a30"
+  },
+  "samudra": {
+   "base": "vishnu",
+   "skin": "#4a8ab0",
+   "cloth": "#2a5a8a",
+   "clothShade": "#1a3e6a"
+  }
+ },
+ "cover": {
+  "title": "तैरते पत्थर...|समुद्र पर पुल",
+  "sub": "राम सेतु",
+  "who": "ram",
+  "set": "ocean"
+ },
+ "sources": [
+  "Valmiki Ramayana, Yuddha Kanda 21-22 (Rama and Samudra, Nala builds the bridge in five days)"
+ ],
+ "lines": [
+  {
+   "text": "Pathar paani mein doobte hain. Par ek baar... tair gaye.",
+   "tts": "पत्थर पानी में डूबते हैं। पर एक बार... तैर गए।",
+   "caps": "पत्थर *डूबते हैं | एक बार *तैर गए",
+   "scenes": [
+    {
+     "set": "ocean",
+     "camera": "pushin",
+     "type": "place"
+    },
+    {
+     "from": "tair",
+     "text": "राम",
+     "sub": "तैरता पत्थर",
+     "set": "ocean",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Ram ki sena samudra ke kinaare khadi thi. Saamne Lanka, beech mein agaadh samudra.",
+   "tts": "राम की सेना समुद्र के किनारे खड़ी थी। सामने लंका, बीच में अगाध समुद्र।",
+   "caps": "समुद्र के *किनारे | सामने *लंका",
+   "scenes": [
+    {
+     "kind": "vanara",
+     "enemy": "#2a2a4a",
+     "set": "oceanOpen",
+     "type": "charge"
+    },
+    {
+     "from": "Lanka",
+     "route": [
+      "rameshwaram",
+      "lanka"
+     ],
+     "type": "map"
+    }
+   ]
+  },
+  {
+   "text": "Ram ne teen din tak samudra se raasta maanga. Kush ke aasan par baith kar.",
+   "tts": "राम ने तीन दिन तक समुद्र से रास्ता माँगा। कुश के आसन पर बैठ कर।",
+   "caps": "*तीन दिन | समुद्र से *रास्ता",
+   "scenes": [
+    {
+     "who": "ram",
+     "set": "oceanOpen",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "teen",
+     "text": "तीन दिन...",
+     "type": "timecard"
+    }
+   ]
+  },
+  {
+   "text": "Samudra chup raha. Aur pehli baar, Ram ko krodh aaya.",
+   "tts": "समुद्र चुप रहा। और पहली बार, राम को क्रोध आया।",
+   "caps": "समुद्र *चुप | राम को *क्रोध",
+   "scenes": [
+    {
+     "set": "oceanOpen",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "krodh",
+     "who": "ram",
+     "set": "oceanOpen",
+     "shot": "eyes",
+     "mood": "angry",
+     "talk": false,
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Unhone dhanush uthaaya. Brahmaastra chadhaaya. Samudra ko sukhaane ke liye.",
+   "tts": "उन्होंने धनुष उठाया। ब्रह्मास्त्र चढ़ाया। समुद्र को सुखाने के लिए।",
+   "caps": "धनुष *उठाया | *ब्रह्मास्त्र | समुद्र को *सुखाने",
+   "scenes": [
+    {
+     "kind": "bow",
+     "glintAt": "Brahmaastra",
+     "grade": "blood",
+     "type": "prop"
+    },
+    {
+     "from": "Samudra",
+     "set": "skyNight",
+     "camera": "handheld",
+     "grade": "blood",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Lehrein kaanp uthi. Aur samudra dev haath jode prakat hue.",
+   "tts": "लहरें काँप उठीं। और समुद्र देव हाथ जोड़े प्रकट हुए।",
+   "caps": "लहरें *काँप उठीं | समुद्र देव *प्रकट",
+   "scenes": [
+    {
+     "who": "samudra",
+     "set": "oceanOpen",
+     "arms": "open",
+     "camera": "tiltup",
+     "type": "divine"
+    }
+   ]
+  },
+  {
+   "text": "Bole: prabhu, main apna swabhaav nahi chhod sakta. Par aapki sena mein Nal hain.",
+   "tts": "बोले: प्रभु, मैं अपना स्वभाव नहीं छोड़ सकता। पर आपकी सेना में नल हैं।",
+   "caps": "अपना *स्वभाव | सेना में *नल",
+   "scenes": [
+    {
+     "who": "samudra",
+     "set": "oceanOpen",
+     "shot": "close",
+     "mood": "calm",
+     "type": "talk"
+    },
+    {
+     "from": "Nal",
+     "who": "nal",
+     "set": "oceanOpen",
+     "shot": "medium",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Vishwakarma ke putra. Woh jo pathar daalenge, main use doobne nahi doonga.",
+   "tts": "विश्वकर्मा के पुत्र। वो जो पत्थर डालेंगे, मैं उसे डूबने नहीं दूँगा।",
+   "caps": "*विश्वकर्मा के पुत्र | *डूबने नहीं दूँगा",
+   "scenes": [
+    {
+     "text": "नल",
+     "sub": "विश्वकर्मा के पुत्र",
+     "set": "oceanOpen",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Aur shuru hua kaam. Vaanar ped ukhaad laaye, chattaanein, pahaad.",
+   "tts": "और शुरू हुआ काम। वानर पेड़ उखाड़ लाए, चट्टानें, पहाड़।",
+   "caps": "शुरू हुआ *काम | पेड़, *चट्टानें, पहाड़",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "pace": "run",
+     "set": "forest",
+     "mood": "determined",
+     "type": "move"
+    },
+    {
+     "from": "chattaanein",
+     "who": "nal",
+     "pace": "run",
+     "set": "oceanOpen",
+     "mood": "determined",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Nal ek ek pathar jodte gaye. Aur pathar tairte gaye.",
+   "tts": "नल एक एक पत्थर जोड़ते गए। और पत्थर तैरते गए।",
+   "caps": "एक एक *पत्थर | पत्थर *तैरते गए",
+   "scenes": [
+    {
+     "set": "ocean",
+     "build": 0.5,
+     "camera": "pullout",
+     "type": "place"
+    },
+    {
+     "from": "tairte",
+     "who": "nal",
+     "set": "ocean",
+     "shot": "close",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Valmiki likhte hain, paanch din mein sau yojan ka pul taiyaar tha.",
+   "tts": "वाल्मीकि लिखते हैं, पाँच दिन में सौ योजन का पुल तैयार था।",
+   "caps": "*पाँच दिन | सौ *योजन का पुल",
+   "scenes": [
+    {
+     "text": "पाँच दिन",
+     "type": "timecard"
+    },
+    {
+     "from": "sau",
+     "text": "१०० योजन",
+     "set": "ocean",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Uss pul par se, ek poori sena Lanka pahunch gayi.",
+   "tts": "उस पुल पर से, एक पूरी सेना लंका पहुँच गई।",
+   "caps": "पूरी *सेना | *लंका पहुँची",
+   "scenes": [
+    {
+     "armyColor": "#b0602a",
+     "flagColor": "#ff8a1e",
+     "dense": 1,
+     "type": "march"
+    },
+    {
+     "from": "Lanka",
+     "set": "lanka",
+     "camera": "tiltup",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aaj bhi Rameshwaram aur Lanka ke beech, ise Ram Setu kehte hain.",
+   "tts": "आज भी रामेश्वरम और लंका के बीच, इसे राम सेतु कहते हैं।",
+   "caps": "*रामेश्वरम | *राम सेतु",
+   "scenes": [
+    {
+     "set": "ocean",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Ram",
+     "text": "राम सेतु",
+     "set": "ocean",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Jab vinay kaam na aaye... tab dhanush uthaana padta hai. Aur tab samudra bhi raasta deta hai.",
+   "tts": "जब विनय काम न आए... तब धनुष उठाना पड़ता है। और तब समुद्र भी रास्ता देता है।",
+   "caps": "*विनय | धनुष *उठाना | समुद्र भी *रास्ता देता",
+   "scenes": [
+    {
+     "who": "ram",
+     "set": "ocean",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "जब पत्थर तैर गए | राम सेतु कैसे बना? #shorts",
+  "description": "वाल्मीकि रामायण: तीन दिन तक राम ने समुद्र से रास्ता माँगा। फिर धनुष उठाया, समुद्र देव प्रकट हुए, और विश्वकर्मा के पुत्र नल ने पाँच दिन में 100 योजन का पुल बनाया। 🚩 जय श्री राम!\n#RamSetu #Ramayana #JaiShriRam #Rameshwaram #shorts",
+  "tags": [
+   "Ram Setu",
+   "Ramayana",
+   "Nal Neel",
+   "Rameshwaram",
+   "Jai Shri Ram",
+   "shorts"
+  ]
+ }
+}

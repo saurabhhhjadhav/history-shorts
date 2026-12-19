@@ -1,0 +1,324 @@
+{
+ "day": 22,
+ "topic": "Barbarik: the warrior who could end the war in one minute (tradition)",
+ "series": "Mahabharata",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "barbarik": {
+   "base": "karna",
+   "cloth": "#3a3a6a",
+   "clothShade": "#26264a",
+   "prop": "bow",
+   "turbanColor": "#2a2a3a"
+  },
+  "brahmanKrishna": {
+   "base": "krishna",
+   "cloth": "#e8803a",
+   "clothShade": "#c0601a",
+   "turban": "jata",
+   "pearls": false
+  }
+ },
+ "cover": {
+  "title": "तीन तीर...|और युद्ध ख़त्म",
+  "sub": "बर्बरीक · खाटू श्याम",
+  "left": "barbarik",
+  "right": "krishna",
+  "leftSet": "kurukshetra",
+  "rightSet": "kurukshetra"
+ },
+ "sources": [
+  "Skanda Purana, Maheshvara Khanda, Kaumarika Khanda (Barbarika); not in the Critical Edition of Vyasa's Mahabharata",
+  "Khatu Shyam temple tradition, Sikar, Rajasthan"
+ ],
+ "lines": [
+  {
+   "text": "Mahabharat ka yuddh ek minute mein khatm ho sakta tha. Sirf teen teer se.",
+   "tts": "महाभारत का युद्ध एक मिनट में ख़त्म हो सकता था। सिर्फ़ तीन तीर से।",
+   "caps": "एक *मिनट में | सिर्फ़ *तीन तीर",
+   "scenes": [
+    {
+     "set": "kurukshetra",
+     "camera": "pushin",
+     "type": "place"
+    },
+    {
+     "from": "teen",
+     "text": "३ तीर",
+     "set": "kurukshetra",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Ye kahaani Vyas ki Mahabharat mein nahi, Skand Puraan aur lok-kathaon mein milti hai.",
+   "tts": "ये कहानी व्यास की महाभारत में नहीं, स्कंद पुराण और लोक-कथाओं में मिलती है।",
+   "caps": "व्यास में *नहीं | *स्कंद पुराण | *लोक-कथा",
+   "scenes": [
+    {
+     "line1": "स्कंद पुराण",
+     "line2": "लोक-कथा",
+     "set": "temple",
+     "type": "letter"
+    }
+   ]
+  },
+  {
+   "text": "Bhim ka pota, Ghatotkach ka beta. Barbarik.",
+   "tts": "भीम का पोता, घटोत्कच का बेटा। बर्बरीक।",
+   "caps": "भीम का *पोता | *घटोत्कच का बेटा | *बर्बरीक",
+   "scenes": [
+    {
+     "who": "bhim",
+     "set": "forest",
+     "shot": "medium",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Barbarik",
+     "who": "barbarik",
+     "set": "forest",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Tapasya se use mile teen ajeeb teer. Pehla teer nishaan lagaata, doosra ya teesra sabko ek saath bhed deta.",
+   "tts": "तपस्या से उसे मिले तीन अजीब तीर। पहला तीर निशान लगाता, दूसरा या तीसरा सबको एक साथ भेद देता।",
+   "caps": "तीन *अजीब तीर | पहला *निशान लगाता | सबको *एक साथ",
+   "scenes": [
+    {
+     "set": "tapasya",
+     "type": "place"
+    },
+    {
+     "from": "Pehla",
+     "kind": "bow",
+     "glintAt": "nishaan",
+     "grade": "gold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Usne maa ko vachan diya tha: main hamesha haarne wale ki taraf se ladunga.",
+   "tts": "उसने माँ को वचन दिया था: मैं हमेशा हारने वाले की तरफ़ से लड़ूँगा।",
+   "caps": "माँ को *वचन | *हारने वाले की तरफ़",
+   "scenes": [
+    {
+     "who": "barbarik",
+     "set": "forest",
+     "shot": "close",
+     "mood": "determined",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Woh Kurukshetra ki taraf chala. Raaste mein ek braahman mila.",
+   "tts": "वो कुरुक्षेत्र की तरफ़ चला। रास्ते में एक ब्राह्मण मिला।",
+   "caps": "*कुरुक्षेत्र की तरफ़ | एक *ब्राह्मण",
+   "scenes": [
+    {
+     "who": "barbarik",
+     "pace": "walk",
+     "set": "forest",
+     "mood": "determined",
+     "type": "move"
+    },
+    {
+     "from": "braahman",
+     "who": "brahmanKrishna",
+     "set": "forest",
+     "shot": "medium",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Braahman ne parkha: is peepal ke saare patte ek teer se bhed kar dikhao.",
+   "tts": "ब्राह्मण ने परखा: इस पीपल के सारे पत्ते एक तीर से भेद कर दिखाओ।",
+   "caps": "*पीपल के पत्ते | एक *तीर से",
+   "scenes": [
+    {
+     "set": "peepal",
+     "camera": "tiltup",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Teer chala, saare patte chhed diye... aur phir braahman ke pair ke paas ghoomne laga.",
+   "tts": "तीर चला, सारे पत्ते छेद दिए... और फिर ब्राह्मण के पैर के पास घूमने लगा।",
+   "caps": "सारे पत्ते *छेद दिए | पैर के *पास",
+   "scenes": [
+    {
+     "set": "peepal",
+     "overlay": "arrows",
+     "type": "place"
+    },
+    {
+     "from": "braahman",
+     "text": "एक पत्ता पैर के नीचे",
+     "set": "peepal",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Ek patta braahman ne pair ke neeche chhupa rakha tha. Braahman samajh gaye, ye kya kar sakta hai.",
+   "tts": "एक पत्ता ब्राह्मण ने पैर के नीचे छिपा रखा था। ब्राह्मण समझ गए, ये क्या कर सकता है।",
+   "caps": "पैर के *नीचे | *समझ गए",
+   "scenes": [
+    {
+     "who": "brahmanKrishna",
+     "set": "peepal",
+     "shot": "eyes",
+     "mood": "worried",
+     "talk": false,
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Jo hamesha haarne wale ka saath de, woh har pal paala badlega. Aakhir mein sirf woh bachega.",
+   "tts": "जो हमेशा हारने वाले का साथ दे, वो हर पल पाला बदलेगा। आख़िर में सिर्फ़ वो बचेगा।",
+   "caps": "हर पल *पाला बदलेगा | सिर्फ़ *वो बचेगा",
+   "scenes": [
+    {
+     "kind": "pandava",
+     "enemy": "#6a1f2a",
+     "set": "kurukshetra",
+     "grade": "cold",
+     "type": "battle"
+    },
+    {
+     "from": "Aakhir",
+     "kind": "kaurava",
+     "enemy": "#2f5a8a",
+     "set": "kurukshetra",
+     "grade": "blood",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Braahman ne daan maanga: tumhara sheesh.",
+   "tts": "ब्राह्मण ने दान माँगा: तुम्हारा शीश।",
+   "caps": "दान *माँगा | तुम्हारा *शीश",
+   "scenes": [
+    {
+     "left": "brahmanKrishna",
+     "right": "barbarik",
+     "set": "forest",
+     "talker": "left",
+     "leftMood": "calm",
+     "rightMood": "shocked",
+     "letterbox": true,
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Barbarik ne kaha: pehle apna asli roop dikhaiye. Saamne the... Shri Krishna.",
+   "tts": "बर्बरीक ने कहा: पहले अपना असली रूप दिखाइए। सामने थे... श्री कृष्ण।",
+   "caps": "असली *रूप | श्री *कृष्ण",
+   "scenes": [
+    {
+     "who": "krishna",
+     "set": "kurukshetra",
+     "arms": "bless",
+     "camera": "pullout",
+     "type": "divine"
+    }
+   ]
+  },
+  {
+   "text": "Barbarik ne bina ruke sheesh de diya. Bas ek ichchha rakhi: poora yuddh dekhna hai.",
+   "tts": "बर्बरीक ने बिना रुके शीश दे दिया। बस एक इच्छा रखी: पूरा युद्ध देखना है।",
+   "caps": "बिना *रुके | पूरा युद्ध *देखना है",
+   "scenes": [
+    {
+     "set": "kurukshetra",
+     "grade": "blood",
+     "type": "place"
+    },
+    {
+     "from": "Bas",
+     "set": "kailash",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Krishna ne uska sheesh ek pahaadi par rakha. Wahan se usne attharah din ka yuddh dekha.",
+   "tts": "कृष्ण ने उसका शीश एक पहाड़ी पर रखा। वहाँ से उसने अट्ठारह दिन का युद्ध देखा।",
+   "caps": "एक *पहाड़ी पर | *अट्ठारह दिन",
+   "scenes": [
+    {
+     "kind": "pandava",
+     "enemy": "#6a1f2a",
+     "set": "kurukshetra",
+     "type": "battle"
+    },
+    {
+     "from": "attharah",
+     "text": "१८ दिन",
+     "type": "timecard"
+    }
+   ]
+  },
+  {
+   "text": "Aaj Rajasthan ke Khatu mein, unhe Khatu Shyam ke roop mein pooja jaata hai. Haare ka sahaara.",
+   "tts": "आज राजस्थान के खाटू में, उन्हें खाटू श्याम के रूप में पूजा जाता है। हारे का सहारा।",
+   "caps": "*खाटू में | *खाटू श्याम | हारे का *सहारा",
+   "scenes": [
+    {
+     "route": [
+      "kurukshetra",
+      "khatu"
+     ],
+     "type": "map"
+    },
+    {
+     "from": "Khatu",
+     "set": "temple",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Haare",
+     "who": "barbarik",
+     "set": "temple",
+     "camera": "low",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "तीन तीर में ख़त्म हो जाता महाभारत! | बर्बरीक #shorts",
+  "description": "स्कंद पुराण और लोक-कथा: भीम का पोता बर्बरीक, जिसके तीन तीर पूरे युद्ध के लिए काफ़ी थे। कृष्ण ने उससे शीश का दान क्यों माँगा? आज वही खाटू श्याम हैं, हारे का सहारा। 🙏\n#Barbarik #KhatuShyam #Krishna #Mahabharata #shorts",
+  "tags": [
+   "Barbarik",
+   "Khatu Shyam",
+   "Krishna",
+   "Mahabharata",
+   "Skanda Purana",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "day": 21,
+ "topic": "Hanuman leaps the ocean to Lanka (Sundar Kand)",
+ "series": "Ramayana",
+ "event": null,
+ "niche": false,
+ "cast": {
+  "jambavan": {
+   "base": "hanuman",
+   "cloth": "#3a2a1e",
+   "clothShade": "#26180f",
+   "fur": "#3a2a20",
+   "beard": "full",
+   "hair": "#e8e0d0"
+  }
+ },
+ "cover": {
+  "title": "100 योजन का समुद्र...|एक छलाँग",
+  "sub": "हनुमान · सुंदरकांड",
+  "who": "hanuman",
+  "set": "ocean"
+ },
+ "sources": [
+  "Valmiki Ramayana, Kishkindha Kanda 66-67 (Jambavan reminds Hanuman) and Sundara Kanda 1 (the leap, Mainaka, Surasa, Simhika)"
+ ],
+ "lines": [
+  {
+   "text": "Saamne sau yojan ka samudra tha. Aur use paar karna tha... ek chhalaang mein.",
+   "tts": "सामने सौ योजन का समुद्र था। और उसे पार करना था... एक छलाँग में।",
+   "caps": "सौ *योजन | *समुद्र | एक *छलाँग में",
+   "scenes": [
+    {
+     "set": "oceanOpen",
+     "type": "place"
+    },
+    {
+     "from": "ek",
+     "text": "१०० योजन",
+     "set": "oceanOpen",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Sita ki khoj mein vaanar sena dakshin ke kinaare pahunchi. Par aage sirf paani tha.",
+   "tts": "सीता की खोज में वानर सेना दक्षिण के किनारे पहुँची। पर आगे सिर्फ़ पानी था।",
+   "caps": "सीता की *खोज | दक्षिण के *किनारे | सिर्फ़ *पानी",
+   "scenes": [
+    {
+     "route": [
+      "kishkindha",
+      "rameshwaram",
+      "lanka"
+     ],
+     "type": "map"
+    },
+    {
+     "from": "Par",
+     "kind": "vanara",
+     "enemy": "#2a2a4a",
+     "set": "oceanOpen",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Sab ek doosre ka mooh dekh rahe the. Koi itni door nahi kood sakta tha.",
+   "tts": "सब एक दूसरे का मुँह देख रहे थे। कोई इतनी दूर नहीं कूद सकता था।",
+   "caps": "एक दूसरे का *मुँह | कोई *नहीं कूद सकता",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "oceanOpen",
+     "shot": "medium",
+     "mood": "worried",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Tab boodhe Jaambvant ne Hanuman se kaha: tum bhool gaye ho, tum kaun ho.",
+   "tts": "तब बूढ़े जाम्बवंत ने हनुमान से कहा: तुम भूल गए हो, तुम कौन हो।",
+   "caps": "बूढ़े *जाम्बवंत | तुम *भूल गए | तुम *कौन हो",
+   "scenes": [
+    {
+     "who": "jambavan",
+     "set": "oceanOpen",
+     "shot": "close",
+     "mood": "calm",
+     "type": "talk"
+    },
+    {
+     "from": "Hanuman",
+     "left": "jambavan",
+     "right": "hanuman",
+     "set": "oceanOpen",
+     "talker": "left",
+     "leftMood": "proud",
+     "rightMood": "shocked",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Pavan ke putra ho. Bachpan mein suraj ko phal samajh kar pakadne ude the.",
+   "tts": "पवन के पुत्र हो। बचपन में सूरज को फल समझ कर पकड़ने उड़े थे।",
+   "caps": "*पवन के पुत्र | *सूरज को | *फल समझ कर",
+   "scenes": [
+    {
+     "set": "sky",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "suraj",
+     "text": "☀",
+     "sub": "सूरज को फल समझा",
+     "set": "sky",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Hanuman ko apni shakti yaad aayi. Woh badhne lage, parvat jitne.",
+   "tts": "हनुमान को अपनी शक्ति याद आई। वो बढ़ने लगे, पर्वत जितने।",
+   "caps": "अपनी *शक्ति | *याद आई | *पर्वत जितने",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "oceanOpen",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "heartbeat": true,
+     "type": "talk"
+    },
+    {
+     "from": "badhne",
+     "who": "hanuman",
+     "set": "oceanOpen",
+     "camera": "low",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  },
+  {
+   "text": "Mahendra parvat par pair jamaaye... Jai Shri Ram... aur chhalaang!",
+   "tts": "महेंद्र पर्वत पर पैर जमाए... जय श्री राम... और छलाँग!",
+   "caps": "पैर *जमाए | जय श्री *राम | और *छलाँग!",
+   "scenes": [
+    {
+     "set": "cliffDawn",
+     "camera": "tiltup",
+     "type": "place"
+    },
+    {
+     "from": "chhalaang",
+     "who": "hanuman",
+     "set": "sky",
+     "type": "leap"
+    }
+   ]
+  },
+  {
+   "text": "Beech samudra mein Mainaak parvat upar uthaa. Bola: ruk kar aaraam kar lo.",
+   "tts": "बीच समुद्र में मैनाक पर्वत ऊपर उठा। बोला: रुक कर आराम कर लो।",
+   "caps": "*मैनाक पर्वत | ऊपर *उठा | *आराम कर लो",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "oceanOpen",
+     "obstacle": "mainak",
+     "at": "upar",
+     "type": "leap"
+    }
+   ]
+  },
+  {
+   "text": "Hanuman ne use bas chhua, dhanyavaad kaha, aur aage badh gaye. Ram ka kaam pehle.",
+   "tts": "हनुमान ने उसे बस छुआ, धन्यवाद कहा, और आगे बढ़ गए। राम का काम पहले।",
+   "caps": "बस *छुआ | आगे *बढ़ गए | राम का काम *पहले",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "sky",
+     "shot": "close",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Ram",
+     "text": "राम काज",
+     "set": "sky",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Phir nagon ki maa Suras samudra se nikli. Mooh khola: tumhe mere mooh mein jaana hoga.",
+   "tts": "फिर नागों की माँ सुरसा समुद्र से निकली। मुँह खोला: तुम्हें मेरे मुँह में जाना होगा।",
+   "caps": "नागों की माँ *सुरसा | मुँह *खोला",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "oceanOpen",
+     "obstacle": "surasa",
+     "at": "Mooh",
+     "grade": "cold",
+     "type": "leap"
+    }
+   ]
+  },
+  {
+   "text": "Hanuman bade hue, Surasa ka mooh bhi bada hua. Phir achaanak Hanuman angoothe jitne chhote ho gaye.",
+   "tts": "हनुमान बड़े हुए, सुरसा का मुँह भी बड़ा हुआ। फिर अचानक हनुमान अँगूठे जितने छोटे हो गए।",
+   "caps": "हनुमान *बड़े | मुँह भी *बड़ा | अँगूठे जितने *छोटे",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "oceanOpen",
+     "shot": "wide",
+     "mood": "sly",
+     "talk": false,
+     "camera": "pullout",
+     "type": "talk"
+    },
+    {
+     "from": "angoothe",
+     "text": "छोटे!",
+     "set": "oceanOpen",
+     "camera": "crash",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Mooh mein gaye, aur turant bahar. Surasa muskuraayi: tum buddhimaan ho, jaao.",
+   "tts": "मुँह में गए, और तुरंत बाहर। सुरसा मुस्कुराई: तुम बुद्धिमान हो, जाओ।",
+   "caps": "तुरंत *बाहर | तुम *बुद्धिमान हो",
+   "scenes": [
+    {
+     "set": "oceanOpen",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aage Simhika ne unki parchhaai pakdi. Hanuman ne use wahin khatm kiya.",
+   "tts": "आगे सिंहिका ने उनकी परछाईं पकड़ी। हनुमान ने उसे वहीं ख़त्म किया।",
+   "caps": "*सिंहिका | *परछाईं पकड़ी | वहीं *ख़त्म",
+   "scenes": [
+    {
+     "set": "skyDusk",
+     "grade": "blood",
+     "letterbox": true,
+     "type": "place"
+    },
+    {
+     "from": "Hanuman",
+     "who": "hanuman",
+     "set": "skyDusk",
+     "weapon": "mace",
+     "type": "attack"
+    }
+   ]
+  },
+  {
+   "text": "Aur shaam hote hote, saamne dikhi sone ki Lanka.",
+   "tts": "और शाम होते होते, सामने दिखी सोने की लंका।",
+   "caps": "शाम होते *होते | सोने की *लंका",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "skyDusk",
+     "type": "leap"
+    },
+    {
+     "from": "Lanka",
+     "set": "lanka",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Kabhi kabhi humein bas ek Jaambvant chahiye... jo yaad dilaaye ki hum kaun hain.",
+   "tts": "कभी कभी हमें बस एक जाम्बवंत चाहिए... जो याद दिलाए कि हम कौन हैं।",
+   "caps": "एक *जाम्बवंत | याद *दिलाए | हम *कौन हैं",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "lanka",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "100 योजन का समुद्र, एक छलाँग! | हनुमान की लंका यात्रा #shorts",
+  "description": "सुंदरकांड: जाम्बवंत ने याद दिलाया, और हनुमान ने समुद्र लाँघ दिया। रास्ते में मैनाक पर्वत, सुरसा का मुँह और सिंहिका की पकड़... जय श्री राम! 🚩\n#Hanuman #SundarKand #Ramayana #JaiShriRam #shorts",
+  "tags": [
+   "Hanuman",
+   "Sundar Kand",
+   "Ramayana",
+   "Surasa",
+   "Jambavan",
+   "shorts"
+  ]
+ }
+}

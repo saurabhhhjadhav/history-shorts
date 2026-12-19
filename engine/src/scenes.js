@@ -121,7 +121,8 @@ const SCENES = {
               trishul: `<g transform="translate(0,350) scale(0.75)">${trishulSVG()}</g>`, gada: `<g transform="translate(0,200) rotate(20) scale(0.9)">${gadaSVG()}</g>`,
               conch: `<g transform="scale(3)">${S('M-80,0 C-80,-70 60,-90 100,-20 C120,20 80,60 20,60 C-40,60 -80,40 -80,0 Z', '#fbf6ea')}${ln('M-40,0 C0,-30 50,-30 80,-10', 3, '#c9b48a')}</g>`,
               flute: `<g transform="rotate(-20) scale(1.8)">${S('M-260,-12 L260,-12 L260,12 L-260,12 Z', '#8a5a2a')}${[-150, -100, -50, 0, 50].map((x) => circ(x, 0, 5, OL, 'none', 0)).join('')}${S('M180,-30 C200,-70 240,-80 250,-40 C240,-20 210,-10 190,-10 Z', '#1f6aa8')}</g>`,
-              crown: `<g transform="translate(0,250) scale(2.2)">${mukut({ hair: '#1c120c', turbanColor: GOLD }, false)}</g>`, pot: potSVG(0, 0, 2.6), chhatra: `<g transform="translate(0,-40) scale(1.1)">${chhatraSVG()}</g>` }[p.kind] || (typeof CUSTOM_PROPS !== 'undefined' && CUSTOM_PROPS[p.kind] ? (() => { try { return CUSTOM_PROPS[p.kind](t); } catch (e) { return ''; } })() : '');
+              crown: `<g transform="translate(0,250) scale(2.2)">${mukut({ hair: '#1c120c', turbanColor: GOLD }, false)}</g>`, pot: potSVG(0, 0, 2.6), chhatra: `<g transform="translate(0,-40) scale(1.1)">${chhatraSVG()}</g>`,
+              plough: `<g transform="rotate(-15) scale(1.6)">${ln('M-260,-120 L60,40', 18, '#8a5a2a')}${S('M40,20 L200,40 L240,90 L120,100 L40,60 Z', GOLD)}${S('M120,60 L260,120 L150,110 Z', '#f8e070')}${ln('M-260,-120 L-300,-170', 14, '#8a5a2a')}</g>` }[p.kind] || (typeof CUSTOM_PROPS !== 'undefined' && CUSTOM_PROPS[p.kind] ? (() => { try { return CUSTOM_PROPS[p.kind](t); } catch (e) { return ''; } })() : '');
             return darkBg() + `<g transform="translate(540,900) scale(${sc})">${body}</g>` + gl; } } },
       cues: [[Math.max(0, (g ?? 0.9)), 'flash', { gain: 0.35 }]] };
   },
@@ -383,6 +384,30 @@ const SCENES = {
         if (C != null && lt > C && lt < C + 0.5) o += sparks(bx + 120, by - 40, (lt - C) * 2);
         return shaken(lt, [C], 26, o); },
       cues: [[0.1, 'whoosh', { gain: 0.6 }], ...(C != null ? [[C, 'braam', { gain: 0.8 }], [C + 0.05, 'stamp', { gain: 0.6 }]] : [])] };
+  },
+  /** someone flies / leaps across the sky (Hanuman over the ocean). who, set (ocean/sky), obstacle (mainak = a mountain rises / surasa = serpent jaws / none), at word = the obstacle */
+  leap(p, c) {
+    const a = c.at(p.at) ?? 0.4, ch = castOf(p.who || 'hanuman');
+    return { note: `leap ${p.who || 'hanuman'}${p.obstacle ? ' + ' + p.obstacle : ''}`, flash: p.flash,
+      draw: (lt, d, t) => { const u = lt / Math.max(d, 0.8), x = -200 + 1480 * u, y = 760 - Math.sin(u * Math.PI) * 220;
+        let o = setByName(p.set || 'ocean', t, p);
+        if (p.obstacle === 'mainak') o += `<g transform="translate(560,1420)">${mainakSVG(ramp(lt, a, a + 0.8))}</g>`;
+        if (p.obstacle === 'surasa') o += `<g transform="translate(600,1250) scale(1.2)">${surasaSVG(ramp(lt, a, a + 0.6))}</g>`;
+        for (let i = 0; i < 4; i++) { const q = (t * 3 + i / 4) % 1; o += ln(`M${x - 200 - q * 200},${y - 150 + i * 30} l-120,0`, 6, '#fff6e6', `opacity="${0.7 * (1 - q)}"`); }
+        o += `<g transform="translate(${x},${y}) rotate(80)">${figure(ch, 0, 0, 0.9, { kind: 'fly', mood: p.mood || 'determined' })}</g>`;
+        return o + overlay(p.overlay, t); },
+      cues: [[0.05, 'whoosh', { gain: 0.7 }], ...(p.obstacle ? [[a, 'boom', { gain: 0.6 }]] : [])] };
+  },
+  /** someone lies on a bed of arrows (Bhishma). who, set (kurukshetra), springAt word = a stream of water bursts from the earth */
+  arrowbed(p, c) {
+    const W = c.at(p.springAt);
+    return { note: `${p.who} on the arrow bed`, flash: p.flash,
+      draw: (lt, d, t) => { let o = setByName(p.set || 'kurukshetra', t, p) + `<rect width="1080" height="1920" fill="#3a1a0a" opacity="0.25"/>`;
+        for (let i = 0; i < 26; i++) { const x = 160 + i * 30; o += ln(`M${x},1560 L${x + 8},1330`, 5, '#5a3a1e') + S(`M${x + 2},1330 l12,-10 l-2,20 Z`, '#e8e0c8', 'stroke-width="1.5"'); }
+        o += `<g transform="translate(170,1250) rotate(90)">${figure(castOf(p.who || 'bhishma'), 0, 0, 1.6, { kind: 'stand', mood: p.mood || 'calm' })}</g>`;
+        if (W != null && lt > W) { const k = ramp(lt, W, W + 0.5); for (let i = 0; i < 10; i++) { const ph = (t * 2 + i / 10) % 1; o += circ(230 + Math.sin(i) * 20, 1320 - ph * 260 * k, 8 - ph * 4, '#9fd8ff', 'none', 0); } o += ln(`M230,1330 L230,${1330 - 260 * k}`, 10, '#9fd8ff', 'opacity="0.6"'); }
+        return cam(1.4 + 0.08 * ease(lt / d), 420, 1380, o); },
+      cues: W != null ? [[W, 'whoosh', { gain: 0.5 }], [W + 0.1, 'sparkle', { gain: 0.5 }]] : [] };
   },
   /** the thumbnail (rendered with ?cover=1). title, sub, left + right (face-off) or who (hero), set */
   cover(p) {

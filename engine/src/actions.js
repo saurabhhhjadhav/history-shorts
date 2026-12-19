@@ -23,7 +23,9 @@ function figure(p, x, y, k = 1, pose = {}) {
   // ---- tail (vanara) ----
   if (monkey) g.push(ln(`M0,-160 C${back ? -120 : 110},-140 ${back ? -150 : 150},-260 ${back ? -90 : 95},-320`, 20, OL) + ln(`M0,-160 C${back ? -120 : 110},-140 ${back ? -150 : 150},-260 ${back ? -90 : 95},-320`, 13, p.fur || '#c46a2a'));
   // ---- legs ----
-  if (kind === 'ride') {   // seated astride: thigh forward along the horse, shin down its side
+  if (kind === 'fly') {   // flying: body stretched, legs trailing
+    g.push(ln('M-14,-150 L-30,-40 L-40,20', 22, OL) + ln('M-14,-150 L-30,-40 L-40,20', 15, p.bare ? '#f4e8cc' : clothS) + ln('M14,-150 L10,-40 L20,30', 22, OL) + ln('M14,-150 L10,-40 L20,30', 15, p.bare ? '#f4e8cc' : clothS));
+  } else if (kind === 'ride') {   // seated astride: thigh forward along the horse, shin down its side
     g.push(ln('M10,-150 L80,-120 L70,-20', 26, OL) + ln('M10,-150 L80,-120 L70,-20', 18, p.bare ? '#f4e8cc' : (fem ? cloth : clothS)) + S('M56,-28 L96,-28 L98,-14 L54,-14 Z', skinS, 'stroke-width="3"'));
   } else if (kind === 'climb') {
     const u = Math.sin(ph);
@@ -46,6 +48,7 @@ function figure(p, x, y, k = 1, pose = {}) {
   // ---- arms ----
   if (kind === 'climb') { const u = Math.sin(ph) * 40; g.push(arm(-44, -78, -330 + u * 0.4, -70, -400 + u), arm(44, 78, -330 - u * 0.4, 70, -400 - u)); }
   else if (kind === 'stand') g.push(arm(-46, -60, -200, -56, -140), arm(46, 60, -200, 56, -140));
+  else if (kind === 'fly') g.push(arm(-46, -60, -360, -50, -440), arm(46, 60, -360, 50, -440));
   else if (kind === 'ride') g.push(arm(-46, 10, -200, 90, -190), arm(46, 80, -210, 110, -200));
   else if (pose.carry === 'pot') { const s = -a * 0.5; g.push(arm(-46, -70, -320, -40, -386), arm(46, 64 + s, -200, 58 + s * 1.5, -140)); }
   else { const s = a * 1.6; g.push(arm(-46, -56 - s * 0.5, -200, -50 - s, -140 + Math.abs(s) * 0.3), arm(46, 56 - s * 0.5, -200, 50 - s, -140 + Math.abs(s) * 0.3)); }

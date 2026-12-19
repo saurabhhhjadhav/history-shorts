@@ -1,0 +1,321 @@
+{
+ "day": 28,
+ "topic": "Kumbhakarna: the giant who slept six months",
+ "series": "Ramayana",
+ "event": null,
+ "niche": false,
+ "cast": {
+  "kumbhkaran": {
+   "base": "ravana",
+   "heads": 1,
+   "cloth": "#5a2a1a",
+   "clothShade": "#3a1a10",
+   "skin": "#8a5a3a",
+   "turbanColor": "#7a6a5a"
+  }
+ },
+ "cover": {
+  "title": "छह महीने की नींद...|और एक दिन की जंग",
+  "sub": "कुंभकर्ण",
+  "who": "kumbhkaran",
+  "set": "kumbhAwake"
+ },
+ "sources": [
+  "Valmiki Ramayana, Uttara Kanda 10 (the boon of sleep, Saraswati on his tongue)",
+  "Yuddha Kanda 60-67 (Kumbhakarna is woken, advises Ravana, fights and is killed)"
+ ],
+ "lines": [
+  {
+   "text": "Ek aisa yoddha, jise jagaane ke liye haathi uske upar chalaaye gaye.",
+   "tts": "एक ऐसा योद्धा, जिसे जगाने के लिए हाथी उसके ऊपर चलाए गए।",
+   "caps": "उसे *जगाने के लिए | *हाथी ऊपर",
+   "scenes": [
+    {
+     "set": "kumbhSleep",
+     "camera": "pushin",
+     "type": "place"
+    },
+    {
+     "from": "haathi",
+     "kind": "elephant",
+     "set": "kumbhSleep",
+     "action": "walk",
+     "howdah": false,
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Ravan ka chhota bhai. Kumbhkaran. Vishaal, aur behad taaqatvar.",
+   "tts": "रावण का छोटा भाई। कुंभकर्ण। विशाल, और बेहद ताक़तवर।",
+   "caps": "रावण का *भाई | *कुंभकर्ण | *विशाल",
+   "scenes": [
+    {
+     "text": "कुंभकर्ण",
+     "set": "kumbhSleep",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Usne tapasya ki. Brahma vardaan dene aaye. Devta darr gaye.",
+   "tts": "उसने तपस्या की। ब्रह्मा वरदान देने आए। देवता डर गए।",
+   "caps": "*तपस्या | ब्रह्मा *वरदान | देवता *डर गए",
+   "scenes": [
+    {
+     "set": "tapasya",
+     "type": "place"
+    },
+    {
+     "from": "Devta",
+     "set": "devlok",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Maa Saraswati uski zubaan par baith gayin. Aur usne maang li... neend.",
+   "tts": "माँ सरस्वती उसकी ज़ुबान पर बैठ गईं। और उसने माँग ली... नींद।",
+   "caps": "*सरस्वती | *ज़ुबान पर | माँग ली *नींद",
+   "scenes": [
+    {
+     "who": "durga",
+     "set": "devlok",
+     "arms": "bless",
+     "type": "divine"
+    },
+    {
+     "from": "neend",
+     "text": "नींद",
+     "set": "kumbhSleep",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Chhe mahine sona. Ek din jaagna. Phir chhe mahine neend.",
+   "tts": "छह महीने सोना। एक दिन जागना। फिर छह महीने नींद।",
+   "caps": "छह महीने *सोना | एक दिन *जागना",
+   "scenes": [
+    {
+     "set": "kumbhSleep",
+     "type": "place"
+    },
+    {
+     "from": "Ek",
+     "text": "६ महीने...",
+     "type": "timecard"
+    }
+   ]
+  },
+  {
+   "text": "Phir Ram ki sena Lanka pahunchi. Ravan ke bete, senapati, ek ek karke gire.",
+   "tts": "फिर राम की सेना लंका पहुँची। रावण के बेटे, सेनापति, एक एक करके गिरे।",
+   "caps": "राम की *सेना | एक एक करके *गिरे",
+   "scenes": [
+    {
+     "kind": "vanara",
+     "enemy": "#6a1f2a",
+     "set": "lanka",
+     "type": "battle"
+    },
+    {
+     "from": "Ravan",
+     "who": "ravana",
+     "set": "lanka",
+     "shot": "close",
+     "mood": "worried",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ravan ne hukm diya: Kumbhkaran ko jagaao.",
+   "tts": "रावण ने हुक्म दिया: कुंभकर्ण को जगाओ।",
+   "caps": "*हुक्म | कुंभकर्ण को *जगाओ",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "lankaFire",
+     "shot": "close",
+     "mood": "angry",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Dhol, nagaade, shankh. Pahaad jitna khaana. Aur aakhir mein, haathi uske shareer par.",
+   "tts": "ढोल, नगाड़े, शंख। पहाड़ जितना खाना। और आख़िर में, हाथी उसके शरीर पर।",
+   "caps": "*ढोल, नगाड़े | पहाड़ जितना *खाना | *हाथी शरीर पर",
+   "scenes": [
+    {
+     "set": "kumbhSleep",
+     "camera": "handheld",
+     "type": "place"
+    },
+    {
+     "from": "haathi",
+     "kind": "elephant",
+     "set": "kumbhSleep",
+     "action": "walk",
+     "howdah": false,
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Aur phir... aankhein khuli.",
+   "tts": "और फिर... आँखें खुलीं।",
+   "caps": "आँखें *खुलीं",
+   "scenes": [
+    {
+     "set": "kumbhAwake",
+     "camera": "crash",
+     "heartbeat": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Bhai ki baat suni, to Kumbhkaran ne kaha: tumne galat kiya. Sita ko lautaao.",
+   "tts": "भाई की बात सुनी, तो कुंभकर्ण ने कहा: तुमने ग़लत किया। सीता को लौटाओ।",
+   "caps": "तुमने *ग़लत किया | सीता को *लौटाओ",
+   "scenes": [
+    {
+     "who": "kumbhkaran",
+     "set": "lanka",
+     "shot": "close",
+     "mood": "angry",
+     "type": "talk"
+    },
+    {
+     "from": "Sita",
+     "left": "kumbhkaran",
+     "right": "ravana",
+     "set": "lanka",
+     "talker": "left",
+     "leftMood": "angry",
+     "rightMood": "sad",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Par bhai musibat mein tha. Galat ho ya sahi, bhai ka saath.",
+   "tts": "पर भाई मुसीबत में था। ग़लत हो या सही, भाई का साथ।",
+   "caps": "भाई *मुसीबत में | भाई का *साथ",
+   "scenes": [
+    {
+     "who": "kumbhkaran",
+     "set": "lanka",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Woh ranbhoomi mein utra. Vaanar sena mein bhagdad mach gayi.",
+   "tts": "वो रणभूमि में उतरा। वानर सेना में भगदड़ मच गई।",
+   "caps": "रणभूमि में *उतरा | *भगदड़",
+   "scenes": [
+    {
+     "who": "kumbhkaran",
+     "set": "lankaFire",
+     "camera": "low",
+     "flag": false,
+     "type": "hero"
+    },
+    {
+     "from": "Vaanar",
+     "kind": "vanara",
+     "flee": true,
+     "enemy": "#5a2a1a",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Usne Sugreev ko bhi pakad liya. Tab Ram saamne aaye.",
+   "tts": "उसने सुग्रीव को भी पकड़ लिया। तब राम सामने आए।",
+   "caps": "सुग्रीव को *पकड़ा | तब *राम",
+   "scenes": [
+    {
+     "set": "lankaFire",
+     "grade": "blood",
+     "type": "place"
+    },
+    {
+     "from": "Ram",
+     "who": "ram",
+     "set": "lanka",
+     "shot": "medium",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ram ke teeron ne pehle uski bhujaayein kaatin, phir sheesh.",
+   "tts": "राम के तीरों ने पहले उसकी भुजाएँ काटीं, फिर शीश।",
+   "caps": "राम के *तीर | *भुजाएँ | फिर *शीश",
+   "scenes": [
+    {
+     "kind": "bow",
+     "glintAt": "teeron",
+     "grade": "gold",
+     "type": "prop"
+    },
+    {
+     "from": "sheesh",
+     "text": "अंत",
+     "set": "lankaFire",
+     "camera": "crash",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Woh jaanta tha ki bhai galat hai. Phir bhi uske liye mara. Kya ye vafaadaari thi, ya galti?",
+   "tts": "वो जानता था कि भाई ग़लत है। फिर भी उसके लिए मरा। क्या ये वफ़ादारी थी, या ग़लती?",
+   "caps": "भाई *ग़लत है | फिर भी *मरा | *वफ़ादारी या ग़लती?",
+   "scenes": [
+    {
+     "set": "lanka",
+     "camera": "pullout",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "vafaadaari",
+     "who": "kumbhkaran",
+     "set": "lanka",
+     "shot": "eyes",
+     "mood": "sad",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "छह महीने सोने वाला योद्धा | कुंभकर्ण की कहानी #shorts",
+  "description": "वाल्मीकि रामायण: सरस्वती उसकी ज़ुबान पर बैठीं और कुंभकर्ण ने वरदान में नींद माँग ली। ढोल, नगाड़े और हाथियों से जगाया गया... उसने रावण से कहा \"तुम ग़लत हो\", फिर भी भाई के लिए लड़ा। 🔥\n#Kumbhakarna #Ravana #Ramayana #shorts",
+  "tags": [
+   "Kumbhakarna",
+   "Ravana",
+   "Ramayana",
+   "Valmiki Ramayana",
+   "Lanka",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "day": 29,
+ "topic": "First Battle of Tarain (1191): Prithviraj Chauhan defeats Ghori",
+ "series": "Indian Heroes",
+ "event": null,
+ "niche": false,
+ "cast": {
+  "prithviraj": {
+   "base": "rajputWarrior",
+   "cloth": "#c8202f",
+   "clothShade": "#8a1018",
+   "turbanColor": "#ffb02a"
+  },
+  "govindrai": {
+   "base": "rajputWarrior",
+   "cloth": "#5a3a6a",
+   "clothShade": "#3a2448",
+   "beard": "full"
+  },
+  "ghori": {
+   "base": "afzal",
+   "cloth": "#4a3a2a",
+   "clothShade": "#2e241a",
+   "turbanColor": "#5a5a6a",
+   "turbanShade": "#3a3a4a"
+  }
+ },
+ "cover": {
+  "title": "ग़ोरी घायल होकर|भागा था",
+  "sub": "तराइन 1191",
+  "left": "ghori",
+  "right": "prithviraj",
+  "leftSet": "army",
+  "rightSet": "kurukshetra"
+ },
+ "sources": [
+  "Minhaj-i-Siraj, Tabaqat-i-Nasiri (Tarain 1191: Ghori wounded by Govind Rai, carried from the field by a Khalji soldier)",
+  "R.B. Singh, History of the Chahamanas; Dasharatha Sharma, Early Chauhan Dynasties"
+ ],
+ "lines": [
+  {
+   "text": "Mohammad Ghori ka bhaala toota, khoon beh raha tha... aur woh ghode se girne hi wala tha.",
+   "tts": "मोहम्मद ग़ोरी का भाला टूटा, ख़ून बह रहा था... और वो घोड़े से गिरने ही वाला था।",
+   "caps": "ग़ोरी *घायल | ख़ून *बह रहा | *गिरने वाला",
+   "scenes": [
+    {
+     "who": "ghori",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "grade": "blood",
+     "camera": "pushin",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Gyarah sau ikyaanve. Tarain ka maidaan, aaj ka Haryana.",
+   "tts": "ग्यारह सौ इक्यानवे। तराइन का मैदान, आज का हरियाणा।",
+   "caps": "ग्यारह सौ *इक्यानवे | *तराइन का मैदान",
+   "scenes": [
+    {
+     "big": "११९१",
+     "sub": "तराइन",
+     "set": "kurukshetra",
+     "type": "date"
+    },
+    {
+     "from": "Tarain",
+     "route": [
+      "ghazni",
+      "tarain"
+     ],
+     "type": "map"
+    }
+   ]
+  },
+  {
+   "text": "Ghori Ghazni se aaya tha. Usne Bathinda ka qila le liya tha.",
+   "tts": "ग़ोरी ग़ज़नी से आया था। उसने बठिंडा का क़िला ले लिया था।",
+   "caps": "*ग़ज़नी से | *बठिंडा",
+   "scenes": [
+    {
+     "armyColor": "#4a3a2a",
+     "flagColor": "#2f2f2f",
+     "dense": 1,
+     "type": "march"
+    },
+    {
+     "from": "Bathinda",
+     "who": "ghori",
+     "set": "army",
+     "shot": "close",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Saamne the Ajmer aur Dilli ke raja, Prithviraj Chauhan.",
+   "tts": "सामने थे अजमेर और दिल्ली के राजा, पृथ्वीराज चौहान।",
+   "caps": "*अजमेर | *दिल्ली | *पृथ्वीराज चौहान",
+   "scenes": [
+    {
+     "who": "prithviraj",
+     "horse": "#f2ece0",
+     "set": "kurukshetra",
+     "type": "ride"
+    },
+    {
+     "from": "Prithviraj",
+     "who": "prithviraj",
+     "set": "kurukshetra",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Rajput sena ne do taraf se ghera. Ghori ki fauj ke donon pankh toot gaye.",
+   "tts": "राजपूत सेना ने दो तरफ़ से घेरा। ग़ोरी की फ़ौज के दोनों पंख टूट गए।",
+   "caps": "दो *तरफ़ से | दोनों *पंख टूटे",
+   "scenes": [
+    {
+     "kind": "rajput",
+     "enemy": "#4a3a2a",
+     "camera": "handheld",
+     "type": "charge"
+    },
+    {
+     "from": "Ghori",
+     "kind": "rajput",
+     "enemy": "#4a3a2a",
+     "set": "kurukshetra",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Ghori ne khud beech mein dhaava bola. Seedha Govind Rai ki taraf.",
+   "tts": "ग़ोरी ने ख़ुद बीच में धावा बोला। सीधा गोविंद राय की तरफ़।",
+   "caps": "ख़ुद *धावा | *गोविंद राय",
+   "scenes": [
+    {
+     "horse": "#6a3a1e",
+     "set": "kurukshetra",
+     "dir": "left",
+     "type": "ride"
+    },
+    {
+     "from": "Govind",
+     "who": "govindrai",
+     "set": "kurukshetra",
+     "shot": "medium",
+     "mood": "fierce",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Govind Rai, Prithviraj ke senapati, haathi par the.",
+   "tts": "गोविंद राय, पृथ्वीराज के सेनापति, हाथी पर थे।",
+   "caps": "पृथ्वीराज के *सेनापति | *हाथी पर",
+   "scenes": [
+    {
+     "kind": "elephant",
+     "set": "kurukshetra",
+     "action": "walk",
+     "rider": "govindrai",
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Ghori ka bhaala Govind Rai ke daant tod gaya. Par Govind Rai ne jawaab diya.",
+   "tts": "ग़ोरी का भाला गोविंद राय के दाँत तोड़ गया। पर गोविंद राय ने जवाब दिया।",
+   "caps": "भाला *दाँत तोड़ गया | *जवाब दिया",
+   "scenes": [
+    {
+     "at": "daant",
+     "weapon": "sword",
+     "type": "clash"
+    },
+    {
+     "from": "jawaab",
+     "weapon": "sword",
+     "at": "diya",
+     "type": "strike"
+    }
+   ]
+  },
+  {
+   "text": "Unka bhaala Ghori ki baanh mein ghusa. Ghori ghode par jhool gaya.",
+   "tts": "उनका भाला ग़ोरी की बाँह में घुसा। ग़ोरी घोड़े पर झूल गया।",
+   "caps": "भाला *बाँह में | घोड़े पर *झूल गया",
+   "scenes": [
+    {
+     "text": "घायल",
+     "set": "kurukshetra",
+     "camera": "crash",
+     "grade": "blood",
+     "type": "bigtext"
+    },
+    {
+     "from": "Ghori",
+     "who": "ghori",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ek sainik ne use uthaaya aur maidaan se bhaga le gaya.",
+   "tts": "एक सैनिक ने उसे उठाया और मैदान से भगा ले गया।",
+   "caps": "एक *सैनिक | *मैदान से | *भगा ले गया",
+   "scenes": [
+    {
+     "horse": "#6a3a1e",
+     "set": "haldighati",
+     "shot": "wide",
+     "dir": "left",
+     "camera": "pullout",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Sardar ko bhaagte dekh, poori fauj bhaag nikli. Tarain Rajputon ka tha.",
+   "tts": "सरदार को भागते देख, पूरी फ़ौज भाग निकली। तराइन राजपूतों का था।",
+   "caps": "पूरी फ़ौज *भाग निकली | तराइन *राजपूतों का",
+   "scenes": [
+    {
+     "kind": "rajput",
+     "flee": true,
+     "enemy": "#4a3a2a",
+     "type": "charge"
+    },
+    {
+     "from": "Tarain",
+     "who": "prithviraj",
+     "set": "kurukshetra",
+     "camera": "low",
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  },
+  {
+   "text": "Par Ghori haar maanne wala nahi tha. Woh Ghazni gaya, aur ek saal tak taiyaari karta raha.",
+   "tts": "पर ग़ोरी हार मानने वाला नहीं था। वो ग़ज़नी गया, और एक साल तक तैयारी करता रहा।",
+   "caps": "हार *मानने वाला नहीं | एक साल *तैयारी",
+   "scenes": [
+    {
+     "who": "ghori",
+     "set": "army",
+     "shot": "eyes",
+     "mood": "angry",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    },
+    {
+     "from": "saal",
+     "text": "एक साल बाद...",
+     "type": "timecard"
+    }
+   ]
+  },
+  {
+   "text": "Gyarah sau baanve. Usi maidaan mein doosri ladai. Is baar nateeja ulta tha.",
+   "tts": "ग्यारह सौ बानवे। उसी मैदान में दूसरी लड़ाई। इस बार नतीजा उल्टा था।",
+   "caps": "ग्यारह सौ *बानवे | दूसरी *लड़ाई | नतीजा *उल्टा",
+   "scenes": [
+    {
+     "big": "११९२",
+     "sub": "तराइन",
+     "set": "kurukshetra",
+     "grade": "cold",
+     "type": "date"
+    },
+    {
+     "from": "nateeja",
+     "set": "kurukshetra",
+     "grade": "blood",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Ek jeet ke baad chain se baithna... sabse mehngi galti hoti hai.",
+   "tts": "एक जीत के बाद चैन से बैठना... सबसे महँगी ग़लती होती है।",
+   "caps": "जीत के बाद *चैन | सबसे *महँगी ग़लती",
+   "scenes": [
+    {
+     "who": "prithviraj",
+     "set": "kurukshetra",
+     "shot": "eyes",
+     "mood": "sad",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "mehngi",
+     "set": "kurukshetra",
+     "camera": "pullout",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "जब मोहम्मद ग़ोरी घायल होकर भागा | तराइन 1191 #shorts",
+  "description": "तराइन, 1191: पृथ्वीराज चौहान की सेना ने ग़ोरी की फ़ौज के दोनों पंख तोड़े। गोविंद राय के भाले से ग़ोरी घायल हुआ और एक सैनिक उसे मैदान से उठा ले गया। पर एक साल बाद... ⚔️\n#PrithvirajChauhan #Tarain #MuhammadGhori #IndianHistory #shorts",
+  "tags": [
+   "Prithviraj Chauhan",
+   "Battle of Tarain",
+   "Muhammad Ghori",
+   "Govind Rai",
+   "Indian history",
+   "shorts"
+  ]
+ }
+}

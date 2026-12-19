@@ -1,0 +1,334 @@
+{
+ "day": 27,
+ "topic": "Murarbaji Deshpande's last charge at Purandar (1665)",
+ "series": "Maratha Empire",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "murarbaji": {
+   "base": "tanaji",
+   "beard": "full",
+   "turbanColor": "#e8641a"
+  },
+  "diler": {
+   "base": "afzal",
+   "cloth": "#2f6a4a",
+   "clothShade": "#1f4a33"
+  },
+  "jaisingh": {
+   "base": "rajputWarrior",
+   "cloth": "#f2ede0",
+   "clothShade": "#d8cfb8",
+   "turbanColor": "#d9a23a"
+  }
+ },
+ "cover": {
+  "title": "700 मावले...|मुग़ल छावनी पर टूट पड़े",
+  "sub": "मुरारबाजी · पुरंदर 1665",
+  "left": "diler",
+  "right": "murarbaji",
+  "leftSet": "army",
+  "rightSet": "purandar"
+ },
+ "sources": [
+  "Jadunath Sarkar, Shivaji and His Times (Jai Singh's Deccan campaign, siege of Purandar, 1665)",
+  "Sabhasad Bakhar (Murarbaji Deshpande's sally and Diler Khan's offer)"
+ ],
+ "lines": [
+  {
+   "text": "Dushman ne kaha: hamaare saath aa jaao, jaagir denge. Jawaab mila... talwaar se.",
+   "tts": "दुश्मन ने कहा: हमारे साथ आ जाओ, जागीर देंगे। जवाब मिला... तलवार से।",
+   "caps": "हमारे साथ *आ जाओ | जवाब *तलवार से",
+   "scenes": [
+    {
+     "who": "diler",
+     "set": "army",
+     "shot": "close",
+     "mood": "sly",
+     "camera": "pushin",
+     "type": "talk"
+    },
+    {
+     "from": "Jawaab",
+     "who": "murarbaji",
+     "set": "purandar",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Solah sau painsath. Aurangzeb ne bheja apna sabse kaabil senapati. Mirza Raja Jai Singh.",
+   "tts": "सोलह सौ पैंसठ। औरंगज़ेब ने भेजा अपना सबसे क़ाबिल सेनापति। मिर्ज़ा राजा जय सिंह।",
+   "caps": "सोलह सौ *पैंसठ | सबसे *क़ाबिल | *जय सिंह",
+   "scenes": [
+    {
+     "big": "१६६५",
+     "sub": "पुरंदर",
+     "set": "purandar",
+     "type": "date"
+    },
+    {
+     "from": "Mirza",
+     "who": "jaisingh",
+     "set": "army",
+     "shot": "medium",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Saath mein Diler Khan, aur ek vishaal fauj.",
+   "tts": "साथ में दिलेर ख़ान, और एक विशाल फ़ौज।",
+   "caps": "*दिलेर ख़ान | *विशाल फ़ौज",
+   "scenes": [
+    {
+     "who": "diler",
+     "set": "army",
+     "army": "#2f6a4a",
+     "count": 5,
+     "type": "reveal"
+    }
+   ]
+  },
+  {
+   "text": "Unhone ghera Purandar qila. Swarajya ka ek mazboot stambh.",
+   "tts": "उन्होंने घेरा पुरंदर क़िला। स्वराज्य का एक मज़बूत स्तंभ।",
+   "caps": "घेरा *पुरंदर | मज़बूत *स्तंभ",
+   "scenes": [
+    {
+     "set": "purandar",
+     "camera": "pullout",
+     "type": "place"
+    },
+    {
+     "from": "Swarajya",
+     "armyColor": "#2f6a4a",
+     "flagColor": "#2f6a4a",
+     "dense": 1,
+     "type": "march"
+    }
+   ]
+  },
+  {
+   "text": "Qile ke andar sirf kuch sau maawle. Qiledaar the Murarbaji Deshpande.",
+   "tts": "क़िले के अंदर सिर्फ़ कुछ सौ मावले। क़िलेदार थे मुरारबाजी देशपांडे।",
+   "caps": "कुछ *सौ मावले | *मुरारबाजी देशपांडे",
+   "scenes": [
+    {
+     "who": "mavla",
+     "set": "purandarNight",
+     "type": "wall"
+    },
+    {
+     "from": "Murarbaji",
+     "who": "murarbaji",
+     "set": "purandarNight",
+     "shot": "medium",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Topein din raat goley barsa rahi thi. Neeche ka hissa haath se nikal chuka tha.",
+   "tts": "तोपें दिन रात गोले बरसा रही थीं। नीचे का हिस्सा हाथ से निकल चुका था।",
+   "caps": "*तोपें | दिन रात *गोले | हाथ से *निकला",
+   "scenes": [
+    {
+     "set": "purandarNight",
+     "overlay": "fire",
+     "camera": "handheld",
+     "type": "place"
+    },
+    {
+     "from": "Neeche",
+     "text": "माची गिरी",
+     "set": "purandar",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Murarbaji ne faisla kiya. Intezaar nahi. Hum khud unpar tootenge.",
+   "tts": "मुरारबाजी ने फ़ैसला किया। इंतज़ार नहीं। हम ख़ुद उन पर टूटेंगे।",
+   "caps": "इंतज़ार *नहीं | ख़ुद *टूटेंगे",
+   "scenes": [
+    {
+     "who": "murarbaji",
+     "set": "purandarNight",
+     "shot": "close",
+     "mood": "fierce",
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Saat sau maawle, darwaaza khol kar, seedhe Diler Khan ki chhaavni par.",
+   "tts": "सात सौ मावले, दरवाज़ा खोल कर, सीधे दिलेर ख़ान की छावनी पर।",
+   "caps": "*सात सौ | दरवाज़ा *खोल कर | सीधे *छावनी पर",
+   "scenes": [
+    {
+     "set": "purandar",
+     "view": "inside",
+     "openAt": "khol",
+     "type": "gate"
+    },
+    {
+     "from": "seedhe",
+     "kind": "maratha",
+     "enemy": "#2f6a4a",
+     "camera": "handheld",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Mughal sainik bhaage. Murarbaji ki talwaar ne raasta kaat diya.",
+   "tts": "मुग़ल सैनिक भागे। मुरारबाजी की तलवार ने रास्ता काट दिया।",
+   "caps": "सैनिक *भागे | *तलवार ने रास्ता",
+   "scenes": [
+    {
+     "kind": "maratha",
+     "enemy": "#2f6a4a",
+     "set": "army",
+     "grade": "blood",
+     "type": "battle"
+    },
+    {
+     "from": "Murarbaji",
+     "who": "murarbaji",
+     "set": "army",
+     "weapon": "sword",
+     "type": "attack"
+    }
+   ]
+  },
+  {
+   "text": "Diler Khan ne aisi bahaduri pehle nahi dekhi thi. Usne ladai rok kar kaha: hamaare saath aa jaao.",
+   "tts": "दिलेर ख़ान ने ऐसी बहादुरी पहले नहीं देखी थी। उसने लड़ाई रोक कर कहा: हमारे साथ आ जाओ।",
+   "caps": "ऐसी *बहादुरी | लड़ाई *रोक कर | साथ *आ जाओ",
+   "scenes": [
+    {
+     "left": "diler",
+     "right": "murarbaji",
+     "set": "army",
+     "talker": "left",
+     "leftMood": "shocked",
+     "rightMood": "fierce",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Murarbaji ne kaha: main Shivaji Raje ka hoon. Aur seedhe Diler Khan ki taraf badhe.",
+   "tts": "मुरारबाजी ने कहा: मैं शिवाजी राजे का हूँ। और सीधे दिलेर ख़ान की तरफ़ बढ़े।",
+   "caps": "मैं *शिवाजी राजे का | सीधे *दिलेर ख़ान",
+   "scenes": [
+    {
+     "who": "murarbaji",
+     "set": "army",
+     "shot": "close",
+     "mood": "proud",
+     "type": "talk"
+    },
+    {
+     "from": "seedhe",
+     "who": "murarbaji",
+     "pace": "run",
+     "set": "army",
+     "mood": "fierce",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Ek teer aaya. Murarbaji gire. Wahin, ladte hue.",
+   "tts": "एक तीर आया। मुरारबाजी गिरे। वहीं, लड़ते हुए।",
+   "caps": "एक *तीर | मुरारबाजी *गिरे",
+   "scenes": [
+    {
+     "text": "एक तीर",
+     "set": "army",
+     "camera": "crash",
+     "grade": "blood",
+     "type": "bigtext"
+    },
+    {
+     "from": "gire",
+     "set": "purandar",
+     "grade": "cold",
+     "letterbox": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Unki bahaduri ki khabar sun kar, Jai Singh tak hairaan reh gaye.",
+   "tts": "उनकी बहादुरी की ख़बर सुन कर, जय सिंह तक हैरान रह गए।",
+   "caps": "बहादुरी की *ख़बर | *हैरान",
+   "scenes": [
+    {
+     "who": "jaisingh",
+     "set": "army",
+     "shot": "close",
+     "mood": "shocked",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Kuch mahine baad Purandar ki sandhi hui. Par Murarbaji ne qila jeete ji nahi chhoda.",
+   "tts": "कुछ महीने बाद पुरंदर की संधि हुई। पर मुरारबाजी ने क़िला जीते जी नहीं छोड़ा।",
+   "caps": "पुरंदर की *संधि | जीते जी *नहीं छोड़ा",
+   "scenes": [
+    {
+     "line1": "पुरंदर की संधि",
+     "line2": "जून १६६५",
+     "set": "army",
+     "type": "letter"
+    },
+    {
+     "from": "Murarbaji",
+     "set": "purandar",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Jaagir thukraayi, jaan di. Kyunki kuch log bikte nahi.",
+   "tts": "जागीर ठुकराई, जान दी। क्योंकि कुछ लोग बिकते नहीं।",
+   "caps": "जागीर *ठुकराई | कुछ लोग *बिकते नहीं",
+   "scenes": [
+    {
+     "who": "murarbaji",
+     "set": "purandar",
+     "camera": "low",
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "जागीर ठुकराई, जान दी | मुरारबाजी, पुरंदर 1665 #shorts",
+  "description": "1665: जय सिंह और दिलेर ख़ान ने पुरंदर घेरा। क़िलेदार मुरारबाजी देशपांडे 700 मावलों के साथ मुग़ल छावनी पर टूट पड़े। दिलेर ख़ान ने जागीर का लालच दिया... जवाब तलवार से मिला। 🚩\n#Murarbaji #Purandar #ShivajiMaharaj #MarathaHistory #shorts",
+  "tags": [
+   "Murarbaji Deshpande",
+   "Purandar",
+   "Diler Khan",
+   "Shivaji Maharaj",
+   "Maratha history",
+   "shorts"
+  ]
+ }
+}

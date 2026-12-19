@@ -1,0 +1,274 @@
+{
+ "day": 23,
+ "topic": "Gajendra Moksha: the elephant king and the crocodile",
+ "series": "Gods & Devotion",
+ "event": null,
+ "niche": true,
+ "cast": {},
+ "cover": {
+  "title": "जब सबने साथ छोड़ा...|एक कमल उठाया",
+  "sub": "गजेंद्र मोक्ष",
+  "who": "vishnu",
+  "set": "gajendraLake"
+ },
+ "sources": [
+  "Bhagavata Purana, 8th Skandha, chapters 2-4 (Gajendra Moksha)"
+ ],
+ "lines": [
+  {
+   "text": "Ek haathi, ek magarmachh, aur ek ladai... jo hazaar saal chali.",
+   "tts": "एक हाथी, एक मगरमच्छ, और एक लड़ाई... जो हज़ार साल चली।",
+   "caps": "एक *हाथी | एक *मगरमच्छ | *हज़ार साल",
+   "scenes": [
+    {
+     "set": "gajendraLake",
+     "camera": "pushin",
+     "type": "place"
+    },
+    {
+     "from": "hazaar",
+     "text": "१००० वर्ष",
+     "set": "gajendraLake",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Trikoot parvat par haathiyon ka raja rehta tha. Gajendra.",
+   "tts": "त्रिकूट पर्वत पर हाथियों का राजा रहता था। गजेंद्र।",
+   "caps": "*त्रिकूट पर्वत | हाथियों का *राजा | *गजेंद्र",
+   "scenes": [
+    {
+     "set": "kailash",
+     "mood": "dawn",
+     "type": "place"
+    },
+    {
+     "from": "Gajendra",
+     "kind": "elephant",
+     "set": "forest",
+     "action": "walk",
+     "howdah": false,
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Taakatvar, ghamandi, apne poore jhund ke saath.",
+   "tts": "ताक़तवर, घमंडी, अपने पूरे झुंड के साथ।",
+   "caps": "*ताक़तवर | *घमंडी | पूरे *झुंड के साथ",
+   "scenes": [
+    {
+     "kind": "elephant",
+     "set": "forest",
+     "action": "charge",
+     "howdah": false,
+     "shot": "close",
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Ek din garmi mein woh jheel mein nahaane utra.",
+   "tts": "एक दिन गर्मी में वो झील में नहाने उतरा।",
+   "caps": "*गर्मी में | *झील में | *नहाने उतरा",
+   "scenes": [
+    {
+     "set": "gajendraFree",
+     "grade": "warm",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Tabhi paani ke neeche se ek magarmachh ne uska pair jakad liya.",
+   "tts": "तभी पानी के नीचे से एक मगरमच्छ ने उसका पैर जकड़ लिया।",
+   "caps": "पानी के *नीचे से | *मगरमच्छ | पैर *जकड़ा",
+   "scenes": [
+    {
+     "set": "gajendraLake",
+     "camera": "crash",
+     "heartbeat": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Gajendra ne poori taaqat lagaayi. Magarmachh ne andar kheencha.",
+   "tts": "गजेंद्र ने पूरी ताक़त लगाई। मगरमच्छ ने अंदर खींचा।",
+   "caps": "पूरी *ताक़त | अंदर *खींचा",
+   "scenes": [
+    {
+     "set": "gajendraLake",
+     "camera": "handheld",
+     "type": "place"
+    },
+    {
+     "from": "Magarmachh",
+     "text": "खिंचाव",
+     "set": "gajendraLake",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Jhund ke haathi ne madad ki. Phir thak gaye. Aur ek ek karke chale gaye.",
+   "tts": "झुंड के हाथियों ने मदद की। फिर थक गए। और एक एक करके चले गए।",
+   "caps": "झुंड ने *मदद की | फिर *थक गए | *चले गए",
+   "scenes": [
+    {
+     "kind": "elephant",
+     "set": "forest",
+     "action": "walk",
+     "howdah": false,
+     "grade": "cold",
+     "type": "animal"
+    },
+    {
+     "from": "thak",
+     "text": "सालों बाद...",
+     "type": "timecard"
+    }
+   ]
+  },
+  {
+   "text": "Ab Gajendra akela tha. Thaka hua. Dhire dhire doob raha tha.",
+   "tts": "अब गजेंद्र अकेला था। थका हुआ। धीरे धीरे डूब रहा था।",
+   "caps": "गजेंद्र *अकेला | *थका हुआ | *डूब रहा",
+   "scenes": [
+    {
+     "text": "अकेला",
+     "set": "gajendraLake",
+     "grade": "cold",
+     "letterbox": true,
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Tab usne apni ghamand chhodi. Soond mein ek kamal uthaaya... aur Narayan ko pukaara.",
+   "tts": "तब उसने अपना घमंड छोड़ा। सूँड में एक कमल उठाया... और नारायण को पुकारा।",
+   "caps": "घमंड *छोड़ा | एक *कमल | *नारायण को पुकारा",
+   "scenes": [
+    {
+     "set": "gajendraLake",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Narayan",
+     "text": "हे नारायण",
+     "set": "gajendraLake",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Pukaar sunte hi Vishnu Garud par, bina kisi ko bataaye, daud pade.",
+   "tts": "पुकार सुनते ही विष्णु गरुड़ पर, बिना किसी को बताए, दौड़ पड़े।",
+   "caps": "पुकार *सुनते ही | *गरुड़ पर | दौड़ *पड़े",
+   "scenes": [
+    {
+     "who": "vishnu",
+     "set": "devlok",
+     "arms": "bless",
+     "type": "divine"
+    },
+    {
+     "from": "Garud",
+     "who": "vishnu",
+     "set": "sky",
+     "type": "leap"
+    }
+   ]
+  },
+  {
+   "text": "Sudarshan chakra chala... aur magarmachh ka ant hua.",
+   "tts": "सुदर्शन चक्र चला... और मगरमच्छ का अंत हुआ।",
+   "caps": "*सुदर्शन चक्र | मगरमच्छ का *अंत",
+   "scenes": [
+    {
+     "kind": "chakra",
+     "grade": "gold",
+     "camera": "crash",
+     "type": "prop"
+    },
+    {
+     "from": "magarmachh",
+     "set": "gajendraFree",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Kehte hain, woh magarmachh ek shaapit gandharva tha, aur Gajendra pichhle janam mein ek raja.",
+   "tts": "कहते हैं, वो मगरमच्छ एक शापित गंधर्व था, और गजेंद्र पिछले जन्म में एक राजा।",
+   "caps": "शापित *गंधर्व | पिछले जन्म में *राजा",
+   "scenes": [
+    {
+     "line1": "भागवत पुराण",
+     "line2": "८वाँ स्कंध",
+     "set": "temple",
+     "type": "letter"
+    }
+   ]
+  },
+  {
+   "text": "Dono ko mukti mili. Isliye ise kehte hain... Gajendra Moksh.",
+   "tts": "दोनों को मुक्ति मिली। इसलिए इसे कहते हैं... गजेंद्र मोक्ष।",
+   "caps": "दोनों को *मुक्ति | *गजेंद्र मोक्ष",
+   "scenes": [
+    {
+     "who": "vishnu",
+     "set": "gajendraFree",
+     "arms": "bless",
+     "overlay": "petals",
+     "type": "divine"
+    },
+    {
+     "from": "Gajendra",
+     "text": "गजेंद्र मोक्ष",
+     "set": "gajendraFree",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Jab saare saath chhod dein... tab bhi ek pukaar baaki rehti hai.",
+   "tts": "जब सारे साथ छोड़ दें... तब भी एक पुकार बाक़ी रहती है।",
+   "caps": "सारे साथ *छोड़ दें | एक *पुकार बाक़ी",
+   "scenes": [
+    {
+     "kind": "elephant",
+     "set": "gajendraFree",
+     "action": "stand",
+     "howdah": false,
+     "grade": "gold",
+     "type": "animal"
+    },
+    {
+     "from": "pukaar",
+     "who": "vishnu",
+     "set": "devlok",
+     "camera": "low",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "जब सबने साथ छोड़ा, एक हाथी ने कमल उठाया | गजेंद्र मोक्ष #shorts",
+  "description": "भागवत पुराण: झील में एक मगरमच्छ ने हाथियों के राजा का पैर पकड़ा। झुंड चला गया, ताक़त ख़त्म हुई... तब गजेंद्र ने सूँड में कमल उठाकर नारायण को पुकारा। 🙏\n#GajendraMoksha #Vishnu #BhagavataPurana #Narayan #shorts",
+  "tags": [
+   "Gajendra Moksha",
+   "Vishnu",
+   "Bhagavata Purana",
+   "Sudarshan Chakra",
+   "shorts"
+  ]
+ }
+}

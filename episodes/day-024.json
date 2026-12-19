@@ -1,0 +1,351 @@
+{
+ "day": 24,
+ "topic": "Jijau Jayanti: Rajmata Jijabai, the mother who built Swarajya",
+ "series": "Maratha Empire",
+ "event": "Jijau Jayanti 2027",
+ "event_date": "2027-01-12",
+ "niche": false,
+ "cast": {
+  "lakhuji": {
+   "base": "rajputWarrior",
+   "cloth": "#efe2c4",
+   "clothShade": "#cbbf9e",
+   "turbanColor": "#c8202f",
+   "beard": "full",
+   "hair": "#e8e0d0"
+  },
+  "shahaji": {
+   "base": "shivaji",
+   "cloth": "#c8a040",
+   "clothShade": "#a8802a",
+   "beard": "full"
+  },
+  "babyShivaji": {
+   "base": "shivaji"
+  }
+ },
+ "cover": {
+  "title": "जिसने शिवाजी को|शिवाजी बनाया",
+  "sub": "राजमाता जिजाऊ जयंती",
+  "who": "jijabai",
+  "set": "shivneri"
+ },
+ "sources": [
+  "Jadunath Sarkar, Shivaji and His Times; Setu Madhavrao Pagdi, Shivaji",
+  "Jijabai born 12 January 1598, Sindkhed Raja; died 17 June 1674 at Pachad"
+ ],
+ "lines": [
+  {
+   "text": "Shivaji Maharaj ke peeche ek aur shakti thi. Unki maa.",
+   "tts": "शिवाजी महाराज के पीछे एक और शक्ति थी। उनकी माँ।",
+   "caps": "एक और *शक्ति | उनकी *माँ",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "set": "raigadDawn",
+     "mood": "proud",
+     "type": "hero"
+    },
+    {
+     "from": "maa",
+     "who": "jijabai",
+     "set": "shivneri",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "camera": "pushin",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Baarah January, pandrah sau atthaanve. Sindkhed Raja mein Lakhuji Jadhav ke ghar ek beti janmi.",
+   "tts": "बारह जनवरी, पंद्रह सौ अट्ठानवे। सिंदखेड राजा में लखुजी जाधव के घर एक बेटी जन्मी।",
+   "caps": "*बारह जनवरी | *सिंदखेड राजा | *लखुजी जाधव",
+   "scenes": [
+    {
+     "big": "१५९८",
+     "sub": "१२ जनवरी",
+     "set": "palace",
+     "type": "date"
+    },
+    {
+     "from": "Sindkhed",
+     "route": [
+      "sindkhed",
+      "shivneri"
+     ],
+     "type": "map"
+    },
+    {
+     "from": "Lakhuji",
+     "who": "lakhuji",
+     "set": "palace",
+     "shot": "medium",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Naam rakha Jijau. Jijabai.",
+   "tts": "नाम रखा जिजाऊ। जिजाबाई।",
+   "caps": "नाम रखा *जिजाऊ",
+   "scenes": [
+    {
+     "text": "जिजाऊ",
+     "set": "palace",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Unki shaadi hui Shahaji Raje Bhosale se. Par us samay Maraathe sardaar doosron ke liye ladte the.",
+   "tts": "उनकी शादी हुई शहाजी राजे भोसले से। पर उस समय मराठे सरदार दूसरों के लिए लड़ते थे।",
+   "caps": "*शहाजी राजे | *दूसरों के लिए",
+   "scenes": [
+    {
+     "left": "shahaji",
+     "right": "jijabai",
+     "set": "palace",
+     "talker": "none",
+     "leftMood": "calm",
+     "rightMood": "smile",
+     "type": "duo"
+    },
+    {
+     "from": "Maraathe",
+     "armyColor": "#2f6a4a",
+     "flagColor": "#2f6a4a",
+     "dense": 0.7,
+     "type": "march"
+    }
+   ]
+  },
+  {
+   "text": "Kabhi Nizam, kabhi Adilshah, kabhi Mughal. Apni zameen par, apna raaj nahi tha.",
+   "tts": "कभी निज़ाम, कभी आदिलशाह, कभी मुग़ल। अपनी ज़मीन पर, अपना राज नहीं था।",
+   "caps": "*निज़ाम | *आदिलशाह | अपना राज *नहीं",
+   "scenes": [
+    {
+     "set": "mughalCourt",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "Apni",
+     "who": "jijabai",
+     "set": "palaceNight",
+     "shot": "close",
+     "mood": "sad",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Jijau ne sapna dekha. Apna raaj. Swarajya.",
+   "tts": "जिजाऊ ने सपना देखा। अपना राज। स्वराज्य।",
+   "caps": "*सपना देखा | *स्वराज्य",
+   "scenes": [
+    {
+     "who": "jijabai",
+     "set": "shivneri",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "grade": "gold",
+     "type": "talk"
+    },
+    {
+     "from": "Swarajya",
+     "text": "स्वराज्य",
+     "set": "shivneri",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Unnees February solah sau tees, Shivneri qile par unhone ek bete ko janm diya.",
+   "tts": "उन्नीस फ़रवरी सोलह सौ तीस, शिवनेरी क़िले पर उन्होंने एक बेटे को जन्म दिया।",
+   "caps": "*शिवनेरी क़िला | एक *बेटा",
+   "scenes": [
+    {
+     "set": "shivneriDawn",
+     "camera": "tiltup",
+     "type": "place"
+    },
+    {
+     "from": "bete",
+     "who": "jijabai",
+     "set": "shivneri",
+     "mood": "smile",
+     "type": "hold"
+    }
+   ]
+  },
+  {
+   "text": "Raaton ko Ramayan aur Mahabharat ki kahaaniyan sunaayin. Ram ka dharm, Bhim ki taaqat.",
+   "tts": "रातों को रामायण और महाभारत की कहानियाँ सुनाईं। राम का धर्म, भीम की ताक़त।",
+   "caps": "*रामायण | *महाभारत | राम का *धर्म",
+   "scenes": [
+    {
+     "set": "palaceNight",
+     "grade": "warm",
+     "type": "place"
+    },
+    {
+     "from": "Ram",
+     "who": "ram",
+     "set": "ayodhya",
+     "flag": false,
+     "grade": "flashback",
+     "type": "hero"
+    },
+    {
+     "from": "Bhim",
+     "who": "bhim",
+     "set": "kurukshetra",
+     "flag": false,
+     "grade": "flashback",
+     "type": "hero"
+    }
+   ]
+  },
+  {
+   "text": "Pune ujda pada tha. Jijau ne wahan sone ka hal chalwaaya. Ki ye zameen phir basegi.",
+   "tts": "पुणे उजड़ा पड़ा था। जिजाऊ ने वहाँ सोने का हल चलवाया। कि ये ज़मीन फिर बसेगी।",
+   "caps": "पुणे *उजड़ा | सोने का *हल | फिर *बसेगी",
+   "scenes": [
+    {
+     "set": "villageDusk",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "sone",
+     "kind": "plough",
+     "grade": "gold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Shivaji ne choudah saal ki umar mein Raireshwar par Swarajya ki shapath li.",
+   "tts": "शिवाजी ने चौदह साल की उम्र में रायरेश्वर पर स्वराज्य की शपथ ली।",
+   "caps": "*चौदह साल | *रायरेश्वर | *शपथ",
+   "scenes": [
+    {
+     "set": "temple",
+     "type": "place"
+    },
+    {
+     "from": "Swarajya",
+     "who": "shivaji",
+     "set": "temple",
+     "mood": "determined",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  },
+  {
+   "text": "Shahaji door the. Har mushkil faisle mein Jijau saath khadi rahin. Afzal Khan ke samay bhi.",
+   "tts": "शहाजी दूर थे। हर मुश्किल फ़ैसले में जिजाऊ साथ खड़ी रहीं। अफ़ज़ल ख़ान के समय भी।",
+   "caps": "हर मुश्किल *फ़ैसला | *साथ खड़ी | *अफ़ज़ल ख़ान",
+   "scenes": [
+    {
+     "left": "jijabai",
+     "right": "shivaji",
+     "set": "raigadWall",
+     "talker": "left",
+     "leftMood": "determined",
+     "rightMood": "calm",
+     "type": "duo"
+    },
+    {
+     "from": "Afzal",
+     "set": "pratapgad",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Chhe June solah sau chauhattar. Raigad par Shivaji ka raajyabhishek hua. Jijau ki aankhon ke saamne.",
+   "tts": "छह जून सोलह सौ चौहत्तर। रायगढ़ पर शिवाजी का राज्याभिषेक हुआ। जिजाऊ की आँखों के सामने।",
+   "caps": "*राज्याभिषेक | *रायगढ़ | *जिजाऊ की | *आँखों के सामने",
+   "scenes": [
+    {
+     "big": "१६७४",
+     "sub": "राज्याभिषेक",
+     "set": "raigadDawn",
+     "type": "date"
+    },
+    {
+     "from": "Raigad",
+     "set": "raigad",
+     "overlay": "petals",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Jijau",
+     "who": "jijabai",
+     "set": "raigad",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Sapna poora hua. Aur sirf baarah din baad, Jijau ne aankhein moond li.",
+   "tts": "सपना पूरा हुआ। और सिर्फ़ बारह दिन बाद, जिजाऊ ने आँखें मूँद लीं।",
+   "caps": "सपना *पूरा | *बारह दिन बाद",
+   "scenes": [
+    {
+     "set": "raigadDusk",
+     "grade": "gold",
+     "letterbox": true,
+     "type": "place"
+    },
+    {
+     "from": "baarah",
+     "text": "१२ दिन बाद...",
+     "type": "timecard"
+    }
+   ]
+  },
+  {
+   "text": "Jijau Jayanti par, us maa ko naman. Jisne ek raja nahi... ek Swarajya ko janm diya.",
+   "tts": "जिजाऊ जयंती पर, उस माँ को नमन। जिसने एक राजा नहीं... एक स्वराज्य को जन्म दिया।",
+   "caps": "उस माँ को *नमन | एक *स्वराज्य को जन्म",
+   "scenes": [
+    {
+     "who": "jijabai",
+     "set": "raigadDawn",
+     "camera": "low",
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "जिसने शिवाजी को शिवाजी बनाया | राजमाता जिजाऊ जयंती #shorts",
+  "description": "12 जनवरी: राजमाता जिजाऊ जयंती। सिंदखेड राजा में जन्मी, स्वराज्य का सपना देखा, पुणे में सोने का हल चलवाया, और रायगढ़ पर बेटे का राज्याभिषेक देखकर 12 दिन बाद चली गईं। 🚩 जय जिजाऊ!\n#JijauJayanti #Jijabai #ShivajiMaharaj #Swarajya #shorts",
+  "tags": [
+   "Jijau Jayanti",
+   "Rajmata Jijabai",
+   "Shivaji Maharaj",
+   "Swarajya",
+   "Maratha history",
+   "shorts"
+  ]
+ }
+}

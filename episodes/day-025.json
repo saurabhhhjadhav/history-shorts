@@ -1,0 +1,306 @@
+{
+ "day": 25,
+ "topic": "Lohri: who was Dulla Bhatti?",
+ "series": "Festivals",
+ "event": "Lohri 2027",
+ "event_date": "2027-01-13",
+ "niche": true,
+ "cast": {
+  "dulla": {
+   "base": "rajputWarrior",
+   "cloth": "#2f5a3a",
+   "clothShade": "#1f3e28",
+   "turbanColor": "#1f2a6a",
+   "beard": "full"
+  },
+  "mundri": {
+   "base": "sita",
+   "cloth": "#c8202f",
+   "clothShade": "#8a1018",
+   "veil": "#ff8a1e",
+   "turban": null,
+   "pearls": false
+  }
+ },
+ "cover": {
+  "title": "लोहड़ी की आग के पीछे...|एक बाग़ी की कहानी",
+  "sub": "दुल्ला भट्टी",
+  "who": "dulla",
+  "set": "lohri"
+ },
+ "sources": [
+  "Punjabi folk tradition of Dulla Bhatti (Abdullah Bhatti, Pindi Bhattian), executed at Lahore c. 1599 under Akbar",
+  "Lohri folk song \"Sundar Mundriye\" tradition"
+ ],
+ "lines": [
+  {
+   "text": "Lohri ki aag ke chaaron taraf jo geet gaaya jaata hai... uske peeche ek baaghi ki kahaani hai.",
+   "tts": "लोहड़ी की आग के चारों तरफ़ जो गीत गाया जाता है... उसके पीछे एक बाग़ी की कहानी है।",
+   "caps": "*लोहड़ी की आग | जो *गीत | एक *बाग़ी",
+   "scenes": [
+    {
+     "set": "lohri",
+     "camera": "pushin",
+     "type": "place"
+    },
+    {
+     "from": "baaghi",
+     "who": "dulla",
+     "set": "punjabNight",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Solahvi sadi. Punjab. Akbar ka zamaana.",
+   "tts": "सोलहवीं सदी। पंजाब। अकबर का ज़माना।",
+   "caps": "सोलहवीं *सदी | *पंजाब | *अकबर",
+   "scenes": [
+    {
+     "set": "punjab",
+     "camera": "pullout",
+     "type": "place"
+    },
+    {
+     "from": "Akbar",
+     "who": "akbar",
+     "set": "mughalCourt",
+     "shot": "close",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Pindi Bhattiyan ka ek jawaan. Naam Abdullah Bhatti. Log kehte the... Dulla.",
+   "tts": "पिंडी भट्टियाँ का एक जवान। नाम अब्दुल्ला भट्टी। लोग कहते थे... दुल्ला।",
+   "caps": "*पिंडी भट्टियाँ | *अब्दुल्ला भट्टी | *दुल्ला",
+   "scenes": [
+    {
+     "who": "dulla",
+     "horse": "#6a3a1e",
+     "set": "punjab",
+     "type": "ride"
+    },
+    {
+     "from": "Dulla",
+     "text": "दुल्ला भट्टी",
+     "set": "punjab",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Uske baap-daada ne Mughal lagaan ke khilaaf bagaavat ki thi. Unhe maut mili.",
+   "tts": "उसके बाप-दादा ने मुग़ल लगान के ख़िलाफ़ बग़ावत की थी। उन्हें मौत मिली।",
+   "caps": "मुग़ल *लगान | *बग़ावत | उन्हें *मौत",
+   "scenes": [
+    {
+     "kind": "chains",
+     "grade": "cold",
+     "type": "prop"
+    },
+    {
+     "from": "maut",
+     "set": "punjabNight",
+     "grade": "blood",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Dulla ne bhi wahi raasta chuna. Ameer jaagirdaaron se loot kar, gareebon mein baant deta.",
+   "tts": "दुल्ला ने भी वही रास्ता चुना। अमीर जागीरदारों से लूट कर, ग़रीबों में बाँट देता।",
+   "caps": "वही *रास्ता | *अमीरों से | *ग़रीबों में बाँटता",
+   "scenes": [
+    {
+     "kind": "sikh",
+     "enemy": "#2f6a4a",
+     "set": "punjab",
+     "type": "charge"
+    },
+    {
+     "from": "gareebon",
+     "giver": "dulla",
+     "receiver": "narrator",
+     "set": "punjab",
+     "item": "#c8a040",
+     "at": "baant",
+     "type": "gift"
+    }
+   ]
+  },
+  {
+   "text": "Us zamaane mein gaon ki ladkiyon ko uthaa kar bech diya jaata tha.",
+   "tts": "उस ज़माने में गाँव की लड़कियों को उठा कर बेच दिया जाता था।",
+   "caps": "गाँव की *लड़कियाँ | *बेच दिया जाता",
+   "scenes": [
+    {
+     "set": "punjabNight",
+     "grade": "cold",
+     "letterbox": true,
+     "type": "place"
+    },
+    {
+     "from": "ladkiyon",
+     "who": "mundri",
+     "set": "punjabNight",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Dulla aisi ladkiyon ko chhuda laata. Aur unki izzat se shaadi karwaata.",
+   "tts": "दुल्ला ऐसी लड़कियों को छुड़ा लाता। और उनकी इज़्ज़त से शादी करवाता।",
+   "caps": "*छुड़ा लाता | इज़्ज़त से *शादी",
+   "scenes": [
+    {
+     "who": "dulla",
+     "set": "punjabNight",
+     "weapon": "sword",
+     "type": "attack"
+    },
+    {
+     "from": "shaadi",
+     "left": "dulla",
+     "right": "mundri",
+     "set": "punjab",
+     "talker": "none",
+     "leftMood": "smile",
+     "rightMood": "smile",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Kahaani hai do behnon ki. Sundari aur Mundri. Dulla ne unhe bachaaya.",
+   "tts": "कहानी है दो बहनों की। सुंदरी और मुंदरी। दुल्ला ने उन्हें बचाया।",
+   "caps": "दो *बहनें | *सुंदरी और मुंदरी",
+   "scenes": [
+    {
+     "who": "mundri",
+     "set": "punjab",
+     "shot": "medium",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Unki shaadi mein, unke pita ki jagah Dulla khada hua. Kanyadaan kiya. Shagun mein shakkar di.",
+   "tts": "उनकी शादी में, उनके पिता की जगह दुल्ला खड़ा हुआ। कन्यादान किया। शगुन में शक्कर दी।",
+   "caps": "पिता की *जगह | *कन्यादान | शगुन में *शक्कर",
+   "scenes": [
+    {
+     "giver": "dulla",
+     "receiver": "mundri",
+     "set": "punjab",
+     "item": "#f2ece0",
+     "at": "shakkar",
+     "type": "gift"
+    },
+    {
+     "from": "Shagun",
+     "set": "lohri",
+     "overlay": "petals",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Isiliye Lohri ke geet mein aaj bhi Dulla Bhatti ka naam aata hai.",
+   "tts": "इसीलिए लोहड़ी के गीत में आज भी दुल्ला भट्टी का नाम आता है।",
+   "caps": "लोहड़ी का *गीत | आज भी *दुल्ला भट्टी",
+   "scenes": [
+    {
+     "text": "सुंदर मुंदरिये",
+     "sub": "लोहड़ी का गीत",
+     "set": "lohri",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Mughal hukoomat ke liye woh daaku tha. Aakhir mein use pakda gaya.",
+   "tts": "मुग़ल हुकूमत के लिए वो डाकू था। आख़िर में उसे पकड़ा गया।",
+   "caps": "हुकूमत के लिए *डाकू | उसे *पकड़ा गया",
+   "scenes": [
+    {
+     "armyColor": "#2f6a4a",
+     "flagColor": "#2f6a4a",
+     "dense": 1,
+     "type": "march"
+    },
+    {
+     "from": "pakda",
+     "kind": "chains",
+     "grade": "blood",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Lagbhag pandrah sau ninyaanve mein, Lahore mein use phaansi de di gayi.",
+   "tts": "लगभग पंद्रह सौ निन्यानवे में, लाहौर में उसे फाँसी दे दी गई।",
+   "caps": "पंद्रह सौ *निन्यानवे | *लाहौर | *फाँसी",
+   "scenes": [
+    {
+     "big": "१५९९",
+     "sub": "लाहौर",
+     "set": "punjabNight",
+     "type": "date"
+    }
+   ]
+  },
+  {
+   "text": "Par Punjab ki har Lohri use phir zinda kar deti hai.",
+   "tts": "पर पंजाब की हर लोहड़ी उसे फिर ज़िंदा कर देती है।",
+   "caps": "हर *लोहड़ी | फिर *ज़िंदा",
+   "scenes": [
+    {
+     "set": "lohri",
+     "camera": "tiltup",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Lohri ki badhaai. Aur yaad rakhiye, is aag mein ek baaghi ki himmat bhi jalti hai.",
+   "tts": "लोहड़ी की बधाई। और याद रखिए, इस आग में एक बाग़ी की हिम्मत भी जलती है।",
+   "caps": "लोहड़ी की *बधाई | बाग़ी की *हिम्मत",
+   "scenes": [
+    {
+     "who": "dulla",
+     "set": "lohri",
+     "camera": "low",
+     "grade": "warm",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "लोहड़ी के गीत में दुल्ला भट्टी कौन है? #shorts",
+  "description": "लोहड़ी की आग के चारों तरफ़ गाया जाने वाला गीत एक बाग़ी की याद है: दुल्ला भट्टी, जिसने अकबर के ज़माने में लड़कियों को बचाया और सुंदरी-मुंदरी का कन्यादान किया। 🔥 लोहड़ी की लख-लख बधाइयाँ!\n#Lohri #DullaBhatti #Punjab #Lohri2027 #shorts",
+  "tags": [
+   "Lohri",
+   "Dulla Bhatti",
+   "Punjab",
+   "Sundar Mundriye",
+   "Lohri 2027",
+   "shorts"
+  ]
+ }
+}

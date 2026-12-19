@@ -64,14 +64,14 @@
    "scenes": [
     {
      "who": "vishnu",
-     "set": "ocean",
+     "set": "oceanOpen",
      "arms": "bless",
      "type": "divine"
     },
     {
      "from": "amrit",
      "text": "अमृत",
-     "set": "ocean",
+     "set": "oceanOpen",
      "grade": "gold",
      "type": "bigtext"
     }
@@ -107,7 +107,7 @@
    "caps": "पर्वत *डूबने लगा | *कूर्म अवतार | अपनी *पीठ पर",
    "scenes": [
     {
-     "set": "ocean",
+     "set": "oceanOpen",
      "grade": "cold",
      "type": "place"
     },
