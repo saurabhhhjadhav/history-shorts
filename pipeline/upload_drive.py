@@ -2,7 +2,7 @@
 
 Uses your own Google account through an OAuth refresh token (scope drive.file: this app can only see files and
 folders it created itself). Secrets: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN.
-Folder: DRIVE_FOLDER_NAME (default "AI Series - Ready to post"); created on the first run if missing.
+Folder: DRIVE_FOLDER_NAME, a path such as "Shorts Channels/Itihaas ki Kahaniyan/Ready to post"; every level is created on the first run if missing.
 """
 import os
 from google.oauth2.credentials import Credentials
@@ -18,16 +18,20 @@ def service():
     return build('drive', 'v3', credentials=creds, cache_discovery=False)
 
 
-def folder_id(svc, name):
-    q = f"mimeType='application/vnd.google-apps.folder' and name='{name}' and trashed=false"
-    hits = svc.files().list(q=q, fields='files(id)', pageSize=1).execute().get('files', [])
-    if hits: return hits[0]['id']
-    return svc.files().create(body={'name': name, 'mimeType': 'application/vnd.google-apps.folder'}, fields='id').execute()['id']
+def folder_id(svc, path):
+    """path may be nested: "Shorts Channels/Itihaas ki Kahaniyan/Ready to post". Each level is found or created."""
+    parent = 'root'
+    for name in [p.strip() for p in path.split('/') if p.strip()]:
+        safe = name.replace("\\", "\\\\").replace("'", "\\'")
+        q = f"mimeType='application/vnd.google-apps.folder' and name='{safe}' and '{parent}' in parents and trashed=false"
+        hits = svc.files().list(q=q, fields='files(id)', pageSize=1).execute().get('files', [])
+        parent = hits[0]['id'] if hits else svc.files().create(body={'name': name, 'mimeType': 'application/vnd.google-apps.folder', 'parents': [parent]}, fields='id').execute()['id']
+    return parent
 
 
 def upload(path, fallback_name, title, description, tags):
     svc = service()
-    fid = folder_id(svc, os.environ.get('DRIVE_FOLDER_NAME', 'History Series - Ready to post'))
+    fid = folder_id(svc, os.environ.get('DRIVE_FOLDER_NAME') or 'Shorts Channels/Itihaas ki Kahaniyan/Ready to post')
     name = (title or fallback_name).replace('/', '-').strip()
     if name.lower().endswith('.mp4'): name = name[:-4]   # file name = YouTube title (no extension)
     body = {'name': name, 'parents': [fid], 'description': description,

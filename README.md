@@ -38,7 +38,7 @@ Nothing to do by hand. To check on it: **Actions** tab → latest run → `rende
    - `ANTHROPIC_MODEL` (default `claude-opus-5-5`)
    - `ANTHROPIC_EFFORT` (default `medium`; `low`, `high` also work)
    - `VOICE_SPEED` (default `1.12`)
-   - `DRIVE_FOLDER_NAME` (default `History Series - Ready to post`)
+   - `DRIVE_FOLDER_NAME` (default `Shorts Channels/Itihaas ki Kahaniyan/Ready to post`)
    - `ELEVENLABS_MODEL`
 3. **Zapier**: a new, separate account for the new channels. See *Posting to your new YouTube + Instagram channels* below.
 4. **First test.** Actions → *Daily history short* → *Run workflow* with **upload = off**. Download the artifact and watch it. When happy, leave it: the 9 AM schedule takes over.
@@ -53,7 +53,7 @@ Zapier does **not** need GitHub. The repo only drops each finished video into on
 - **Google account:** the Drive folder belongs to whichever Google account made `GOOGLE_REFRESH_TOKEN`.
   - You can reuse the token from ai-100-days, or create a new one for a new Gmail. The steps are the same as in ai-100-days.
   - Connect **that same Google account** in the new Zapier account.
-- **The Drive folder:** the first run creates **History Series - Ready to post**.
+- **The Drive folder:** the first run creates **Shorts Channels/Itihaas ki Kahaniyan/Ready to post**.
   - Thumbnails go to a separate folder (**History Series - Thumbnails**), so they never get posted by mistake.
   - Do one run with upload ON first, so the folder exists when you build the zaps.
 
@@ -62,7 +62,7 @@ Zapier does **not** need GitHub. The repo only drops each finished video into on
 - If you later post more than about 1.5 videos a day, you'll need a paid plan.
 
 **Zap 1: YouTube**
-1. Trigger: **Google Drive → New File in Folder**. Pick the folder *History Series - Ready to post*.
+1. Trigger: **Google Drive → New File in Folder**. Pick the folder *Shorts Channels/Itihaas ki Kahaniyan/Ready to post*.
 2. Action: **YouTube → Upload Video**, connected to the NEW channel. Map the fields:
    - Video = *File (exists but not shown)*
    - Title = *Name* (the file name is the YouTube title)
