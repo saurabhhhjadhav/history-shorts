@@ -1,0 +1,329 @@
+{
+ "day": 19,
+ "topic": "Mandodari warned Ravana (Ramcharitmanas)",
+ "series": "Ramayana",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "mandodari": {
+   "base": "sita",
+   "cloth": "#4a1a5a",
+   "clothShade": "#30103c",
+   "veil": "#7a2a8a",
+   "turban": "mukut",
+   "turbanColor": "#e2b13c"
+  }
+ },
+ "cover": {
+  "title": "रावण की पत्नी ने|पहले ही चेताया था",
+  "sub": "मंदोदरी",
+  "left": "ravana",
+  "right": "mandodari",
+  "leftSet": "lanka",
+  "rightSet": "lankaFire"
+ },
+ "sources": [
+  "Tulsidas, Ramcharitmanas, Sundar Kand and Lanka Kand (Mandodari's counsel to Ravana)",
+  "Valmiki Ramayana, Yuddha Kanda (Mandodari's lament)"
+ ],
+ "lines": [
+  {
+   "text": "Ravan ko haar ki chetaavni... uske ghar se hi mili thi.",
+   "tts": "रावण को हार की चेतावनी... उसके घर से ही मिली थी।",
+   "caps": "हार की *चेतावनी | उसके *घर से ही",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "lanka",
+     "shot": "close",
+     "mood": "proud",
+     "talk": false,
+     "camera": "pushin",
+     "type": "talk"
+    },
+    {
+     "from": "ghar",
+     "who": "mandodari",
+     "set": "lanka",
+     "shot": "eyes",
+     "mood": "worried",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Mandodari. Lanka ki raani. Ravan ki patni.",
+   "tts": "मंदोदरी। लंका की रानी। रावण की पत्नी।",
+   "caps": "*मंदोदरी | लंका की *रानी",
+   "scenes": [
+    {
+     "text": "मंदोदरी",
+     "sub": "लंका की रानी",
+     "set": "lanka",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Jis din ek vaanar ne Lanka jalaayi... Mandodari samajh gayi.",
+   "tts": "जिस दिन एक वानर ने लंका जलाई... मंदोदरी समझ गई।",
+   "caps": "एक *वानर ने | लंका *जलाई | *समझ गई",
+   "scenes": [
+    {
+     "set": "lankaFire",
+     "camera": "tiltup",
+     "type": "place"
+    },
+    {
+     "from": "Mandodari",
+     "who": "mandodari",
+     "set": "lankaFire",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Jiska doot itna shaktishaali hai... woh Ram khud kaise honge?",
+   "tts": "जिसका दूत इतना शक्तिशाली है... वो राम ख़ुद कैसे होंगे?",
+   "caps": "जिसका *दूत | इतना *शक्तिशाली | राम *ख़ुद कैसे?",
+   "scenes": [
+    {
+     "who": "hanuman",
+     "set": "lankaFire",
+     "mood": "proud",
+     "flag": false,
+     "type": "hero"
+    },
+    {
+     "from": "Ram",
+     "who": "ram",
+     "set": "ocean",
+     "mood": "calm",
+     "flag": false,
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  },
+  {
+   "text": "Usne Ravan ke pair pakde. Sita ko lauta do, swami. Ram se bair mat lo.",
+   "tts": "उसने रावण के पैर पकड़े। सीता को लौटा दो, स्वामी। राम से बैर मत लो।",
+   "caps": "सीता को *लौटा दो | *स्वामी | *राम से | *बैर मत लो",
+   "scenes": [
+    {
+     "left": "mandodari",
+     "right": "ravana",
+     "set": "palaceNight",
+     "talker": "left",
+     "leftMood": "crying",
+     "rightMood": "proud",
+     "heartbeat": true,
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Ravan thahaaka maar kar hansa. Aurat ka dil hai, darr gayi.",
+   "tts": "रावण ठहाका मार कर हँसा। औरत का दिल है, डर गई।",
+   "caps": "रावण *हँसा | *डर गई",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "palaceNight",
+     "shot": "close",
+     "mood": "sly",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Vibhishan ne bhi yahi kaha. Ravan ne use laat maar kar Lanka se nikaal diya.",
+   "tts": "विभीषण ने भी यही कहा। रावण ने उसे लात मार कर लंका से निकाल दिया।",
+   "caps": "*विभीषण ने भी | *लात मार कर | लंका से *निकाला",
+   "scenes": [
+    {
+     "who": "vibhishan",
+     "set": "lanka",
+     "shot": "medium",
+     "mood": "worried",
+     "type": "talk"
+    },
+    {
+     "from": "Lanka",
+     "who": "vibhishan",
+     "pace": "walk",
+     "set": "ocean",
+     "mood": "sad",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Phir Ram ki sena samudra par pul bana kar aa gayi.",
+   "tts": "फिर राम की सेना समुद्र पर पुल बना कर आ गई।",
+   "caps": "राम की *सेना | समुद्र पर *पुल",
+   "scenes": [
+    {
+     "set": "ocean",
+     "camera": "pullout",
+     "type": "place"
+    },
+    {
+     "from": "aa",
+     "kind": "vanara",
+     "enemy": "#2a2a4a",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Mandodari ne phir samjhaaya. Ye koi saadharan insaan nahi. Ye Narayan hain.",
+   "tts": "मंदोदरी ने फिर समझाया। ये कोई साधारण इंसान नहीं। ये नारायण हैं।",
+   "caps": "फिर *समझाया | *साधारण नहीं | ये *नारायण हैं",
+   "scenes": [
+    {
+     "who": "mandodari",
+     "set": "palaceNight",
+     "shot": "medium",
+     "mood": "worried",
+     "type": "talk"
+    },
+    {
+     "from": "Narayan",
+     "who": "vishnu",
+     "set": "devlok",
+     "arms": "bless",
+     "type": "divine"
+    }
+   ]
+  },
+  {
+   "text": "Angad doot ban kar darbar mein aaya. Usne pair jamaaya... aur Lanka ka koi yoddha use hila na saka.",
+   "tts": "अंगद दूत बन कर दरबार में आया। उसने पैर जमाया... और लंका का कोई योद्धा उसे हिला न सका।",
+   "caps": "*अंगद दूत | उसने *पैर जमाया | कोई *हिला न सका",
+   "scenes": [
+    {
+     "set": "lanka",
+     "type": "place"
+    },
+    {
+     "from": "pair",
+     "text": "अंगद का पैर",
+     "set": "lanka",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Ravan ne phir nahi suna. Ghamand kaan band kar deta hai.",
+   "tts": "रावण ने फिर नहीं सुना। घमंड कान बंद कर देता है।",
+   "caps": "फिर *नहीं सुना | *घमंड | कान *बंद",
+   "scenes": [
+    {
+     "set": "lankaFire",
+     "letterbox": true,
+     "type": "place"
+    },
+    {
+     "from": "Ghamand",
+     "text": "घमंड",
+     "set": "lanka",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Kumbhkaran gaya. Meghnaad gaya. Ek ek karke, sab.",
+   "tts": "कुंभकर्ण गया। मेघनाद गया। एक एक करके, सब।",
+   "caps": "*कुंभकर्ण गया | *मेघनाद गया | एक एक करके *सब",
+   "scenes": [
+    {
+     "kind": "vanara",
+     "enemy": "#2a2a4a",
+     "set": "lanka",
+     "grade": "blood",
+     "type": "battle"
+    },
+    {
+     "from": "Ek",
+     "set": "lankaFire",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aur aakhir mein, Ram ka teer... aur Ravan ka ant.",
+   "tts": "और आख़िर में, राम का तीर... और रावण का अंत।",
+   "caps": "राम का *तीर | रावण का *अंत",
+   "scenes": [
+    {
+     "kind": "bow",
+     "grade": "gold",
+     "camera": "crash",
+     "type": "prop"
+    },
+    {
+     "from": "Ravan",
+     "set": "lankaFire",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Ran-bhoomi mein Mandodari roi. Kaha: maine kitni baar kaha tha.",
+   "tts": "रणभूमि में मंदोदरी रोई। कहा: मैंने कितनी बार कहा था।",
+   "caps": "रणभूमि में *मंदोदरी | *कितनी बार कहा",
+   "scenes": [
+    {
+     "who": "mandodari",
+     "set": "lankaFire",
+     "shot": "close",
+     "mood": "crying",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Lanka mein sabse samajhdaar insaan... wahi thi, jiski kisi ne nahi suni.",
+   "tts": "लंका में सबसे समझदार इंसान... वही थी, जिसकी किसी ने नहीं सुनी।",
+   "caps": "सबसे *समझदार | *जिसकी किसी | ने *नहीं सुनी",
+   "scenes": [
+    {
+     "set": "lanka",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "jiski",
+     "who": "mandodari",
+     "set": "lanka",
+     "flag": false,
+     "mood": "sad",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "रावण की पत्नी ने पहले ही चेताया था! | मंदोदरी #shorts",
+  "description": "रामचरितमानस: लंका जलने के बाद मंदोदरी ने रावण से कहा, सीता को लौटा दो। बार-बार। पर घमंड कान बंद कर देता है। 🔥\n#Mandodari #Ravana #Ramayana #Ramcharitmanas #shorts",
+  "tags": [
+   "Mandodari",
+   "Ravana",
+   "Ramayana",
+   "Ramcharitmanas",
+   "Lanka",
+   "shorts"
+  ]
+ }
+}

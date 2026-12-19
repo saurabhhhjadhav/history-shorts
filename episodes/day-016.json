@@ -1,0 +1,312 @@
+{
+ "day": 16,
+ "topic": "Jatayu: the old vulture who fought Ravana in the sky",
+ "series": "Ramayana",
+ "event": null,
+ "niche": false,
+ "cast": {},
+ "cover": {
+  "title": "आसमान में रावण से|लड़ा एक बूढ़ा गिद्ध",
+  "sub": "जटायु",
+  "left": "ravana",
+  "right": "sita",
+  "leftSet": "skyDusk",
+  "rightSet": "skyDusk"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 50-52 (Jatayu's fight), 67-68 (Jatayu's death and last rites)"
+ ],
+ "lines": [
+  {
+   "text": "Saath hazaar saal ka ek boodha giddh... aur saamne das sir wala Ravan.",
+   "tts": "साठ हज़ार साल का एक बूढ़ा गिद्ध... और सामने दस सिर वाला रावण।",
+   "caps": "एक बूढ़ा *गिद्ध | दस सिर वाला *रावण",
+   "scenes": [
+    {
+     "kind": "vulture",
+     "set": "skyDusk",
+     "action": "fly",
+     "camera": "pushin",
+     "type": "animal"
+    },
+    {
+     "from": "saamne",
+     "who": "ravana",
+     "set": "lanka",
+     "shot": "close",
+     "mood": "angry",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ravan Sita ko Pushpak vimaan mein lekar aasmaan mein ud raha tha.",
+   "tts": "रावण सीता को पुष्पक विमान में लेकर आसमान में उड़ रहा था।",
+   "caps": "*पुष्पक विमान | *आसमान में | *उड़ रहा था",
+   "scenes": [
+    {
+     "set": "skyDusk",
+     "type": "aerial"
+    }
+   ]
+  },
+  {
+   "text": "Sita chillaa rahi thi. Koi bachao... Ram ko bataao!",
+   "tts": "सीता चिल्ला रही थी। कोई बचाओ... राम को बताओ!",
+   "caps": "सीता *चिल्ला रही | कोई *बचाओ | राम को *बताओ!",
+   "scenes": [
+    {
+     "who": "sita",
+     "set": "skyDusk",
+     "shot": "close",
+     "mood": "crying",
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ek ped par baithe Jatayu ne ye aawaaz suni.",
+   "tts": "एक पेड़ पर बैठे जटायु ने ये आवाज़ सुनी।",
+   "caps": "पेड़ पर *जटायु | ये *आवाज़ सुनी",
+   "scenes": [
+    {
+     "set": "forest",
+     "type": "place"
+    },
+    {
+     "from": "Jatayu",
+     "kind": "vulture",
+     "set": "forest",
+     "action": "fly",
+     "shot": "close",
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Woh Raja Dashrath ke purane mitra the. Boodhe ho chuke the.",
+   "tts": "वो राजा दशरथ के पुराने मित्र थे। बूढ़े हो चुके थे।",
+   "caps": "राजा *दशरथ के | पुराने *मित्र | *बूढ़े हो चुके",
+   "scenes": [
+    {
+     "text": "जटायु",
+     "sub": "दशरथ के मित्र",
+     "set": "forest",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Par unhone Ravan ko lalkaara: chhod de Sita ko!",
+   "tts": "पर उन्होंने रावण को ललकारा: छोड़ दे सीता को!",
+   "caps": "रावण को *ललकारा | छोड़ दे *सीता को!",
+   "scenes": [
+    {
+     "kind": "vulture",
+     "set": "skyDusk",
+     "action": "fly",
+     "type": "animal"
+    },
+    {
+     "from": "chhod",
+     "who": "ravana",
+     "set": "skyDusk",
+     "shot": "medium",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aur aasmaan mein yuddh shuru hua.",
+   "tts": "और आसमान में युद्ध शुरू हुआ।",
+   "caps": "आसमान में *युद्ध",
+   "scenes": [
+    {
+     "set": "skyDusk",
+     "camera": "handheld",
+     "type": "aerial"
+    }
+   ]
+  },
+  {
+   "text": "Jatayu ne panjon se Ravan ka dhanush tod diya. Rath ke gadhe maar giraaye. Saarathi ko bhi.",
+   "tts": "जटायु ने पंजों से रावण का धनुष तोड़ दिया। रथ के गधे मार गिराए। सारथी को भी।",
+   "caps": "पंजों से *धनुष तोड़ा | रथ के *गधे | *सारथी भी",
+   "scenes": [
+    {
+     "kind": "bow",
+     "grade": "blood",
+     "type": "prop"
+    },
+    {
+     "from": "Rath",
+     "text": "रथ टूटा",
+     "set": "skyDusk",
+     "camera": "crash",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Ravan ghaayal tha, ghusse mein tha. Usne talwaar nikaali.",
+   "tts": "रावण घायल था, ग़ुस्से में था। उसने तलवार निकाली।",
+   "caps": "रावण *घायल | *ग़ुस्से में | *तलवार निकाली",
+   "scenes": [
+    {
+     "who": "ravana",
+     "set": "skyDusk",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    },
+    {
+     "from": "talwaar",
+     "kind": "sword",
+     "glintAt": "nikaali",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Aur ek vaar mein Jatayu ke pankh kaat diye.",
+   "tts": "और एक वार में जटायु के पंख काट दिए।",
+   "caps": "एक *वार में | जटायु के *पंख | *काट दिए",
+   "scenes": [
+    {
+     "set": "skyDusk",
+     "cutAt": "kaat",
+     "type": "aerial"
+    }
+   ]
+  },
+  {
+   "text": "Jatayu zameen par gir pade. Ravan Sita ko lekar Lanka chala gaya.",
+   "tts": "जटायु ज़मीन पर गिर पड़े। रावण सीता को लेकर लंका चला गया।",
+   "caps": "ज़मीन पर *गिर पड़े | *सीता को | *लंका ले गया",
+   "scenes": [
+    {
+     "set": "forest",
+     "grade": "blood",
+     "heartbeat": true,
+     "type": "place"
+    },
+    {
+     "from": "Ravan",
+     "set": "lanka",
+     "camera": "pullout",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Ram aur Lakshman Sita ko dhoondhte hue pahunche. Jatayu ki saansein chal rahi thi.",
+   "tts": "राम और लक्ष्मण सीता को ढूँढते हुए पहुँचे। जटायु की साँसें चल रही थीं।",
+   "caps": "सीता को *ढूँढते | जटायु की *साँसें",
+   "scenes": [
+    {
+     "who": "ram",
+     "pace": "run",
+     "set": "forest",
+     "mood": "worried",
+     "type": "move"
+    },
+    {
+     "from": "Jatayu",
+     "left": "lakshman",
+     "right": "ram",
+     "set": "forest",
+     "talker": "none",
+     "leftMood": "sad",
+     "rightMood": "crying",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Aakhri saans mein bataaya: Ravan... dakshin ki taraf.",
+   "tts": "आख़िरी साँस में बताया: रावण... दक्षिण की तरफ़।",
+   "caps": "आख़िरी *साँस | *रावण | *दक्षिण की तरफ़",
+   "scenes": [
+    {
+     "kind": "vulture",
+     "set": "forest",
+     "action": "stand",
+     "shot": "close",
+     "grade": "cold",
+     "type": "animal"
+    },
+    {
+     "from": "dakshin",
+     "route": [
+      "panchavati",
+      "lanka"
+     ],
+     "type": "map"
+    }
+   ]
+  },
+  {
+   "text": "Ram ne Jatayu ka antim sanskaar khud kiya. Jaise apne pita ka karte.",
+   "tts": "राम ने जटायु का अंतिम संस्कार ख़ुद किया। जैसे अपने पिता का करते।",
+   "caps": "*अंतिम संस्कार | ख़ुद *किया | अपने *पिता की तरह",
+   "scenes": [
+    {
+     "set": "tapasya",
+     "mood": "dusk",
+     "type": "place"
+    },
+    {
+     "from": "Jaise",
+     "who": "ram",
+     "set": "tapasya",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Woh jeet nahi sakte the. Phir bhi lade. Kyunki galat ke saamne chup rehna... sabse badi haar hai.",
+   "tts": "वो जीत नहीं सकते थे। फिर भी लड़े। क्योंकि ग़लत के सामने चुप रहना... सबसे बड़ी हार है।",
+   "caps": "जीत *नहीं सकते थे | फिर भी *लड़े | सबसे बड़ी *हार",
+   "scenes": [
+    {
+     "kind": "vulture",
+     "set": "skyDusk",
+     "action": "fly",
+     "grade": "gold",
+     "type": "animal"
+    },
+    {
+     "from": "Kyunki",
+     "who": "ram",
+     "set": "skyDusk",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "आसमान में रावण से लड़ा एक बूढ़ा गिद्ध | जटायु #shorts",
+  "description": "वाल्मीकि रामायण: सीता को ले जाते रावण से भिड़ गए जटायु। रावण का धनुष तोड़ा, रथ गिराया... फिर रावण ने तलवार से पंख काट दिए। राम ने उनका अंतिम संस्कार पिता की तरह किया। 🙏\n#Jatayu #Ramayana #Ravana #Sita #shorts",
+  "tags": [
+   "Jatayu",
+   "Ramayana",
+   "Ravana",
+   "Sita",
+   "Valmiki Ramayana",
+   "shorts"
+  ]
+ }
+}

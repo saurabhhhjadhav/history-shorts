@@ -1,0 +1,317 @@
+{
+ "day": 17,
+ "topic": "The raid on Surat, January 1664",
+ "series": "Shivaji Maharaj",
+ "event": null,
+ "niche": false,
+ "cast": {
+  "inayat": {
+   "base": "afzal",
+   "cloth": "#5a4a7a",
+   "clothShade": "#3a2e52",
+   "armsOpen": false
+  }
+ },
+ "cover": {
+  "title": "मुग़लों का सबसे अमीर शहर...|चार दिन",
+  "sub": "सूरत · जनवरी 1664",
+  "left": "inayat",
+  "right": "shivaji",
+  "leftSet": "surat",
+  "rightSet": "raigadDawn"
+ },
+ "sources": [
+  "Jadunath Sarkar, Shivaji and His Times (Surat, 6-10 January 1664)",
+  "English Factory Records, Surat 1664 (Foster, The English Factories in India)"
+ ],
+ "lines": [
+  {
+   "text": "Mughalon ka sabse ameer shehar... aur chaar din tak uske darwaaze Maraathon ke liye khule rahe.",
+   "tts": "मुग़लों का सबसे अमीर शहर... और चार दिन तक उसके दरवाज़े मराठों के लिए खुले रहे।",
+   "caps": "सबसे *अमीर शहर | *चार दिन तक | मराठों के लिए *खुले",
+   "scenes": [
+    {
+     "set": "surat",
+     "camera": "pushin",
+     "type": "place"
+    },
+    {
+     "from": "chaar",
+     "text": "४ दिन",
+     "set": "surat",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Solah sau tirsath. Shaista Khan teen saal se Swarajya ko ujaad raha tha.",
+   "tts": "सोलह सौ तिरसठ। शाइस्ता ख़ान तीन साल से स्वराज्य को उजाड़ रहा था।",
+   "caps": "तीन साल से *उजाड़ | *स्वराज्य",
+   "scenes": [
+    {
+     "set": "villageNight",
+     "overlay": "fire",
+     "grade": "blood",
+     "type": "place"
+    },
+    {
+     "from": "Swarajya",
+     "armyColor": "#2f6a4a",
+     "flagColor": "#2f6a4a",
+     "dense": 0.7,
+     "type": "march"
+    }
+   ]
+  },
+  {
+   "text": "Gaon jale, khet ujde. Maharaj ne socha: jo humse loota, wahi wapas lenge.",
+   "tts": "गाँव जले, खेत उजड़े। महाराज ने सोचा: जो हमसे लूटा, वही वापस लेंगे।",
+   "caps": "गाँव *जले | खेत *उजड़े | वही *वापस लेंगे",
+   "scenes": [
+    {
+     "set": "village",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "Maharaj",
+     "who": "shivaji",
+     "set": "raigadWall",
+     "shot": "close",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Nishaana tha... Surat. Mughalon ka sabse bada bandargaah.",
+   "tts": "निशाना था... सूरत। मुग़लों का सबसे बड़ा बंदरगाह।",
+   "caps": "निशाना था *सूरत | सबसे बड़ा *बंदरगाह",
+   "scenes": [
+    {
+     "route": [
+      "raigad",
+      "surat"
+     ],
+     "type": "map"
+    },
+    {
+     "from": "Mughalon",
+     "set": "surat",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Paanch January, solah sau chausath. Maraathi fauj Surat ke bahar thi.",
+   "tts": "पाँच जनवरी, सोलह सौ चौंसठ। मराठी फ़ौज सूरत के बाहर थी।",
+   "caps": "*पाँच जनवरी | सोलह सौ *चौंसठ | सूरत के *बाहर",
+   "scenes": [
+    {
+     "big": "१६६४",
+     "sub": "५ जनवरी",
+     "set": "surat",
+     "type": "date"
+    },
+    {
+     "from": "Maraathi",
+     "who": "shivaji",
+     "horse": "#f2ece0",
+     "set": "surat",
+     "shot": "wide",
+     "camera": "handheld",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Surat ka Mughal hakim Inayat Khan... ladne ki jagah qile mein ja chhupa.",
+   "tts": "सूरत का मुग़ल हाकिम इनायत ख़ान... लड़ने की जगह क़िले में जा छिपा।",
+   "caps": "हाकिम *इनायत ख़ान | क़िले में *जा छिपा",
+   "scenes": [
+    {
+     "who": "inayat",
+     "set": "surat",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "qile",
+     "set": "surat",
+     "camera": "tiltup",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Phir usne baat-cheet ke bahaane ek aadmi bheja. Usne Maharaj par vaar kiya!",
+   "tts": "फिर उसने बात-चीत के बहाने एक आदमी भेजा। उसने महाराज पर वार किया!",
+   "caps": "बात-चीत का *बहाना | महाराज पर *वार!",
+   "scenes": [
+    {
+     "who": "inayat",
+     "set": "surat",
+     "shot": "eyes",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "vaar",
+     "weapon": "katar",
+     "at": "kiya",
+     "type": "strike"
+    }
+   ]
+  },
+  {
+   "text": "Par ek mawle ki talwaar pehle chali. Hamlawar wahin dher ho gaya.",
+   "tts": "पर एक मावले की तलवार पहले चली। हमलावर वहीं ढेर हो गया।",
+   "caps": "मावले की *तलवार | *पहले चली | हमलावर *ढेर",
+   "scenes": [
+    {
+     "who": "mavla",
+     "set": "surat",
+     "at": "talwaar",
+     "type": "block"
+    }
+   ]
+  },
+  {
+   "text": "Chaar din tak Maraathi fauj ne seth-saahukaron ka khazaana ikattha kiya.",
+   "tts": "चार दिन तक मराठी फ़ौज ने सेठ-साहूकारों का ख़ज़ाना इकट्ठा किया।",
+   "caps": "*चार दिन तक | *ख़ज़ाना | *इकट्ठा किया",
+   "scenes": [
+    {
+     "kind": "maratha",
+     "enemy": "#5a4a7a",
+     "type": "charge"
+    },
+    {
+     "from": "seth",
+     "set": "suratNight",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Par ek ghar ko haath nahi lagaaya gaya. Ek paadri ka, jo gareebon ki madad karta tha.",
+   "tts": "पर एक घर को हाथ नहीं लगाया गया। एक पादरी का, जो ग़रीबों की मदद करता था।",
+   "caps": "*एक घर | को *हाथ नहीं | ग़रीबों की *मदद",
+   "scenes": [
+    {
+     "set": "surat",
+     "grade": "warm",
+     "type": "place"
+    },
+    {
+     "from": "gareebon",
+     "text": "छोड़ दिया",
+     "set": "surat",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Aurton aur bachchon ko bhi koi nuksaan nahi.",
+   "tts": "औरतों और बच्चों को भी कोई नुक़सान नहीं।",
+   "caps": "औरतों और *बच्चों को | कोई *नुक़सान नहीं",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "set": "surat",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Dus January ko, jab Mughal fauj aane ki khabar aayi... Maraathe jaa chuke the.",
+   "tts": "दस जनवरी को, जब मुग़ल फ़ौज आने की ख़बर आई... मराठे जा चुके थे।",
+   "caps": "*दस जनवरी | मुग़ल फ़ौज की *ख़बर | मराठे *जा चुके",
+   "scenes": [
+    {
+     "armyColor": "#2f6a4a",
+     "flagColor": "#2f6a4a",
+     "dense": 1,
+     "type": "march"
+    },
+    {
+     "from": "Maraathe",
+     "who": "shivaji",
+     "horse": "#f2ece0",
+     "set": "surat",
+     "shot": "wide",
+     "dir": "left",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Surat ka khazaana pahuncha Swarajya mein. Usse bane qile, bani fauj.",
+   "tts": "सूरत का ख़ज़ाना पहुँचा स्वराज्य में। उससे बने क़िले, बनी फ़ौज।",
+   "caps": "*ख़ज़ाना | *स्वराज्य में | बने *क़िले",
+   "scenes": [
+    {
+     "set": "raigadDawn",
+     "camera": "pullout",
+     "type": "place"
+    },
+    {
+     "from": "qile",
+     "set": "sinhagadDawn",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aurangzeb ki naak ke neeche se, uska khazaana gaya. Aur woh kuch nahi kar saka.",
+   "tts": "औरंगज़ेब की नाक के नीचे से, उसका ख़ज़ाना गया। और वो कुछ नहीं कर सका।",
+   "caps": "*औरंगज़ेब की | *नाक के नीचे | कुछ *नहीं कर सका",
+   "scenes": [
+    {
+     "who": "aurangzeb",
+     "set": "mughalCourt",
+     "shot": "close",
+     "mood": "angry",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ye loot nahi thi. Ye Swarajya ka jawaab tha.",
+   "tts": "ये लूट नहीं थी। ये स्वराज्य का जवाब था।",
+   "caps": "ये *लूट नहीं | स्वराज्य का *जवाब",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "set": "raigadDawn",
+     "camera": "low",
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "मुग़लों के सबसे अमीर शहर पर 4 दिन | सूरत 1664 #shorts",
+  "description": "जनवरी 1664: शाइस्ता ख़ान के ज़ुल्म का जवाब। सूरत का हाकिम क़िले में छिपा, एक हमलावर ने वार किया... और चार दिन बाद स्वराज्य का ख़ज़ाना भर गया। 🚩\n#SuratRaid #ShivajiMaharaj #MarathaHistory #Swarajya #shorts",
+  "tags": [
+   "Surat 1664",
+   "Shivaji Maharaj",
+   "Inayat Khan",
+   "Maratha history",
+   "Swarajya",
+   "shorts"
+  ]
+ }
+}

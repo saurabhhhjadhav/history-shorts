@@ -51,6 +51,7 @@ function figure(p, x, y, k = 1, pose = {}) {
   else { const s = a * 1.6; g.push(arm(-46, -56 - s * 0.5, -200, -50 - s, -140 + Math.abs(s) * 0.3), arm(46, 56 - s * 0.5, -200, 50 - s, -140 + Math.abs(s) * 0.3)); }
   // ---- head ----
   const hy = -318;
+  if (p.heads > 1 && !back) for (let i = 4; i >= 1; i--) for (const sd of [-1, 1]) g.push(circ(sd * (30 + i * 26), hy + 8 + i * 3, 28 - i * 2, skin, OL, 3) + S(`M${sd * (30 + i * 26) - 20},${hy - 12 + i * 3} L${sd * (30 + i * 26) - 14},${hy - 40 + i * 3} L${sd * (30 + i * 26) + 14},${hy - 40 + i * 3} L${sd * (30 + i * 26) + 20},${hy - 12 + i * 3} Z`, p.turbanColor || GOLD, 'stroke-width="2"'));
   if (monkey && !back) g.push(circ(0, hy, 46, p.fur || '#c46a2a'));
   g.push(circ(0, hy, 38, back ? hair : skin, OL, 4));
   if (!back) {

@@ -1,0 +1,327 @@
+{
+ "day": 13,
+ "topic": "Samudra Manthan: when Shiva became Neelkanth",
+ "series": "Gods & Devotion",
+ "event": null,
+ "niche": false,
+ "cast": {},
+ "cover": {
+  "title": "समुद्र से ज़हर निकला...|और शिव ने पी लिया",
+  "sub": "नीलकंठ",
+  "who": "shiva",
+  "set": "manthanPoison"
+ },
+ "sources": [
+  "Bhagavata Purana, 8th Skandha (Samudra Manthan, Halahala, Kurma)",
+  "Mahabharata, Adi Parva (Astika Parva): the churning of the ocean"
+ ],
+ "lines": [
+  {
+   "text": "Ek zehar... jo poori srishti ko jala sakta tha. Aur ek bhagwan, jinhone use pee liya.",
+   "tts": "एक ज़हर... जो पूरी सृष्टि को जला सकता था। और एक भगवान, जिन्होंने उसे पी लिया।",
+   "caps": "एक *ज़हर | पूरी *सृष्टि | को *जला सकता | उसे *पी लिया",
+   "scenes": [
+    {
+     "set": "manthanPoison",
+     "camera": "pushin",
+     "heartbeat": true,
+     "type": "place"
+    },
+    {
+     "from": "bhagwan",
+     "who": "shiva",
+     "set": "kailash",
+     "shot": "eyes",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Devta kamzor pad gaye the. Asur unhe har ladai mein hara rahe the.",
+   "tts": "देवता कमज़ोर पड़ गए थे। असुर उन्हें हर लड़ाई में हरा रहे थे।",
+   "caps": "देवता *कमज़ोर | *असुर | हर *लड़ाई | में *हरा रहे",
+   "scenes": [
+    {
+     "set": "devlok",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "Asur",
+     "kind": "devta",
+     "enemy": "#6a1f2a",
+     "set": "devlok",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Vishnu ne upaay bataaya: samudra ko matho. Usme amrit chhupa hai.",
+   "tts": "विष्णु ने उपाय बताया: समुद्र को मथो। उसमें अमृत छिपा है।",
+   "caps": "विष्णु ने *उपाय | समुद्र को *मथो | *अमृत छिपा है",
+   "scenes": [
+    {
+     "who": "vishnu",
+     "set": "ocean",
+     "arms": "bless",
+     "type": "divine"
+    },
+    {
+     "from": "amrit",
+     "text": "अमृत",
+     "set": "ocean",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Par akele devta ye nahi kar sakte the. To asuron ko bhi bulaaya gaya.",
+   "tts": "पर अकेले देवता ये नहीं कर सकते थे। तो असुरों को भी बुलाया गया।",
+   "caps": "अकेले *नहीं कर सकते | *असुरों को भी | *बुलाया गया",
+   "scenes": [
+    {
+     "kind": "kaurava",
+     "enemy": "#ffd35a",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Mandaar parvat bana mathni. Aur naagraj Vasuki bane rassi.",
+   "tts": "मंदार पर्वत बना मथनी। और नागराज वासुकी बने रस्सी।",
+   "caps": "*मंदार पर्वत | *वासुकी | बने *रस्सी",
+   "scenes": [
+    {
+     "set": "manthan",
+     "camera": "tiltup",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Parvat doobne laga, to Vishnu ne Kurma, ek vishaal kachhua ban kar use apni peeth par utha liya.",
+   "tts": "पर्वत डूबने लगा, तो विष्णु ने कूर्म, एक विशाल कछुआ बन कर उसे अपनी पीठ पर उठा लिया।",
+   "caps": "पर्वत *डूबने लगा | *कूर्म अवतार | अपनी *पीठ पर",
+   "scenes": [
+    {
+     "set": "ocean",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "Kurma",
+     "text": "कूर्म",
+     "sub": "विष्णु का अवतार",
+     "set": "manthan",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Ek taraf devta, doosri taraf asur. Aur manthan shuru hua.",
+   "tts": "एक तरफ़ देवता, दूसरी तरफ़ असुर। और मंथन शुरू हुआ।",
+   "caps": "एक तरफ़ *देवता | दूसरी तरफ़ *असुर | *मंथन शुरू",
+   "scenes": [
+    {
+     "set": "manthan",
+     "camera": "pullout",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Par amrit se pehle, samudra se nikla... Halaahal. Kaala zehar.",
+   "tts": "पर अमृत से पहले, समुद्र से निकला... हलाहल। काला ज़हर।",
+   "caps": "अमृत से *पहले | *हलाहल | काला *ज़हर",
+   "scenes": [
+    {
+     "set": "manthanPoison",
+     "letterbox": true,
+     "type": "place"
+    },
+    {
+     "from": "Halaahal",
+     "text": "हलाहल",
+     "set": "manthanPoison",
+     "camera": "crash",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Uski bhaap se ped sookh gaye, devta aur asur dono behosh hone lage.",
+   "tts": "उसकी भाप से पेड़ सूख गए, देवता और असुर दोनों बेहोश होने लगे।",
+   "caps": "उसकी *भाप से | पेड़ *सूख गए | दोनों *बेहोश",
+   "scenes": [
+    {
+     "set": "manthanPoison",
+     "camera": "handheld",
+     "type": "place"
+    },
+    {
+     "from": "devta",
+     "set": "devlok",
+     "grade": "blood",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Sab bhaage Kailash ki taraf. Mahadev ki sharan mein.",
+   "tts": "सब भागे कैलाश की तरफ़। महादेव की शरण में।",
+   "caps": "सब *भागे | *कैलाश की तरफ़ | महादेव की *शरण",
+   "scenes": [
+    {
+     "who": "narrator",
+     "pace": "run",
+     "set": "kailash",
+     "mood": "scared",
+     "type": "move"
+    },
+    {
+     "from": "Mahadev",
+     "who": "shiva",
+     "set": "kailash",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Mahadev ne zehar ko apni hatheli mein liya... aur pee gaye.",
+   "tts": "महादेव ने ज़हर को अपनी हथेली में लिया... और पी गए।",
+   "caps": "ज़हर को *हथेली में | और *पी गए",
+   "scenes": [
+    {
+     "who": "shiva",
+     "set": "manthanPoison",
+     "arms": "open",
+     "type": "divine"
+    },
+    {
+     "from": "pee",
+     "who": "shiva",
+     "set": "manthanPoison",
+     "shot": "close",
+     "mood": "calm",
+     "talk": false,
+     "grade": "blood",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Mata Parvati ne unka gala pakad liya, taaki zehar neeche na jaaye.",
+   "tts": "माता पार्वती ने उनका गला पकड़ लिया, ताकि ज़हर नीचे न जाए।",
+   "caps": "*माता पार्वती | गला *पकड़ लिया | ज़हर नीचे *न जाए",
+   "scenes": [
+    {
+     "who": "parvati",
+     "set": "kailash",
+     "shot": "close",
+     "mood": "worried",
+     "talk": false,
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Zehar unke gale mein ruk gaya. Aur unka gala neela pad gaya.",
+   "tts": "ज़हर उनके गले में रुक गया। और उनका गला नीला पड़ गया।",
+   "caps": "गले में *रुक गया | गला *नीला पड़ गया",
+   "scenes": [
+    {
+     "who": "shiva",
+     "set": "kailash",
+     "shot": "eyes",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "neela",
+     "text": "नीला",
+     "set": "kailash",
+     "color": "white",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Usi din se Mahadev kehlaaye... Neelkanth.",
+   "tts": "उसी दिन से महादेव कहलाए... नीलकंठ।",
+   "caps": "उसी *दिन से | *नीलकंठ",
+   "scenes": [
+    {
+     "who": "shiva",
+     "set": "kailash",
+     "arms": "bless",
+     "grade": "gold",
+     "type": "divine"
+    },
+    {
+     "from": "Neelkanth",
+     "text": "नीलकंठ",
+     "set": "kailash",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Phir samudra se Lakshmi aayin, Kaamdhenu, Airavat... aur aakhir mein amrit.",
+   "tts": "फिर समुद्र से लक्ष्मी आईं, कामधेनु, ऐरावत... और आख़िर में अमृत।",
+   "caps": "*लक्ष्मी | कामधेनु, *ऐरावत | आख़िर में *अमृत",
+   "scenes": [
+    {
+     "set": "manthan",
+     "overlay": "petals",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Airavat",
+     "kind": "elephant",
+     "set": "devlok",
+     "action": "stand",
+     "howdah": false,
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Amrit sabne maanga. Par zehar... sirf ek ne piya.",
+   "tts": "अमृत सबने माँगा। पर ज़हर... सिर्फ़ एक ने पिया।",
+   "caps": "अमृत *सबने माँगा | ज़हर *सिर्फ़ एक ने",
+   "scenes": [
+    {
+     "who": "shiva",
+     "set": "kailash",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "समुद्र से ज़हर निकला... और शिव नीलकंठ बने #shorts",
+  "description": "समुद्र मंथन: मंदार पर्वत, वासुकी नाग, कूर्म अवतार... और अमृत से पहले निकला हलाहल। जब सब भागे, महादेव ने ज़हर पी लिया। 🔱 हर हर महादेव!\n#Neelkanth #SamudraManthan #Mahadev #Shiva #shorts",
+  "tags": [
+   "Neelkanth",
+   "Samudra Manthan",
+   "Shiva",
+   "Mahadev",
+   "Halahal",
+   "shorts"
+  ]
+ }
+}

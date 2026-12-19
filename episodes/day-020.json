@@ -1,0 +1,315 @@
+{
+ "day": 20,
+ "topic": "Chetak: the horse that saved Maharana Pratap",
+ "series": "Maharana Pratap",
+ "event": null,
+ "niche": false,
+ "cast": {
+  "mansingh": {
+   "base": "rajputWarrior",
+   "cloth": "#2f6a4a",
+   "clothShade": "#1f4a33"
+  }
+ },
+ "cover": {
+  "title": "एक घोड़ा...|जिसने राजा को बचाया",
+  "sub": "चेतक · हल्दीघाटी",
+  "who": "pratap",
+  "set": "haldighati"
+ },
+ "sources": [
+  "Battle of Haldighati (1576): G.N. Sharma, Mewar and the Mughal Emperors",
+  "Rajasthani tradition and the Chetak samadhi at Balicha, near Haldighati"
+ ],
+ "lines": [
+  {
+   "text": "Ek ghoda... jo teen pairon par bhaag kar bhi, apne raja ko bacha laaya.",
+   "tts": "एक घोड़ा... जो तीन पैरों पर भाग कर भी, अपने राजा को बचा लाया।",
+   "caps": "एक *घोड़ा | तीन *पैरों पर | राजा को *बचा लाया",
+   "scenes": [
+    {
+     "who": "pratap",
+     "horse": "#9aa4b4",
+     "set": "haldighati",
+     "camera": "pushin",
+     "type": "ride"
+    },
+    {
+     "from": "teen",
+     "text": "चेतक",
+     "set": "haldighati",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Uska naam tha Chetak. Neela-sa, tez, aur Pratap ka sabse vafaadaar saathi.",
+   "tts": "उसका नाम था चेतक। नीला-सा, तेज़, और प्रताप का सबसे वफ़ादार साथी।",
+   "caps": "नाम था *चेतक | नीला-सा, *तेज़ | सबसे *वफ़ादार",
+   "scenes": [
+    {
+     "horse": "#9aa4b4",
+     "set": "haldighati",
+     "pace": "stand",
+     "type": "ride"
+    },
+    {
+     "from": "Pratap",
+     "who": "pratap",
+     "set": "haldighati",
+     "shot": "medium",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Haldighati. Saamne Akbar ki fauj ka senapati, Raja Man Singh, haathi par.",
+   "tts": "हल्दीघाटी। सामने अकबर की फ़ौज का सेनापति, राजा मान सिंह, हाथी पर।",
+   "caps": "*हल्दीघाटी | सेनापति *मान सिंह | *हाथी पर",
+   "scenes": [
+    {
+     "big": "१५७६",
+     "sub": "हल्दीघाटी",
+     "set": "haldighati",
+     "type": "date"
+    },
+    {
+     "from": "Raja",
+     "kind": "elephant",
+     "set": "haldighati",
+     "action": "walk",
+     "rider": "mansingh",
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Pratap ne Chetak ko seedha haathi ki taraf daudaaya.",
+   "tts": "प्रताप ने चेतक को सीधा हाथी की तरफ़ दौड़ाया।",
+   "caps": "चेतक को *सीधा | हाथी की *तरफ़",
+   "scenes": [
+    {
+     "who": "pratap",
+     "horse": "#9aa4b4",
+     "set": "haldighati",
+     "camera": "handheld",
+     "heartbeat": true,
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Kehte hain, Chetak ne apne agle pair haathi ke maathe par rakh diye.",
+   "tts": "कहते हैं, चेतक ने अपने अगले पैर हाथी के माथे पर रख दिए।",
+   "caps": "*कहते हैं | अगले *पैर | हाथी के *माथे पर",
+   "scenes": [
+    {
+     "who": "pratap",
+     "horse": "#9aa4b4",
+     "set": "haldighati",
+     "jumpAt": "pair",
+     "letterbox": true,
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Pratap ka bhaala chala. Man Singh howdah mein jhuk kar bach gaye. Mahaavat maara gaya.",
+   "tts": "प्रताप का भाला चला। मान सिंह हौदे में झुक कर बच गए। महावत मारा गया।",
+   "caps": "प्रताप का *भाला | मान सिंह *बच गए | *महावत",
+   "scenes": [
+    {
+     "weapon": "sword",
+     "at": "chala",
+     "type": "strike"
+    },
+    {
+     "from": "Man",
+     "who": "mansingh",
+     "set": "haldighati",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Par haathi ki soond mein bandhi talwaar ne Chetak ka pair cheer diya.",
+   "tts": "पर हाथी की सूँड में बँधी तलवार ने चेतक का पैर चीर दिया।",
+   "caps": "सूँड में *तलवार | चेतक का *पैर",
+   "scenes": [
+    {
+     "kind": "elephant",
+     "set": "haldighati",
+     "action": "stand",
+     "rider": "mansingh",
+     "type": "animal"
+    },
+    {
+     "from": "Chetak",
+     "text": "घायल",
+     "set": "haldighati",
+     "camera": "crash",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Pratap bhi ghaayal the. Mughal sena chaaron taraf thi.",
+   "tts": "प्रताप भी घायल थे। मुग़ल सेना चारों तरफ़ थी।",
+   "caps": "प्रताप भी *घायल | चारों *तरफ़",
+   "scenes": [
+    {
+     "who": "pratap",
+     "set": "haldighati",
+     "shot": "close",
+     "mood": "fierce",
+     "talk": false,
+     "grade": "blood",
+     "type": "talk"
+    },
+    {
+     "from": "Mughal",
+     "kind": "mughal",
+     "enemy": "#c8202f",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Teen pairon par, khoon se lathpath, Chetak Pratap ko lekar ladai se nikla.",
+   "tts": "तीन पैरों पर, ख़ून से लथपथ, चेतक प्रताप को लेकर लड़ाई से निकला।",
+   "caps": "तीन *पैरों पर | ख़ून से *लथपथ | लड़ाई से *निकला",
+   "scenes": [
+    {
+     "who": "pratap",
+     "horse": "#9aa4b4",
+     "set": "haldighati",
+     "shot": "wide",
+     "dir": "left",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Peeche Mughal ghudsawaar. Aage ek nadi-naala.",
+   "tts": "पीछे मुग़ल घुड़सवार। आगे एक नदी-नाला।",
+   "caps": "पीछे *घुड़सवार | आगे *नदी-नाला",
+   "scenes": [
+    {
+     "armyColor": "#2f6a4a",
+     "flagColor": "#2f6a4a",
+     "dense": 0.6,
+     "type": "march"
+    },
+    {
+     "from": "Aage",
+     "set": "haldighati",
+     "camera": "tiltdown",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Chetak ne poori taaqat lagaayi... aur chhalaang maari.",
+   "tts": "चेतक ने पूरी ताक़त लगाई... और छलाँग मारी।",
+   "caps": "पूरी *ताक़त | और *छलाँग!",
+   "scenes": [
+    {
+     "who": "pratap",
+     "horse": "#9aa4b4",
+     "set": "haldighati",
+     "jumpAt": "chhalaang",
+     "heartbeat": true,
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Naala paar. Pratap surakshit.",
+   "tts": "नाला पार। प्रताप सुरक्षित।",
+   "caps": "नाला *पार | प्रताप *सुरक्षित",
+   "scenes": [
+    {
+     "text": "पार!",
+     "set": "haldighati",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Aur wahin, apna kaam poora kar ke, Chetak ne dam tod diya.",
+   "tts": "और वहीं, अपना काम पूरा कर के, चेतक ने दम तोड़ दिया।",
+   "caps": "अपना *काम पूरा | चेतक ने *दम तोड़ा",
+   "scenes": [
+    {
+     "horse": "#9aa4b4",
+     "set": "haldighati",
+     "pace": "stand",
+     "grade": "cold",
+     "letterbox": true,
+     "type": "ride"
+    },
+    {
+     "from": "Chetak",
+     "who": "pratap",
+     "set": "haldighati",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aaj bhi Haldighati ke paas, Balicha mein, Chetak ki samaadhi hai.",
+   "tts": "आज भी हल्दीघाटी के पास, बलीचा में, चेतक की समाधि है।",
+   "caps": "आज भी *बलीचा में | चेतक की *समाधि",
+   "scenes": [
+    {
+     "set": "temple",
+     "type": "place"
+    },
+    {
+     "from": "Chetak",
+     "set": "haldighati",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Itihaas ne bahut raja dekhe... par Chetak jaisa saathi, bahut kam.",
+   "tts": "इतिहास ने बहुत राजा देखे... पर चेतक जैसा साथी, बहुत कम।",
+   "caps": "बहुत *राजा देखे | चेतक जैसा *साथी",
+   "scenes": [
+    {
+     "who": "pratap",
+     "set": "haldighati",
+     "camera": "low",
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "वो घोड़ा जिसने राजा को बचाया | चेतक की कहानी #shorts",
+  "description": "हल्दीघाटी 1576: मान सिंह के हाथी पर चेतक के पैर, घायल पैर के साथ नाले की छलाँग... और महाराणा प्रताप बच गए। बलीचा में आज भी चेतक की समाधि है। 🐎\n#Chetak #MaharanaPratap #Haldighati #Mewar #shorts",
+  "tags": [
+   "Chetak",
+   "Maharana Pratap",
+   "Haldighati",
+   "Man Singh",
+   "Mewar",
+   "shorts"
+  ]
+ }
+}

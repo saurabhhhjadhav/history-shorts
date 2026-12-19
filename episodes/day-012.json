@@ -1,0 +1,328 @@
+{
+ "day": 12,
+ "topic": "Jhala Man wears the royal insignia to save Maharana Pratap",
+ "series": "Maharana Pratap",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "jhalaMan": {
+   "base": "rajputWarrior",
+   "cloth": "#c8a040",
+   "clothShade": "#a8802a"
+  },
+  "mansingh": {
+   "base": "rajputWarrior",
+   "cloth": "#2f6a4a",
+   "clothShade": "#1f4a33"
+  }
+ },
+ "cover": {
+  "title": "राणा का छत्र पहनकर...|मौत से लड़ गए",
+  "sub": "झाला मान · हल्दीघाटी",
+  "left": "mansingh",
+  "right": "jhalaMan",
+  "leftSet": "haldighati",
+  "rightSet": "haldighati"
+ },
+ "sources": [
+  "Battle of Haldighati, 18 June 1576: G.N. Sharma, Mewar and the Mughal Emperors; Rajasthani tradition of Jhala Man (Bida/Manna Jhala) of Badi Sadri"
+ ],
+ "lines": [
+  {
+   "text": "Ek sainik ne apne raja ka chhatra pehna... taaki maut use dhoondhe, raja ko nahi.",
+   "tts": "एक सैनिक ने अपने राजा का छत्र पहना... ताकि मौत उसे ढूँढे, राजा को नहीं।",
+   "caps": "राजा का *छत्र पहना | मौत *उसे ढूँढे | राजा को *नहीं",
+   "scenes": [
+    {
+     "kind": "chhatra",
+     "camera": "pushin",
+     "heartbeat": true,
+     "type": "prop"
+    },
+    {
+     "from": "taaki",
+     "who": "jhalaMan",
+     "set": "haldighati",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Haldighati, pandrah sau chhihattar. Ladai apne charam par thi.",
+   "tts": "हल्दीघाटी, पंद्रह सौ छिहत्तर। लड़ाई अपने चरम पर थी।",
+   "caps": "*हल्दीघाटी | पंद्रह सौ *छिहत्तर | अपने *चरम पर",
+   "scenes": [
+    {
+     "big": "१५७६",
+     "sub": "हल्दीघाटी",
+     "set": "haldighati",
+     "type": "date"
+    },
+    {
+     "from": "Ladai",
+     "kind": "rajput",
+     "enemy": "#2f6a4a",
+     "set": "haldighati",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Maharana Pratap ke sir par Mewar ka shahi chhatra tha. Dushman ke liye nishaana.",
+   "tts": "महाराणा प्रताप के सिर पर मेवाड़ का शाही छत्र था। दुश्मन के लिए निशाना।",
+   "caps": "मेवाड़ का *शाही छत्र | दुश्मन के लिए *निशाना",
+   "scenes": [
+    {
+     "who": "pratap",
+     "horse": "#9aa4b4",
+     "set": "haldighati",
+     "shot": "wide",
+     "type": "ride"
+    },
+    {
+     "from": "Dushman",
+     "kind": "chhatra",
+     "grade": "blood",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Har Mughal sainik usi chhatra ki taraf bhaag raha tha.",
+   "tts": "हर मुग़ल सैनिक उसी छत्र की तरफ़ भाग रहा था।",
+   "caps": "हर *मुग़ल सैनिक | उसी *छत्र की तरफ़",
+   "scenes": [
+    {
+     "kind": "mughal",
+     "enemy": "#c8202f",
+     "camera": "handheld",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Pratap ghaayal ho chuke the. Chaaron taraf se ghire hue.",
+   "tts": "प्रताप घायल हो चुके थे। चारों तरफ़ से घिरे हुए।",
+   "caps": "प्रताप *घायल | चारों तरफ़ से *घिरे",
+   "scenes": [
+    {
+     "who": "pratap",
+     "set": "haldighati",
+     "shot": "close",
+     "mood": "fierce",
+     "talk": false,
+     "grade": "blood",
+     "type": "talk"
+    },
+    {
+     "from": "Chaaron",
+     "who": "pratap",
+     "set": "haldighati",
+     "army": "#2f6a4a",
+     "count": 5,
+     "type": "reveal"
+    }
+   ]
+  },
+  {
+   "text": "Tab Jhala Man aage aaye. Badi Sadri ke sardaar.",
+   "tts": "तब झाला मान आगे आए। बड़ी सादड़ी के सरदार।",
+   "caps": "तब *झाला मान | बड़ी सादड़ी के *सरदार",
+   "scenes": [
+    {
+     "who": "jhalaMan",
+     "horse": "#6a3a1e",
+     "set": "haldighati",
+     "type": "ride"
+    },
+    {
+     "from": "Badi",
+     "who": "jhalaMan",
+     "set": "haldighati",
+     "shot": "medium",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Unhone Pratap se kaha: Rana ji, Mewar ko aapki zaroorat hai. Ye chhatra mujhe de dijiye.",
+   "tts": "उन्होंने प्रताप से कहा: राणा जी, मेवाड़ को आपकी ज़रूरत है। ये छत्र मुझे दे दीजिए।",
+   "caps": "मेवाड़ को *आपकी ज़रूरत | ये *छत्र | मुझे *दे दीजिए",
+   "scenes": [
+    {
+     "who": "jhalaMan",
+     "set": "haldighati",
+     "shot": "close",
+     "mood": "determined",
+     "type": "talk"
+    },
+    {
+     "from": "chhatra",
+     "giver": "pratap",
+     "receiver": "jhalaMan",
+     "set": "haldighati",
+     "item": "#c8202f",
+     "at": "mujhe",
+     "type": "gift"
+    }
+   ]
+  },
+  {
+   "text": "Shahi chhatra ab Jhala Man ke sir par tha.",
+   "tts": "शाही छत्र अब झाला मान के सिर पर था।",
+   "caps": "शाही *छत्र | अब *झाला मान पर",
+   "scenes": [
+    {
+     "kind": "chhatra",
+     "grade": "gold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Mughal fauj ko laga, yahi Rana Pratap hain. Saari fauj unki taraf mud gayi.",
+   "tts": "मुग़ल फ़ौज को लगा, यही राणा प्रताप हैं। सारी फ़ौज उनकी तरफ़ मुड़ गई।",
+   "caps": "फ़ौज को *लगा | *यही राणा हैं | सारी फ़ौज *मुड़ गई",
+   "scenes": [
+    {
+     "who": "mansingh",
+     "set": "haldighati",
+     "shot": "close",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Saari",
+     "armyColor": "#2f6a4a",
+     "flagColor": "#2f6a4a",
+     "dense": 1,
+     "type": "march"
+    }
+   ]
+  },
+  {
+   "text": "Aur usi pal, Pratap ko ladai se nikaal liya gaya.",
+   "tts": "और उसी पल, प्रताप को लड़ाई से निकाल लिया गया।",
+   "caps": "और उसी *पल | लड़ाई से *निकाल लिया",
+   "scenes": [
+    {
+     "who": "pratap",
+     "horse": "#9aa4b4",
+     "set": "haldighati",
+     "shot": "wide",
+     "dir": "left",
+     "camera": "pullout",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Jhala Man akele, hazaaron ke beech, ladte rahe.",
+   "tts": "झाला मान अकेले, हज़ारों के बीच, लड़ते रहे।",
+   "caps": "झाला मान *अकेले | *हज़ारों के बीच | *लड़ते रहे",
+   "scenes": [
+    {
+     "who": "jhalaMan",
+     "set": "haldighati",
+     "weapon": "sword",
+     "type": "attack"
+    },
+    {
+     "from": "ladte",
+     "at": "ladte",
+     "weapon": "sword",
+     "type": "clash"
+    }
+   ]
+  },
+  {
+   "text": "Aur wahin, Mewar ke chhatra ke neeche, veergati ko praapt hue.",
+   "tts": "और वहीं, मेवाड़ के छत्र के नीचे, वीरगति को प्राप्त हुए।",
+   "caps": "*मेवाड़ के | *छत्र के नीचे | *वीरगति",
+   "scenes": [
+    {
+     "set": "haldighati",
+     "grade": "blood",
+     "letterbox": true,
+     "type": "place"
+    },
+    {
+     "from": "veergati",
+     "kind": "chhatra",
+     "grade": "gold",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Pratap bach gaye. Aur agle bees saal, Mughalon se ladte rahe.",
+   "tts": "प्रताप बच गए। और अगले बीस साल, मुग़लों से लड़ते रहे।",
+   "caps": "प्रताप *बच गए | अगले *बीस साल | *लड़ते रहे",
+   "scenes": [
+    {
+     "who": "pratap",
+     "set": "chittor",
+     "mood": "determined",
+     "type": "hero"
+    },
+    {
+     "from": "agle",
+     "text": "अगले बीस साल...",
+     "type": "timecard"
+    }
+   ]
+  },
+  {
+   "text": "Mewar ki azaadi ke peeche... ek aisa yoddha tha, jiska naam bahut kam log jaante hain.",
+   "tts": "मेवाड़ की आज़ादी के पीछे... एक ऐसा योद्धा था, जिसका नाम बहुत कम लोग जानते हैं।",
+   "caps": "मेवाड़ की *आज़ादी | एक ऐसा *योद्धा | बहुत *कम लोग",
+   "scenes": [
+    {
+     "set": "haldighati",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Jhala Man. Jo raja nahi tha... par raja ki tarah mara.",
+   "tts": "झाला मान। जो राजा नहीं था... पर राजा की तरह मरा।",
+   "caps": "*झाला मान | जो राजा *नहीं था | राजा की *तरह मरा",
+   "scenes": [
+    {
+     "text": "झाला मान",
+     "set": "haldighati",
+     "grade": "gold",
+     "type": "bigtext"
+    },
+    {
+     "from": "raja",
+     "who": "jhalaMan",
+     "set": "haldighati",
+     "camera": "low",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "राजा का छत्र पहनकर मौत से लड़ गए! | झाला मान, हल्दीघाटी #shorts",
+  "description": "हल्दीघाटी 1576: घायल महाराणा प्रताप को बचाने के लिए झाला मान ने मेवाड़ का शाही छत्र अपने सिर पर ले लिया। पूरी मुग़ल फ़ौज उनकी तरफ़ मुड़ गई। ⚔️\n#JhalaMan #MaharanaPratap #Haldighati #Mewar #shorts",
+  "tags": [
+   "Jhala Man",
+   "Maharana Pratap",
+   "Haldighati",
+   "Mewar",
+   "Rajput history",
+   "shorts"
+  ]
+ }
+}

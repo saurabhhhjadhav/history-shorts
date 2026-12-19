@@ -1,0 +1,326 @@
+{
+ "day": 18,
+ "topic": "Arjun fights a hunter, and the hunter is Shiva (Kirata)",
+ "series": "Mahabharata",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "kirata": {
+   "base": "shiva",
+   "cloth": "#5a3a1e",
+   "clothShade": "#3a2614",
+   "prop": "bow",
+   "mark": null,
+   "snake": false
+  },
+  "kirati": {
+   "base": "parvati",
+   "cloth": "#3a5a2a",
+   "clothShade": "#26401a"
+  }
+ },
+ "cover": {
+  "title": "अर्जुन एक शिकारी से हारे...|वो शिव थे",
+  "sub": "किरात · पाशुपतास्त्र",
+  "left": "kirata",
+  "right": "arjun",
+  "leftSet": "kailash",
+  "rightSet": "kailash"
+ },
+ "sources": [
+  "Mahabharata, Vana Parva, Kairata Parva (Arjuna and Shiva as Kirata, the Pashupatastra)",
+  "Bharavi, Kiratarjuniya (later retelling)"
+ ],
+ "lines": [
+  {
+   "text": "Mahabharat ka sabse bada dhanurdhar... ek jungli shikaari se haar gaya.",
+   "tts": "महाभारत का सबसे बड़ा धनुर्धर... एक जंगली शिकारी से हार गया।",
+   "caps": "सबसे बड़ा *धनुर्धर | एक जंगली *शिकारी | *हार गया",
+   "scenes": [
+    {
+     "who": "arjun",
+     "set": "kailash",
+     "shot": "close",
+     "mood": "shocked",
+     "talk": false,
+     "camera": "pushin",
+     "type": "talk"
+    },
+    {
+     "from": "jungli",
+     "who": "kirata",
+     "set": "kailash",
+     "shot": "eyes",
+     "mood": "smile",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Vanvaas mein Arjun Himalaya gaye. Shiv ka divya astra paane ke liye, tapasya karne.",
+   "tts": "वनवास में अर्जुन हिमालय गए। शिव का दिव्य अस्त्र पाने के लिए, तपस्या करने।",
+   "caps": "अर्जुन *हिमालय गए | शिव का *दिव्य अस्त्र | *तपस्या",
+   "scenes": [
+    {
+     "who": "arjun",
+     "pace": "walk",
+     "set": "kailash",
+     "shot": "wide",
+     "mood": "determined",
+     "type": "move"
+    },
+    {
+     "from": "tapasya",
+     "set": "tapasya",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Ek din, ek jungli suar, asal mein ek rakshas, unki taraf jhapta.",
+   "tts": "एक दिन, एक जंगली सुअर, असल में एक राक्षस, उनकी तरफ़ झपटा।",
+   "caps": "जंगली *सुअर | असल में *राक्षस | उनकी तरफ़ *झपटा",
+   "scenes": [
+    {
+     "kind": "boar",
+     "set": "kailash",
+     "action": "charge",
+     "heartbeat": true,
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Arjun ne teer chalaaya. Aur usi pal, ek shikaari ne bhi.",
+   "tts": "अर्जुन ने तीर चलाया। और उसी पल, एक शिकारी ने भी।",
+   "caps": "अर्जुन ने *तीर चलाया | *उसी पल | *शिकारी ने भी",
+   "scenes": [
+    {
+     "kind": "bow",
+     "glintAt": "teer",
+     "type": "prop"
+    },
+    {
+     "from": "usi",
+     "kind": "boar",
+     "set": "kailash",
+     "action": "stand",
+     "hitAt": "shikaari",
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Dono teer ek saath suar mein lage. Shikaari bola: shikaar mera hai.",
+   "tts": "दोनों तीर एक साथ सुअर में लगे। शिकारी बोला: शिकार मेरा है।",
+   "caps": "दोनों *तीर | *एक साथ | शिकार *मेरा है",
+   "scenes": [
+    {
+     "text": "दो तीर",
+     "set": "kailash",
+     "type": "bigtext"
+    },
+    {
+     "from": "Shikaari",
+     "who": "kirata",
+     "set": "kailash",
+     "shot": "medium",
+     "mood": "sly",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Arjun ko gussa aaya. Yuddh shuru hua.",
+   "tts": "अर्जुन को ग़ुस्सा आया। युद्ध शुरू हुआ।",
+   "caps": "अर्जुन को *ग़ुस्सा | युद्ध *शुरू",
+   "scenes": [
+    {
+     "who": "arjun",
+     "set": "kailash",
+     "shot": "close",
+     "mood": "angry",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Yuddh",
+     "at": "Yuddh",
+     "weapon": "sword",
+     "type": "clash"
+    }
+   ]
+  },
+  {
+   "text": "Arjun ke saare teer... shikaari ke shareer se takra kar gir jaate.",
+   "tts": "अर्जुन के सारे तीर... शिकारी के शरीर से टकरा कर गिर जाते।",
+   "caps": "सारे *तीर | शरीर से *टकरा कर | *गिर जाते",
+   "scenes": [
+    {
+     "set": "kailash",
+     "overlay": "arrows",
+     "camera": "handheld",
+     "type": "place"
+    },
+    {
+     "from": "gir",
+     "text": "बेअसर",
+     "set": "kailash",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Phir uske akshay tarkash ke teer bhi khatm ho gaye. Shikaari ne Gaandiv bhi chheen liya.",
+   "tts": "फिर उसके अक्षय तरकश के तीर भी ख़त्म हो गए। शिकारी ने गांडीव भी छीन लिया।",
+   "caps": "अक्षय *तरकश ख़ाली | *गांडीव भी | *छीन लिया",
+   "scenes": [
+    {
+     "text": "तरकश ख़ाली...",
+     "type": "timecard"
+    },
+    {
+     "from": "Gaandiv",
+     "kind": "bow",
+     "grade": "blood",
+     "type": "prop"
+    }
+   ]
+  },
+  {
+   "text": "Mukkon se lade, kushti ladi. Arjun behosh ho kar gir pade.",
+   "tts": "मुक्कों से लड़े, कुश्ती लड़ी। अर्जुन बेहोश हो कर गिर पड़े।",
+   "caps": "*मुक्कों से | *कुश्ती | अर्जुन *बेहोश",
+   "scenes": [
+    {
+     "who": "kirata",
+     "set": "kailash",
+     "weapon": "none",
+     "type": "attack"
+    },
+    {
+     "from": "Arjun",
+     "set": "kailash",
+     "grade": "cold",
+     "letterbox": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Hosh aaya, to Arjun ne mitti ka Shivling banaaya, aur phool ki maala chadhaayi.",
+   "tts": "होश आया, तो अर्जुन ने मिट्टी का शिवलिंग बनाया, और फूल की माला चढ़ाई।",
+   "caps": "मिट्टी का *शिवलिंग | फूल की *माला",
+   "scenes": [
+    {
+     "set": "temple",
+     "grade": "warm",
+     "type": "place"
+    },
+    {
+     "from": "phool",
+     "who": "arjun",
+     "set": "temple",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aur dekha... wahi maala, us shikaari ke gale mein thi.",
+   "tts": "और देखा... वही माला, उस शिकारी के गले में थी।",
+   "caps": "वही *माला | शिकारी के *गले में",
+   "scenes": [
+    {
+     "who": "kirata",
+     "set": "kailash",
+     "shot": "medium",
+     "mood": "smile",
+     "talk": false,
+     "overlay": "petals",
+     "type": "talk"
+    },
+    {
+     "from": "shikaari",
+     "who": "arjun",
+     "set": "kailash",
+     "shot": "eyes",
+     "mood": "shocked",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Shikaari aur shikaarin badle... Mahadev aur Maa Parvati.",
+   "tts": "शिकारी और शिकारिन बदले... महादेव और माँ पार्वती।",
+   "caps": "*महादेव | और माँ *पार्वती",
+   "scenes": [
+    {
+     "who": "shiva",
+     "set": "kailash",
+     "arms": "bless",
+     "camera": "pullout",
+     "type": "divine"
+    },
+    {
+     "from": "Maa",
+     "who": "parvati",
+     "set": "kailash",
+     "arms": "bless",
+     "type": "divine"
+    }
+   ]
+  },
+  {
+   "text": "Mahadev prasann the. Unhone Arjun ko diya... Paashupataastra.",
+   "tts": "महादेव प्रसन्न थे। उन्होंने अर्जुन को दिया... पाशुपतास्त्र।",
+   "caps": "महादेव *प्रसन्न | *पाशुपतास्त्र",
+   "scenes": [
+    {
+     "kind": "trishul",
+     "grade": "gold",
+     "type": "prop"
+    },
+    {
+     "from": "Paashupataastra",
+     "text": "पाशुपतास्त्र",
+     "set": "kailash",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Haar mein bhi jo jhukna jaanta hai... wahi asli vijeta hai.",
+   "tts": "हार में भी जो झुकना जानता है... वही असली विजेता है।",
+   "caps": "हार में भी *झुकना | वही असली *विजेता",
+   "scenes": [
+    {
+     "who": "arjun",
+     "set": "kailash",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "अर्जुन एक शिकारी से हार गए... वो शिव थे! #shorts",
+  "description": "महाभारत, वन पर्व: हिमालय में अर्जुन और एक जंगली शिकारी ने एक ही सुअर पर तीर चलाया। युद्ध हुआ, अर्जुन हारे... और वो शिकारी स्वयं महादेव थे। 🔱\n#Arjun #Kirata #Shiva #Mahabharata #Pashupatastra #shorts",
+  "tags": [
+   "Arjun",
+   "Kirata",
+   "Shiva",
+   "Mahabharata",
+   "Pashupatastra",
+   "shorts"
+  ]
+ }
+}

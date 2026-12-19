@@ -1,0 +1,352 @@
+{
+ "day": 14,
+ "topic": "Pavan Khind: Baji Prabhu holds the pass",
+ "series": "Maratha Empire",
+ "event": null,
+ "niche": false,
+ "cast": {
+  "bajiPrabhu": {
+   "base": "tanaji",
+   "beard": "full",
+   "hair": "#3a2a1a",
+   "turbanColor": "#c8202f"
+  },
+  "shivaNhavi": {
+   "base": "shivaji",
+   "pearls": false
+  },
+  "siddiMasud": {
+   "base": "afzal",
+   "cloth": "#3a3a5a",
+   "clothShade": "#26263a"
+  }
+ },
+ "cover": {
+  "title": "बारिश, तंग घाटी...|और 300 मावले",
+  "sub": "पावनखिंड 1660",
+  "left": "siddiMasud",
+  "right": "bajiPrabhu",
+  "leftSet": "panhalaNight",
+  "rightSet": "ghatRain"
+ },
+ "sources": [
+  "Jadunath Sarkar, Shivaji and His Times (siege of Panhala and Ghod Khind, July 1660)",
+  "Sabhasad Bakhar; Maharashtra tradition of Shiva Nhavi"
+ ],
+ "lines": [
+  {
+   "text": "Teen sau maawle. Ek tang ghaati. Aur saamne hazaaron ki fauj.",
+   "tts": "तीन सौ मावले। एक तंग घाटी। और सामने हज़ारों की फ़ौज।",
+   "caps": "*तीन सौ मावले | एक *तंग घाटी | *हज़ारों की फ़ौज",
+   "scenes": [
+    {
+     "text": "३००",
+     "sub": "मावले",
+     "set": "ghatRain",
+     "camera": "pushin",
+     "type": "bigtext"
+    },
+    {
+     "from": "tang",
+     "set": "ghatRain",
+     "type": "place"
+    },
+    {
+     "from": "saamne",
+     "armyColor": "#3a3a5a",
+     "flagColor": "#2f6a4a",
+     "dense": 1,
+     "type": "march"
+    }
+   ]
+  },
+  {
+   "text": "July, solah sau saath. Panhala qila mahinon se Siddi Jauhar ke ghere mein tha.",
+   "tts": "जुलाई, सोलह सौ साठ। पन्हाला क़िला महीनों से सिद्दी जौहर के घेरे में था।",
+   "caps": "सोलह सौ *साठ | *पन्हाला | महीनों से *घेरे में",
+   "scenes": [
+    {
+     "big": "१६६०",
+     "sub": "पन्हाला",
+     "set": "panhala",
+     "type": "date"
+    },
+    {
+     "from": "Panhala",
+     "set": "panhalaNight",
+     "camera": "pullout",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Maharaj ne ek chaal chali. Ek toofani raat ko, qile se nikalne ki.",
+   "tts": "महाराज ने एक चाल चली। एक तूफ़ानी रात को, क़िले से निकलने की।",
+   "caps": "एक *चाल | एक *तूफ़ानी रात | क़िले से *निकलने",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "set": "panhalaNight",
+     "shot": "eyes",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "toofani",
+     "set": "panhalaNight",
+     "overlay": "rain",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Ek palki aage gayi, dushman ko dhoka dene. Usme baithe the Shiva Nhavi... jo bilkul Maharaj jaise dikhte the.",
+   "tts": "एक पालकी आगे गई, दुश्मन को धोखा देने। उसमें बैठे थे शिवा न्हावी... जो बिल्कुल महाराज जैसे दिखते थे।",
+   "caps": "एक *पालकी | दुश्मन को *धोखा | *शिवा न्हावी",
+   "scenes": [
+    {
+     "who": "mavla",
+     "pace": "run",
+     "set": "panhalaNight",
+     "overlay": "rain",
+     "mood": "determined",
+     "type": "move"
+    },
+    {
+     "from": "Shiva",
+     "who": "shivaNhavi",
+     "set": "panhalaNight",
+     "shot": "close",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Woh pakde gaye. Aur jaante hue bhi, unhone apni jaan de di.",
+   "tts": "वो पकड़े गए। और जानते हुए भी, उन्होंने अपनी जान दे दी।",
+   "caps": "वो *पकड़े गए | *जानते हुए भी | अपनी *जान दे दी",
+   "scenes": [
+    {
+     "kind": "chains",
+     "grade": "cold",
+     "type": "prop"
+    },
+    {
+     "from": "jaan",
+     "set": "panhalaNight",
+     "grade": "blood",
+     "letterbox": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Asli Maharaj doosre raaste se, baarish mein, Vishalgad ki taraf daud rahe the.",
+   "tts": "असली महाराज दूसरे रास्ते से, बारिश में, विशालगढ़ की तरफ़ दौड़ रहे थे।",
+   "caps": "*असली महाराज | *बारिश में | *विशालगढ़ की तरफ़",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "pace": "run",
+     "set": "ghatRain",
+     "mood": "determined",
+     "camera": "handheld",
+     "type": "move"
+    },
+    {
+     "from": "Vishalgad",
+     "set": "vishalgadNight",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Peeche se Siddi Masud ki fauj aa rahi thi.",
+   "tts": "पीछे से सिद्दी मसूद की फ़ौज आ रही थी।",
+   "caps": "पीछे से *सिद्दी मसूद | की *फ़ौज",
+   "scenes": [
+    {
+     "who": "siddiMasud",
+     "set": "ghatRain",
+     "shot": "close",
+     "mood": "angry",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "fauj",
+     "kind": "mughal",
+     "enemy": "#c8202f",
+     "overlay": "rain",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Ghod Khind par Baji Prabhu Deshpande ruk gaye. Bole: Maharaj, aap jaaiye. Main inhe yahin rokunga.",
+   "tts": "घोड़खिंड पर बाजी प्रभु देशपांडे रुक गए। बोले: महाराज, आप जाइए। मैं इन्हें यहीं रोकूँगा।",
+   "caps": "*घोड़खिंड | *बाजी प्रभु | मैं *यहीं रोकूँगा",
+   "scenes": [
+    {
+     "who": "bajiPrabhu",
+     "set": "ghatRain",
+     "shot": "medium",
+     "mood": "determined",
+     "type": "talk"
+    },
+    {
+     "from": "Maharaj",
+     "left": "bajiPrabhu",
+     "right": "shivaji",
+     "set": "ghatRain",
+     "talker": "left",
+     "leftMood": "determined",
+     "rightMood": "sad",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Jab Vishalgad se paanch topon ki aawaaz aayegi, samajh lena main pahunch gaya.",
+   "tts": "जब विशालगढ़ से पाँच तोपों की आवाज़ आएगी, समझ लेना मैं पहुँच गया।",
+   "caps": "पाँच *तोपों की आवाज़ | मैं *पहुँच गया",
+   "scenes": [
+    {
+     "who": "shivaji",
+     "set": "ghatRain",
+     "shot": "close",
+     "mood": "determined",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aur shuru hui ladai. Do talwaaren, ek aadmi. Ghanton tak.",
+   "tts": "और शुरू हुई लड़ाई। दो तलवारें, एक आदमी। घंटों तक।",
+   "caps": "शुरू हुई *लड़ाई | दो *तलवारें | *घंटों तक",
+   "scenes": [
+    {
+     "kind": "maratha",
+     "enemy": "#3a3a5a",
+     "set": "army",
+     "overlay": "rain",
+     "grade": "blood",
+     "type": "battle"
+    },
+    {
+     "from": "Do",
+     "who": "bajiPrabhu",
+     "set": "ghatRain",
+     "weapon": "sword",
+     "type": "attack"
+    },
+    {
+     "from": "Ghanton",
+     "text": "घंटों बाद...",
+     "type": "timecard"
+    }
+   ]
+  },
+  {
+   "text": "Baji Prabhu ghaayal the. Khoon beh raha tha. Par khade the.",
+   "tts": "बाजी प्रभु घायल थे। ख़ून बह रहा था। पर खड़े थे।",
+   "caps": "बाजी प्रभु *घायल | पर *खड़े थे",
+   "scenes": [
+    {
+     "who": "bajiPrabhu",
+     "set": "ghatRain",
+     "shot": "close",
+     "mood": "fierce",
+     "talk": false,
+     "grade": "blood",
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Tabhi door se... dhaam. Dhaam. Dhaam. Paanch topein.",
+   "tts": "तभी दूर से... धाम। धाम। धाम। पाँच तोपें।",
+   "caps": "तभी *दूर से | *धाम... धाम | *पाँच तोपें",
+   "scenes": [
+    {
+     "set": "vishalgad",
+     "camera": "crash",
+     "type": "place"
+    },
+    {
+     "from": "Paanch",
+     "text": "५ तोपें",
+     "set": "vishalgad",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Baji Prabhu muskuraaye. Maharaj surakshit the. Aur unhone aankhein moond li.",
+   "tts": "बाजी प्रभु मुस्कुराए। महाराज सुरक्षित थे। और उन्होंने आँखें मूँद लीं।",
+   "caps": "बाजी प्रभु *मुस्कुराए | महाराज *सुरक्षित | आँखें *मूँद लीं",
+   "scenes": [
+    {
+     "who": "bajiPrabhu",
+     "set": "ghatRain",
+     "shot": "eyes",
+     "mood": "smile",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    },
+    {
+     "from": "aankhein",
+     "set": "ghatRain",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Us din se Ghod Khind ka naam pada... Pavan Khind. Pavitra ghaati.",
+   "tts": "उस दिन से घोड़खिंड का नाम पड़ा... पावनखिंड। पवित्र घाटी।",
+   "caps": "नाम पड़ा *पावनखिंड | *पवित्र घाटी",
+   "scenes": [
+    {
+     "text": "पावनखिंड",
+     "sub": "पवित्र घाटी",
+     "set": "ghat",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Swarajya ki deewar... kabhi kabhi ek aadmi hota hai.",
+   "tts": "स्वराज्य की दीवार... कभी कभी एक आदमी होता है।",
+   "caps": "स्वराज्य की *दीवार | एक *आदमी होता है",
+   "scenes": [
+    {
+     "who": "bajiPrabhu",
+     "set": "ghat",
+     "camera": "low",
+     "grade": "gold",
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "300 मावले vs हज़ारों की फ़ौज | पावनखिंड #shorts",
+  "description": "जुलाई 1660: पन्हाला का घेरा, शिवा न्हावी का बलिदान, और घोड़खिंड में बाजी प्रभु देशपांडे की आख़िरी लड़ाई... पाँच तोपों के इंतज़ार में। 🚩\n#PavanKhind #BajiPrabhu #ShivajiMaharaj #MarathaHistory #shorts",
+  "tags": [
+   "Pavan Khind",
+   "Baji Prabhu Deshpande",
+   "Shiva Nhavi",
+   "Shivaji Maharaj",
+   "Maratha history",
+   "shorts"
+  ]
+ }
+}

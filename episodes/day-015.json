@@ -1,0 +1,326 @@
+{
+ "day": 15,
+ "topic": "Rani Naiki Devi defeats Muhammad Ghori at Kasahrada (1178)",
+ "series": "Indian Heroes",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "naikiDevi": {
+   "base": "jijabai",
+   "cloth": "#8a1f2a",
+   "clothShade": "#5a121b",
+   "veil": "#c8a040",
+   "armor": true,
+   "mark": "bindi"
+  },
+  "ghori": {
+   "base": "afzal",
+   "cloth": "#4a3a2a",
+   "clothShade": "#2e241a",
+   "turbanColor": "#5a5a6a",
+   "turbanShade": "#3a3a4a"
+  }
+ },
+ "cover": {
+  "title": "ग़ोरी को हराने वाली|रानी",
+  "sub": "नायकी देवी · 1178",
+  "left": "ghori",
+  "right": "naikiDevi",
+  "leftSet": "army",
+  "rightSet": "haldighati"
+ },
+ "sources": [
+  "Battle of Kasahrada (1178): Merutunga, Prabandha Chintamani; Minhaj-i-Siraj, Tabaqat-i-Nasiri (Ghori's defeat in Gujarat)",
+  "A.K. Majumdar, Chaulukyas of Gujarat"
+ ],
+ "lines": [
+  {
+   "text": "Prithviraj se terah saal pehle... ek rani ne Mohammad Ghori ko hara diya tha.",
+   "tts": "पृथ्वीराज से तेरह साल पहले... एक रानी ने मोहम्मद ग़ोरी को हरा दिया था।",
+   "caps": "तेरह साल *पहले | एक *रानी ने | ग़ोरी को *हराया",
+   "scenes": [
+    {
+     "who": "naikiDevi",
+     "set": "haldighati",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "camera": "pushin",
+     "type": "talk"
+    },
+    {
+     "from": "Mohammad",
+     "who": "ghori",
+     "set": "army",
+     "shot": "close",
+     "mood": "shocked",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Gyarah sau athattar. Gujarat ke Chaulukya raja ki maut ho chuki thi.",
+   "tts": "ग्यारह सौ अठहत्तर। गुजरात के चालुक्य राजा की मौत हो चुकी थी।",
+   "caps": "ग्यारह सौ *अठहत्तर | *गुजरात | राजा की *मौत",
+   "scenes": [
+    {
+     "big": "११७८",
+     "sub": "गुजरात",
+     "set": "palace",
+     "type": "date"
+    },
+    {
+     "from": "Chaulukya",
+     "set": "palaceNight",
+     "grade": "cold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Gaddi par tha ek chhota sa bachcha, Mulraj. Aur raaj sambhal rahi thi uski maa. Rani Naiki Devi.",
+   "tts": "गद्दी पर था एक छोटा सा बच्चा, मूलराज। और राज सँभाल रही थी उसकी माँ। रानी नायकी देवी।",
+   "caps": "छोटा सा *बच्चा | उसकी *माँ | रानी *नायकी देवी",
+   "scenes": [
+    {
+     "who": "naikiDevi",
+     "set": "palace",
+     "mood": "smile",
+     "shot": "medium",
+     "type": "hold"
+    },
+    {
+     "from": "Rani",
+     "text": "नायकी देवी",
+     "set": "palace",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Ghori ko laga, ek aurat aur ek bachcha... Gujarat aasaan shikaar hai.",
+   "tts": "ग़ोरी को लगा, एक औरत और एक बच्चा... गुजरात आसान शिकार है।",
+   "caps": "एक *औरत | एक *बच्चा | आसान *शिकार",
+   "scenes": [
+    {
+     "who": "ghori",
+     "set": "army",
+     "shot": "close",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Gujarat",
+     "armyColor": "#4a3a2a",
+     "flagColor": "#2f2f2f",
+     "dense": 1,
+     "type": "march"
+    }
+   ]
+  },
+  {
+   "text": "Woh badi fauj lekar Gujarat ki taraf badha.",
+   "tts": "वो बड़ी फ़ौज लेकर गुजरात की तरफ़ बढ़ा।",
+   "caps": "बड़ी *फ़ौज लेकर | गुजरात की *तरफ़",
+   "scenes": [
+    {
+     "who": "ghori",
+     "set": "army",
+     "army": "#4a3a2a",
+     "count": 5,
+     "type": "reveal"
+    }
+   ]
+  },
+  {
+   "text": "Rani ne bhaagne ka nahi... ladne ka faisla kiya.",
+   "tts": "रानी ने भागने का नहीं... लड़ने का फ़ैसला किया।",
+   "caps": "*भागने का नहीं | *लड़ने का | *फ़ैसला",
+   "scenes": [
+    {
+     "who": "naikiDevi",
+     "set": "palace",
+     "shot": "close",
+     "mood": "determined",
+     "type": "talk"
+    },
+    {
+     "from": "ladne",
+     "text": "युद्ध",
+     "set": "palace",
+     "camera": "crash",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Usne Abu parvat ki talhati mein, Kasahrada ki tang ghaati chuni.",
+   "tts": "उसने आबू पर्वत की तलहटी में, कासहरदा की तंग घाटी चुनी।",
+   "caps": "*आबू पर्वत | *कासहरदा | तंग *घाटी चुनी",
+   "scenes": [
+    {
+     "set": "haldighati",
+     "camera": "tiltdown",
+     "type": "place"
+    },
+    {
+     "from": "Kasahrada",
+     "set": "ghat",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Kehte hain, woh apne bete ko god mein lekar yuddh mein utri thi.",
+   "tts": "कहते हैं, वो अपने बेटे को गोद में लेकर युद्ध में उतरी थी।",
+   "caps": "*कहते हैं | बेटे को *गोद में | *युद्ध में उतरी",
+   "scenes": [
+    {
+     "who": "naikiDevi",
+     "set": "haldighati",
+     "mood": "fierce",
+     "shot": "close",
+     "grade": "warm",
+     "heartbeat": true,
+     "type": "hold"
+    }
+   ]
+  },
+  {
+   "text": "Chaulukya ke yuddh-haathi aage badhe. Ghaati mein Ghori ke ghode ghabra gaye.",
+   "tts": "चालुक्य के युद्ध-हाथी आगे बढ़े। घाटी में ग़ोरी के घोड़े घबरा गए।",
+   "caps": "*युद्ध-हाथी | आगे *बढ़े | घोड़े *घबरा गए",
+   "scenes": [
+    {
+     "kind": "elephant",
+     "set": "ghat",
+     "action": "charge",
+     "type": "animal"
+    },
+    {
+     "from": "Ghori",
+     "horse": "#6a3a1e",
+     "set": "ghat",
+     "shot": "wide",
+     "dir": "left",
+     "camera": "handheld",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Upar se teer, aage se haathi. Ghori ki fauj bikhar gayi.",
+   "tts": "ऊपर से तीर, आगे से हाथी। ग़ोरी की फ़ौज बिखर गई।",
+   "caps": "ऊपर से *तीर | आगे से *हाथी | फ़ौज *बिखर गई",
+   "scenes": [
+    {
+     "set": "ghat",
+     "overlay": "arrows",
+     "type": "place"
+    },
+    {
+     "from": "Ghori",
+     "kind": "rajput",
+     "flee": true,
+     "enemy": "#4a3a2a",
+     "type": "charge"
+    }
+   ]
+  },
+  {
+   "text": "Ghori khud ghaayal hua, aur jaan bachakar bhaaga.",
+   "tts": "ग़ोरी ख़ुद घायल हुआ, और जान बचाकर भागा।",
+   "caps": "ग़ोरी *घायल हुआ | जान *बचाकर भागा",
+   "scenes": [
+    {
+     "who": "ghori",
+     "set": "ghat",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "grade": "blood",
+     "type": "talk"
+    },
+    {
+     "from": "jaan",
+     "horse": "#6a3a1e",
+     "set": "haldighati",
+     "shot": "wide",
+     "dir": "left",
+     "type": "ride"
+    }
+   ]
+  },
+  {
+   "text": "Uske baad usne Gujarat ki taraf kabhi palat kar nahi dekha.",
+   "tts": "उसके बाद उसने गुजरात की तरफ़ कभी पलट कर नहीं देखा।",
+   "caps": "गुजरात की *तरफ़ | *कभी नहीं देखा",
+   "scenes": [
+    {
+     "set": "haldighati",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Uske itihaaskaar bhi maante hain, Gujarat mein Ghori ki haar hui thi.",
+   "tts": "उसके इतिहासकार भी मानते हैं, गुजरात में ग़ोरी की हार हुई थी।",
+   "caps": "उसके *इतिहासकार भी | ग़ोरी की *हार",
+   "scenes": [
+    {
+     "line1": "तबक़ात-ए-नासिरी",
+     "line2": "ग़ोरी की हार",
+     "set": "mughalCourt",
+     "type": "letter"
+    }
+   ]
+  },
+  {
+   "text": "Phir bhi Naiki Devi ka naam, bahut kam log jaante hain.",
+   "tts": "फिर भी नायकी देवी का नाम, बहुत कम लोग जानते हैं।",
+   "caps": "नायकी देवी का *नाम | बहुत *कम लोग",
+   "scenes": [
+    {
+     "who": "naikiDevi",
+     "set": "palace",
+     "shot": "eyes",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ek maa... jo apne bachche ke liye, ek saamrajya se bhid gayi.",
+   "tts": "एक माँ... जो अपने बच्चे के लिए, एक साम्राज्य से भिड़ गई।",
+   "caps": "एक *माँ | अपने *बच्चे के लिए | साम्राज्य से *भिड़ गई",
+   "scenes": [
+    {
+     "who": "naikiDevi",
+     "set": "haldighati",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "मोहम्मद ग़ोरी को हराने वाली रानी! | नायकी देवी 1178 #shorts",
+  "description": "पृथ्वीराज चौहान से 13 साल पहले, गुजरात की रानी नायकी देवी ने कासहरदा की घाटी में मोहम्मद ग़ोरी को हराया था। कहते हैं वो अपने बेटे को गोद में लेकर युद्ध में उतरी। ⚔️\n#NaikiDevi #MuhammadGhori #IndianHistory #Gujarat #shorts",
+  "tags": [
+   "Naiki Devi",
+   "Muhammad Ghori",
+   "Kasahrada 1178",
+   "Chaulukya",
+   "Indian history",
+   "shorts"
+  ]
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "day": 11,
+ "topic": "Lakshman Rekha is not in Valmiki's Ramayana",
+ "series": "Ramayana",
+ "event": null,
+ "niche": true,
+ "cast": {
+  "ravanaSadhu": {
+   "base": "ravana",
+   "heads": 1,
+   "cloth": "#e8803a",
+   "clothShade": "#c0601a",
+   "turban": "jata",
+   "beard": "full",
+   "hair": "#3a2a1a",
+   "mark": "tripundra",
+   "pearls": false
+  }
+ },
+ "cover": {
+  "title": "लक्ष्मण रेखा...|वाल्मीकि में है ही नहीं!",
+  "sub": "पंचवटी",
+  "left": "ravanaSadhu",
+  "right": "sita",
+  "leftSet": "panchavati",
+  "rightSet": "panchavati"
+ },
+ "sources": [
+  "Valmiki Ramayana, Aranya Kanda, sargas 42-46 (the golden deer, Lakshman leaves, Ravana as a mendicant)",
+  "Tulsidas, Ramcharitmanas, Lanka Kand: Mandodari's line \"रामानुज लघु रेख खचाई\""
+ ],
+ "lines": [
+  {
+   "text": "Lakshman Rekha... Valmiki Ramayan mein hai hi nahi.",
+   "tts": "लक्ष्मण रेखा... वाल्मीकि रामायण में है ही नहीं।",
+   "caps": "*लक्ष्मण रेखा | वाल्मीकि *रामायण में | है ही *नहीं",
+   "scenes": [
+    {
+     "text": "लक्ष्मण रेखा",
+     "set": "panchavati",
+     "camera": "pushin",
+     "type": "bigtext"
+    },
+    {
+     "from": "Valmiki",
+     "text": "?",
+     "sub": "वाल्मीकि रामायण में नहीं",
+     "set": "panchavati",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "To asal mein hua kya tha? Chalo, Panchvati chalte hain.",
+   "tts": "तो असल में हुआ क्या था? चलो, पंचवटी चलते हैं।",
+   "caps": "असल में *हुआ क्या? | *पंचवटी चलते हैं",
+   "scenes": [
+    {
+     "set": "panchavati",
+     "camera": "pullout",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Godavari ke kinaare, paanch bargad ke ped. Ek kutiya. Ram, Sita aur Lakshman.",
+   "tts": "गोदावरी के किनारे, पाँच बरगद के पेड़। एक कुटिया। राम, सीता और लक्ष्मण।",
+   "caps": "*गोदावरी के किनारे | पाँच *बरगद | राम, *सीता, लक्ष्मण",
+   "scenes": [
+    {
+     "set": "panchavatiDawn",
+     "type": "place"
+    },
+    {
+     "from": "Ram",
+     "left": "sita",
+     "right": "ram",
+     "set": "panchavati",
+     "talker": "none",
+     "leftMood": "smile",
+     "rightMood": "calm",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Ek din kutiya ke paas ek sone ka hiran dikha. Chamakta hua.",
+   "tts": "एक दिन कुटिया के पास एक सोने का हिरण दिखा। चमकता हुआ।",
+   "caps": "एक *सोने का हिरण | *चमकता हुआ",
+   "scenes": [
+    {
+     "kind": "deer",
+     "set": "panchavati",
+     "action": "stand",
+     "type": "animal"
+    },
+    {
+     "from": "Chamakta",
+     "kind": "deer",
+     "set": "panchavati",
+     "shot": "close",
+     "action": "stand",
+     "grade": "gold",
+     "type": "animal"
+    }
+   ]
+  },
+  {
+   "text": "Woh hiran nahi tha. Woh rakshas Maarich tha, Ravan ke kehne par.",
+   "tts": "वो हिरण नहीं था। वो राक्षस मारीच था, रावण के कहने पर।",
+   "caps": "हिरण *नहीं था | राक्षस *मारीच | *रावण के कहने पर",
+   "scenes": [
+    {
+     "text": "मारीच",
+     "set": "panchavati",
+     "grade": "blood",
+     "type": "bigtext"
+    },
+    {
+     "from": "Ravan",
+     "who": "ravana",
+     "set": "lanka",
+     "shot": "close",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Sita ne kaha: mujhe woh hiran chahiye. Ram uske peeche gaye.",
+   "tts": "सीता ने कहा: मुझे वो हिरण चाहिए। राम उसके पीछे गए।",
+   "caps": "मुझे वो *हिरण चाहिए | राम उसके *पीछे गए",
+   "scenes": [
+    {
+     "who": "sita",
+     "set": "panchavati",
+     "shot": "close",
+     "mood": "smile",
+     "type": "talk"
+    },
+    {
+     "from": "Ram",
+     "who": "ram",
+     "pace": "run",
+     "set": "forest",
+     "mood": "determined",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Door jungle mein Ram ka teer laga... aur marte marte Maarich Ram ki aawaaz mein chillaya: haa Lakshman!",
+   "tts": "दूर जंगल में राम का तीर लगा... और मरते मरते मारीच राम की आवाज़ में चिल्लाया: हा लक्ष्मण!",
+   "caps": "राम का *तीर लगा | राम की *आवाज़ में | *हा लक्ष्मण!",
+   "scenes": [
+    {
+     "kind": "deer",
+     "set": "forest",
+     "action": "run",
+     "hitAt": "teer",
+     "type": "animal"
+    },
+    {
+     "from": "haa",
+     "text": "हा लक्ष्मण!",
+     "set": "forest",
+     "camera": "crash",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Sita ghabra gayin. Lakshman, jaao, tumhare bhai musibat mein hain!",
+   "tts": "सीता घबरा गईं। लक्ष्मण, जाओ, तुम्हारे भाई मुसीबत में हैं!",
+   "caps": "सीता *घबरा गईं | लक्ष्मण, *जाओ | भाई *मुसीबत में",
+   "scenes": [
+    {
+     "who": "sita",
+     "set": "panchavati",
+     "shot": "close",
+     "mood": "scared",
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Lakshman jaante the, Ram ko koi kuch nahi kar sakta. Woh ruke rahe.",
+   "tts": "लक्ष्मण जानते थे, राम को कोई कुछ नहीं कर सकता। वो रुके रहे।",
+   "caps": "लक्ष्मण *जानते थे | *कोई कुछ | *नहीं कर सकता | वो *रुके रहे",
+   "scenes": [
+    {
+     "who": "lakshman",
+     "set": "panchavati",
+     "shot": "medium",
+     "mood": "determined",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Tab Sita ne bahut kathor shabd kahe. Aur dukhi man se Lakshman chale gaye.",
+   "tts": "तब सीता ने बहुत कठोर शब्द कहे। और दुखी मन से लक्ष्मण चले गए।",
+   "caps": "बहुत *कठोर शब्द | *दुखी मन से | लक्ष्मण *चले गए",
+   "scenes": [
+    {
+     "who": "lakshman",
+     "set": "panchavati",
+     "shot": "eyes",
+     "mood": "sad",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    },
+    {
+     "from": "dukhi",
+     "who": "lakshman",
+     "pace": "walk",
+     "set": "panchavati",
+     "mood": "sad",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Valmiki mein yahan koi rekha nahi kheenchi jaati. Koi jaadui deewar nahi.",
+   "tts": "वाल्मीकि में यहाँ कोई रेखा नहीं खींची जाती। कोई जादुई दीवार नहीं।",
+   "caps": "कोई *रेखा नहीं | कोई जादुई *दीवार नहीं",
+   "scenes": [
+    {
+     "set": "panchavati",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "jaadui",
+     "text": "रेखा नहीं",
+     "set": "panchavati",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Kutiya khaali dekh, ek saadhu aaya. Bhiksha maangne.",
+   "tts": "कुटिया ख़ाली देख, एक साधु आया। भिक्षा माँगने।",
+   "caps": "कुटिया *ख़ाली | एक *साधु आया | *भिक्षा माँगने",
+   "scenes": [
+    {
+     "who": "ravanaSadhu",
+     "pace": "walk",
+     "set": "panchavati",
+     "mood": "calm",
+     "type": "move"
+    },
+    {
+     "from": "Bhiksha",
+     "who": "ravanaSadhu",
+     "set": "panchavati",
+     "shot": "close",
+     "mood": "sly",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Sita ne use mehmaan samjha, aasan diya, bhojan diya.",
+   "tts": "सीता ने उसे मेहमान समझा, आसन दिया, भोजन दिया।",
+   "caps": "*मेहमान समझा | *आसन दिया | *भोजन दिया",
+   "scenes": [
+    {
+     "giver": "sita",
+     "receiver": "ravanaSadhu",
+     "set": "panchavati",
+     "item": "#c8a040",
+     "at": "bhojan",
+     "type": "gift"
+    }
+   ]
+  },
+  {
+   "text": "Aur phir saadhu ka chehra badla. Woh Ravan tha.",
+   "tts": "और फिर साधु का चेहरा बदला। वो रावण था।",
+   "caps": "साधु का *चेहरा बदला | वो *रावण था",
+   "scenes": [
+    {
+     "who": "ravanaSadhu",
+     "set": "panchavati",
+     "shot": "eyes",
+     "mood": "angry",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Ravan",
+     "who": "ravana",
+     "set": "lankaFire",
+     "kind": "kaurava",
+     "count": 3,
+     "type": "reveal"
+    }
+   ]
+  },
+  {
+   "text": "To Lakshman Rekha aayi kahan se? Baad ki kathaon se.",
+   "tts": "तो लक्ष्मण रेखा आई कहाँ से? बाद की कथाओं से।",
+   "caps": "आई *कहाँ से? | बाद की *कथाओं से",
+   "scenes": [
+    {
+     "line1": "लक्ष्मण रेखा",
+     "line2": "बाद की कथाएँ",
+     "set": "temple",
+     "type": "letter"
+    }
+   ]
+  },
+  {
+   "text": "Tulsidas ji ki Ramcharitmanas mein bhi, bas ek line mein... Mandodari Ravan ko taana maarti hai.",
+   "tts": "तुलसीदास जी की रामचरितमानस में भी, बस एक लाइन में... मंदोदरी रावण को ताना मारती है।",
+   "caps": "*रामचरितमानस में | बस *एक लाइन | *मंदोदरी का ताना",
+   "scenes": [
+    {
+     "set": "temple",
+     "type": "place"
+    },
+    {
+     "from": "Mandodari",
+     "text": "रामानुज लघु रेख",
+     "sub": "एक पंक्ति",
+     "set": "lanka",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Kabhi kabhi jo kahaani sab jaante hain... woh asli kahaani nahi hoti.",
+   "tts": "कभी कभी जो कहानी सब जानते हैं... वो असली कहानी नहीं होती।",
+   "caps": "जो सब *जानते हैं | वो *असली कहानी | *नहीं होती",
+   "scenes": [
+    {
+     "who": "lakshman",
+     "set": "panchavati",
+     "camera": "low",
+     "grade": "gold",
+     "flag": false,
+     "type": "hero"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "लक्ष्मण रेखा वाल्मीकि रामायण में है ही नहीं! #shorts",
+  "description": "सोने का हिरण, \"हा लक्ष्मण!\" की पुकार, और एक साधु बना रावण। पर वाल्मीकि रामायण में लक्ष्मण रेखा का ज़िक्र ही नहीं है। तो ये आई कहाँ से? 🏹\n#LakshmanRekha #Ramayana #Sita #Ravana #ValmikiRamayana #shorts",
+  "tags": [
+   "Lakshman Rekha",
+   "Ramayana",
+   "Sita",
+   "Ravana",
+   "Valmiki Ramayana",
+   "Ramcharitmanas",
+   "shorts"
+  ]
+ }
+}

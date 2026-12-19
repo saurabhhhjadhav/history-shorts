@@ -121,7 +121,7 @@ const SCENES = {
               trishul: `<g transform="translate(0,350) scale(0.75)">${trishulSVG()}</g>`, gada: `<g transform="translate(0,200) rotate(20) scale(0.9)">${gadaSVG()}</g>`,
               conch: `<g transform="scale(3)">${S('M-80,0 C-80,-70 60,-90 100,-20 C120,20 80,60 20,60 C-40,60 -80,40 -80,0 Z', '#fbf6ea')}${ln('M-40,0 C0,-30 50,-30 80,-10', 3, '#c9b48a')}</g>`,
               flute: `<g transform="rotate(-20) scale(1.8)">${S('M-260,-12 L260,-12 L260,12 L-260,12 Z', '#8a5a2a')}${[-150, -100, -50, 0, 50].map((x) => circ(x, 0, 5, OL, 'none', 0)).join('')}${S('M180,-30 C200,-70 240,-80 250,-40 C240,-20 210,-10 190,-10 Z', '#1f6aa8')}</g>`,
-              crown: `<g transform="translate(0,250) scale(2.2)">${mukut({ hair: '#1c120c', turbanColor: GOLD }, false)}</g>`, pot: potSVG(0, 0, 2.6) }[p.kind] || (typeof CUSTOM_PROPS !== 'undefined' && CUSTOM_PROPS[p.kind] ? (() => { try { return CUSTOM_PROPS[p.kind](t); } catch (e) { return ''; } })() : '');
+              crown: `<g transform="translate(0,250) scale(2.2)">${mukut({ hair: '#1c120c', turbanColor: GOLD }, false)}</g>`, pot: potSVG(0, 0, 2.6), chhatra: `<g transform="translate(0,-40) scale(1.1)">${chhatraSVG()}</g>` }[p.kind] || (typeof CUSTOM_PROPS !== 'undefined' && CUSTOM_PROPS[p.kind] ? (() => { try { return CUSTOM_PROPS[p.kind](t); } catch (e) { return ''; } })() : '');
             return darkBg() + `<g transform="translate(540,900) scale(${sc})">${body}</g>` + gl; } } },
       cues: [[Math.max(0, (g ?? 0.9)), 'flash', { gain: 0.35 }]] };
   },
@@ -354,6 +354,35 @@ const SCENES = {
         for (let r = 0; r < rows; r++) for (let i = 0; i < 9; i++) { const y = 1900 - r * 80, x = i * 130 - (r % 2) * 65; o += `<rect x="${x}" y="${y - 76}" width="126" height="74" rx="4" fill="#a0583a" stroke="${OL}" stroke-width="4"/>`; }
         return cam(1.04, 540, 960, o); },
       cues: [[a, 'thud', { gain: 0.4 }], [a + 0.8, 'thud', { gain: 0.4 }], [a + 1.6, 'thud', { gain: 0.4 }]] };
+  },
+  /** an animal in a place. kind (deer = golden deer / boar / elephant / vulture), set, action (stand/run/fly/charge), dir (right/left), shot (wide/close),
+   *  rider (a cast name, on an elephant), hitAt word (an arrow strikes it), mood ignored */
+  animal(p, c) {
+    const H = c.at(p.hitAt), dir = p.dir === 'left' || p.dir === -1 ? -1 : 1, act = p.action || 'stand', close = p.shot === 'close';
+    return { note: `animal ${p.kind} ${act}`, flash: p.flash,
+      draw: (lt, d, t) => { const moving = act === 'run' || act === 'charge', u = lt / Math.max(d, 0.8);
+        const x = moving && !close ? (dir > 0 ? -250 + 1580 * u : 1330 - 1580 * u) : 540, k = close ? 1.9 : p.kind === 'elephant' ? 0.95 : p.kind === 'vulture' ? 1 : 1.5;
+        let body = p.kind === 'deer' ? deerSVG(t * 12, moving) : p.kind === 'boar' ? boarSVG(t * 14, moving) : p.kind === 'elephant' ? elephantSVG(t * 5, moving || act === 'walk', p.howdah !== false) : vultureSVG(t * 6, p.color);
+        const y = p.kind === 'vulture' ? 760 + Math.sin(t * 2) * 30 : 1500;
+        if (H != null && lt > H) { body += `<g transform="translate(-40,-150) rotate(-20)">${ln('M-160,0 L40,0', 6, '#5a3a1e')}${S('M40,-10 L70,0 L40,10 Z', '#cfd3da', 'stroke-width="2"')}</g>`; }
+        let o = setByName(p.set || 'forest', t, p) + (p.kind === 'vulture' ? '' : groundStrip(moving ? t * dir : 0, act === 'charge' ? 700 : 500, p.ground || '#6a5a3a', 1500));
+        o += `<g transform="translate(${x},${y}) scale(${dir * k},${k})">${body}</g>`;
+        if (p.rider && p.kind === 'elephant') o += `<g transform="translate(${x - dir * 20},${y - 580 * k})">${figure(castOf(p.rider), 0, 0, 0.8 * k, { kind: 'stand' })}</g>`;
+        return shaken(lt, [H, act === 'charge' ? 0.05 : null], 20, close ? cam(1.3, x, y - 200, o) : o); },
+      cues: [...(act === 'charge' ? [[0.05, 'thud', { gain: 0.7 }], [0.6, 'thud', { gain: 0.7 }]] : []), ...(H != null ? [[H - 0.15, 'whoosh', { gain: 0.6 }], [H, 'thud', { gain: 0.8 }]] : [])] };
+  },
+  /** a fight in the sky: Ravana's Pushpak flies across with Sita; Jatayu attacks; at cutAt his wing is cut and he falls. set (sky/skyDusk) */
+  aerial(p, c) {
+    const C = c.at(p.cutAt);
+    return { note: `aerial fight${C != null ? ' (wing cut)' : ''}`, flash: p.flash ?? true,
+      draw: (lt, d, t) => { const u = lt / Math.max(d, 1);
+        let o = setByName(p.set || 'skyDusk', t, p);
+        o += `<g transform="translate(${720 - 140 * u},${640 + Math.sin(t * 2) * 20}) scale(0.9)">${pushpakSVG(t)}<g transform="translate(-60,-150)">${figure(castOf('sita'), 0, 0, 0.45, { kind: 'stand', mood: 'scared' })}</g><g transform="translate(70,-150)">${figure(castOf('ravana'), 0, 0, 0.5, { kind: 'stand', mood: 'angry' })}</g></g>`;
+        const fall = C != null && lt > C ? ease(cl((lt - C) / 1.2)) : 0, bx = 320 + 220 * Math.sin(lt * 1.6) * (1 - fall), by = 1100 - 300 * Math.abs(Math.sin(lt * 1.3)) * (1 - fall) + 700 * fall;
+        o += `<g transform="translate(${bx},${by}) rotate(${fall * 70}) scale(${0.8 - 0.2 * fall})">${vultureSVG(t * (fall ? 2 : 8), p.color)}</g>`;
+        if (C != null && lt > C && lt < C + 0.5) o += sparks(bx + 120, by - 40, (lt - C) * 2);
+        return shaken(lt, [C], 26, o); },
+      cues: [[0.1, 'whoosh', { gain: 0.6 }], ...(C != null ? [[C, 'braam', { gain: 0.8 }], [C + 0.05, 'stamp', { gain: 0.6 }]] : [])] };
   },
   /** the thumbnail (rendered with ?cover=1). title, sub, left + right (face-off) or who (hero), set */
   cover(p) {
