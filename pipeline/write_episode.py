@@ -27,7 +27,12 @@ def log(*a): print('[writer]', *a, flush=True)
 def _keys(file, pattern): return set(re.findall(pattern, (ENGINE / file).read_text(), re.M))
 SCENE_TYPES = _keys('scenes.js', r'^  (\w+)\(p(?:, c)?\) \{')
 CAST_NAMES = _keys('characters.js', r'^  (\w+): \{')
-SET_NAMES = set(re.search(r'const SET_NAMES = \[(.*?)\]', (ENGINE / 'sets2.js').read_text()).group(1).replace("'", '').replace(' ', '').split(','))
+def _set_names():
+    names = set(re.search(r'const SET_NAMES = \[(.*?)\]', (ENGINE / 'sets2.js').read_text(), re.S).group(1).replace("'", '').replace(' ', '').replace('\n', '').split(','))
+    cj = ENGINE / 'custom.js'
+    if cj.exists(): names |= set(re.findall(r"CUSTOM_SETS\['(\w+)'\]", cj.read_text()))
+    return names
+SET_NAMES = _set_names()
 PLACE_NAMES = _keys('sets2.js', r'^  (?:\s*)?(\w+): \[\d+, \d+, \'') | set(re.findall(r"(\w+): \[\d+, \d+, '", (ENGINE / 'sets2.js').read_text()))
 WORD_KEYS = ('from', 'at', 'armsAt', 'squintAt', 'nodAt', 'glintAt', 'cannonAt', 'slipAt')
 
@@ -202,6 +207,15 @@ If a story is a later or folk tradition (not in the main source), say so in the 
 Do not invent names, numbers or dialogue that the sources do not support."""
 
 
+def custom_list():
+    try:
+        import assets
+        cat = assets.custom_catalog()
+    except Exception: cat = []
+    if not cat: return ''
+    return '\nEXTRA PLACES / OBJECTS drawn for this channel (use like the library: places as `set`, objects as prop `kind`):\n' + '\n'.join(f'- {k.lower()} `{n}`: {d}' for k, n, d in cat)
+
+
 def brief(day, pick, today, recent, state_log=()):
     g = (EP_DIR / 'EPISODE_GUIDE.md').read_text(); ex = (EP_DIR / 'examples' / 'hirkani.json').read_text()
     up = '\n'.join(f"- {e['name']} on {e['on']} (in {e['in_days']} days)" for e in pick.get('upcoming', [])) or '- none in the next 12 days'
@@ -237,6 +251,7 @@ ALL stories already made (never repeat any of these, even under another name or 
 
 === EPISODE GUIDE (follow exactly) ===
 {g}
+{custom_list()}
 
 === REFERENCE EPISODE (format + FILM quality bar: shot density, camera, grades, structure; do not copy its story) ===
 {ex}
@@ -284,6 +299,13 @@ def write(day, state, topic=None, test=None, demo=None, out=None):
     today = today_ist() + dt.timedelta(days=0 if dt.datetime.now(IST).hour < 12 else 1)
     pick = {'kind': 'pool', 'series': 'Custom', 'candidates': [topic], 'upcoming': []} if topic else pick_topic(day, state, today)
     log('topic plan:', json.dumps({k: v for k, v in pick.items() if k != 'upcoming'}, ensure_ascii=False))
+    # automatic asset step: draw any real place / object the story needs that the engine cannot show yet
+    global SET_NAMES
+    try:
+        import assets
+        story = topic or (f"{pick['name']} ({', '.join(pick.get('angles', []))})" if pick['kind'] == 'event' else (pick.get('candidates') or [pick['series']])[0])
+        if assets.ensure_assets(story, call_claude, SYSTEM, log, SET_NAMES): SET_NAMES = _set_names()
+    except Exception as e: log('assets step skipped:', e)
     recent = state.get('log', [])[-14:]
     b = brief(day, pick, today, recent, state.get('log', []))
     if demo:

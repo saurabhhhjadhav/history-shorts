@@ -26,7 +26,7 @@ concurrency:
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL || 'claude-opus-5-5' }}
@@ -74,5 +74,5 @@ jobs:
         run: |
           git config user.name "history-shorts bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A state episodes
+          git add -A state episodes engine/src/custom.js
           git diff --cached --quiet || (git commit -m "Day $(python -c "import json;print(json.load(open('state/progress.json'))['next_day']-1)"): episode + progress" && git push)

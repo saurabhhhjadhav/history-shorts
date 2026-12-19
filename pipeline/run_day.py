@@ -277,7 +277,7 @@ def main():
     dur = round(max(audio_dur, lines[-1]['end']) + OUTRO, 3)
     (BUILD / 'data' / 'words.json').write_text(json.dumps(words, indent=1))
     (BUILD / 'data' / 'lines.json').write_text(json.dumps({'duration': dur, 'lines': lines}, indent=1))
-    script = {k: ep[k] for k in ('badge', 'music', 'day', 'speed', 'flash', 'cast', 'maxShot') if k in ep}; script['title'] = ep.get('topic', ''); script['lines'] = ep['lines']
+    script = {k: ep[k] for k in ('badge', 'music', 'day', 'speed', 'flash', 'cast', 'maxShot') if k in ep}; script['title'] = ep.get('topic', ''); script['lines'] = ep['lines']; script['music'] = 'score'
     script['cover'] = ep.get('cover') or {'title': ep.get('topic', ''), 'sub': ep.get('badge', '')}
     if not script.get('badge') and SERIES.get('badge'): script['badge'] = SERIES['badge'].format(n=day)
     (BUILD / 'script.json').write_text(json.dumps(script, ensure_ascii=False, indent=1))

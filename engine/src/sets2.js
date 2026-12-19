@@ -126,7 +126,7 @@ function diyas(t, y) { let o = ''; for (let i = 0; i < 9; i++) { const x = 70 + 
 function snow(t) { let o = ''; for (let i = 0; i < 60; i++) { const ph = (t * (0.05 + (i % 5) * 0.012) + i * 0.071) % 1; o += circ((i * 97) % 1080 + Math.sin(t + i) * 25, ph * 1950 - 20, 3 + (i % 3) * 2, '#fff', 'none', 0); } return o; }
 function petals(t) { let o = ''; for (let i = 0; i < 28; i++) { const ph = (t * (0.12 + (i % 4) * 0.03) + i * 0.061) % 1; const x = (i * 131) % 1080 + Math.sin(t * 2 + i) * 50, y = ph * 2000 - 40; o += `<g transform="translate(${x},${y}) rotate(${t * 150 + i * 30})"><path d="M0,-14 C12,-6 12,6 0,14 C-12,6 -12,-6 0,-14 Z" fill="${i % 3 ? '#ff9f1c' : '#ff4d6d'}" stroke="${OL}" stroke-width="1.5"/></g>`; } return o; }
 function arrows(t, k = 1) { let o = ''; for (let i = 0; i < Math.round(14 * k); i++) { const ph = (t * 0.9 + i * 0.137) % 1, x = -200 + ph * 1500, y = 300 + (i * 97) % 700 + ph * 220; o += `<g transform="translate(${x},${y}) rotate(14)">${ln('M-70,0 L70,0', 4, '#3a2a1a')}${S('M70,-9 L92,0 L70,9 Z', '#c9ced6', 'stroke-width="2"')}${S('M-70,0 L-86,-10 L-80,0 L-86,10 Z', '#c8202f', 'stroke-width="2"')}</g>`; } return o; }
-function overlay(kind, t) { return kind === 'leaves' ? leaves(t) : kind === 'dust' ? dust(t) : kind === 'petals' ? petals(t) : kind === 'snow' ? snow(t) : kind === 'arrows' ? arrows(t) : kind === 'fire' ? flames(t, 1950, 1.4) : kind === 'diyas' ? diyas(t, 1500) : ''; }
+function overlay(kind, t) { if (kind === 'rain') return rainOverlay(t); return kind === 'leaves' ? leaves(t) : kind === 'dust' ? dust(t) : kind === 'petals' ? petals(t) : kind === 'snow' ? snow(t) : kind === 'arrows' ? arrows(t) : kind === 'fire' ? flames(t, 1950, 1.4) : kind === 'diyas' ? diyas(t, 1500) : ''; }
 
 /** set by name (used by scenes). Unknown names fall back to the forest. */
 function setByName(name, t, o = {}) {
@@ -143,10 +143,19 @@ function setByName(name, t, o = {}) {
     case 'village': return villageSet(t, o.mood || 'dawn'); case 'villageDusk': return villageSet(t, 'dusk'); case 'villageNight': return villageSet(t, 'night');
     case 'cliff': return cliffSet(t, 'night'); case 'cliffDawn': return cliffSet(t, 'dawn'); case 'cliffTop': return cliffTopSet(t, o.mood || 'night');
     case 'devlok': return devlok(t); case 'nightForest': return nightForest(t); case 'temple': return temple(t);
-    default: return forest(t);
+    case 'mughalCourt': return mughalCourtSet(t);
+    default: {
+      const m = String(name).match(/^(sinhagad|pratapgad|shivneri|torna|chittor|ghatRain|ghat|panchavati|ayodhya)(Dawn|Dusk|Night|Day)?$/);
+      if (m) { const mood = m[2] ? m[2].toLowerCase() : (o.mood || (m[1] === 'chittor' || m[1].startsWith('ghat') || m[1] === 'panchavati' || m[1] === 'ayodhya' ? 'day' : 'dawn'));
+        const F2 = { sinhagad: sinhagadSet, pratapgad: pratapgadSet, shivneri: shivneriSet, torna: tornaSet, chittor: chittorSet, panchavati: panchavatiSet, ayodhya: ayodhyaSet };
+        if (m[1] === 'ghat' || m[1] === 'ghatRain') return ghatSet(t, mood, m[1] === 'ghatRain' || !!o.rain);
+        return F2[m[1]](t, mood); }
+      if (typeof CUSTOM_SETS !== 'undefined' && CUSTOM_SETS[name]) { try { return CUSTOM_SETS[name](t, o.mood || 'day'); } catch (e) { console.error('custom set ' + name, e); } }
+      return forest(t);
+    }
   }
 }
-const SET_NAMES = ['forest', 'shamiana', 'darbar', 'army', 'fortDusk', 'fortDawn', 'fortNight', 'palace', 'palaceNight', 'lanka', 'lankaFire', 'kurukshetra', 'kailash', 'haldighati', 'ocean', 'devlok', 'nightForest', 'temple', 'cliff', 'cliffDawn', 'cliffTop', 'raigad', 'raigadDawn', 'raigadDusk', 'raigadNight', 'mahaDarwaja', 'mahaDarwajaNight', 'village', 'villageDusk', 'villageNight', 'raigadWall', 'raigadWallNight', 'raigadWallDawn'];
+const SET_NAMES = ['forest', 'shamiana', 'darbar', 'army', 'fortDusk', 'fortDawn', 'fortNight', 'palace', 'palaceNight', 'lanka', 'lankaFire', 'kurukshetra', 'kailash', 'haldighati', 'ocean', 'devlok', 'nightForest', 'temple', 'cliff', 'cliffDawn', 'cliffTop', 'raigad', 'raigadDawn', 'raigadDusk', 'raigadNight', 'mahaDarwaja', 'mahaDarwajaNight', 'village', 'villageDusk', 'villageNight', 'raigadWall', 'raigadWallNight', 'raigadWallDawn', 'mughalCourt', 'sinhagad', 'sinhagadDawn', 'sinhagadDusk', 'sinhagadNight', 'sinhagadDay', 'pratapgad', 'pratapgadDawn', 'pratapgadDusk', 'pratapgadNight', 'pratapgadDay', 'shivneri', 'shivneriDawn', 'shivneriDusk', 'shivneriNight', 'shivneriDay', 'torna', 'tornaDawn', 'tornaDusk', 'tornaNight', 'tornaDay', 'chittor', 'chittorDawn', 'chittorDusk', 'chittorNight', 'chittorDay', 'ghat', 'ghatDawn', 'ghatDusk', 'ghatNight', 'ghatDay', 'ghatRain', 'ghatRainDawn', 'ghatRainDusk', 'ghatRainNight', 'ghatRainDay', 'panchavati', 'panchavatiDawn', 'panchavatiDusk', 'panchavatiNight', 'panchavatiDay', 'ayodhya', 'ayodhyaDawn', 'ayodhyaDusk', 'ayodhyaNight', 'ayodhyaDay'];
 
 // ---------- STORY MAP (parchment India, places by name, animated route) ----------
 const PLACES = {

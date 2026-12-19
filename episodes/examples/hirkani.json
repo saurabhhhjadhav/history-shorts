@@ -3,7 +3,6 @@
  "series": "Shivaji Maharaj",
  "event": null,
  "niche": true,
- "music": "none",
  "cast": {
   "hirkani": {
    "base": "jijabai",
@@ -27,56 +26,114 @@
  ],
  "lines": [
   {
-   "text": "Aadhi raat. Ek seedhi chattan... aur us par latki ek maa.",
-   "tts": "आधी रात। एक सीधी चट्टान... और उस पर लटकी एक माँ।",
-   "caps": "*आधी रात | सीधी *चट्टान | लटकी एक *माँ",
+   "text": "Aadhi raat. Raigad ke darwaze band ho chuke the.",
+   "tts": "आधी रात। रायगढ़ के दरवाज़े बंद हो चुके थे।",
+   "caps": "*आधी रात | रायगढ़ के *दरवाज़े | *बंद हो चुके थे",
    "scenes": [
     {
-     "type": "climb",
-     "who": "hirkani",
-     "shot": "wide",
-     "mood": "night",
+     "type": "place",
+     "camera": "pushin",
      "heartbeat": true,
-     "letterbox": true
+     "set": "raigadNight"
     },
     {
-     "type": "climb",
-     "from": "latki",
-     "who": "hirkani",
+     "type": "gate",
+     "from": "darwaze",
      "mood": "night",
-     "camera": "handheld",
-     "letterbox": true
+     "at": "band",
+     "view": "outside"
     }
    ]
   },
   {
-   "text": "Ek galat kadam... aur seedha maut.",
-   "tts": "एक ग़लत क़दम... और सीधा मौत।",
-   "caps": "एक *ग़लत क़दम | सीधा *मौत",
+   "text": "Andar phansi thi ek maa... aur neeche gaon mein uska bachcha ro raha tha.",
+   "tts": "अंदर फँसी थी एक माँ... और नीचे गाँव में उसका बच्चा रो रहा था।",
+   "caps": "अंदर *फँसी थी | एक *माँ | नीचे *गाँव में | बच्चा *रो रहा था",
    "scenes": [
     {
-     "type": "climb",
+     "type": "talk",
      "who": "hirkani",
-     "mood": "night",
-     "slipAt": "galat",
-     "camera": "handheld",
-     "grade": "night",
+     "set": "raigadWallNight",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "grade": "night"
+    },
+    {
+     "type": "baby",
+     "from": "neeche",
+     "heartbeat": true,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "text": "Usne qile ki deewar se neeche dekha.",
+   "tts": "उसने क़िले की दीवार से नीचे देखा।",
+   "caps": "क़िले की *दीवार से | नीचे *देखा",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "hirkani",
+     "set": "raigadWallNight",
+     "shot": "eyes",
+     "mood": "worried",
+     "talk": false,
      "letterbox": true
+    },
+    {
+     "type": "place",
+     "from": "neeche",
+     "set": "cliffTop",
+     "camera": "tiltdown"
+    }
+   ]
+  },
+  {
+   "text": "Seedhi khadi chattan. Na rassi, na raasta.",
+   "tts": "सीधी खड़ी चट्टान। न रस्सी, न रास्ता।",
+   "caps": "सीधी खड़ी *चट्टान | न *रस्सी | न *रास्ता",
+   "scenes": [
+    {
+     "type": "place",
+     "set": "cliff",
+     "grade": "night"
+    },
+    {
+     "type": "place",
+     "from": "Na",
+     "set": "cliffTop"
+    }
+   ]
+  },
+  {
+   "text": "Ek galti... aur seedha maut.",
+   "tts": "एक ग़लती... और सीधा मौत।",
+   "caps": "एक *ग़लती | सीधा *मौत",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "hirkani",
+     "set": "raigadWallNight",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "grade": "night"
     },
     {
      "type": "bigtext",
      "from": "maut",
      "text": "मौत",
-     "set": "fortNight",
+     "set": "cliff",
      "camera": "crash",
      "grade": "blood"
     }
    ]
   },
   {
-   "text": "Par ye kahani shuru hoti hai... us subah se.",
-   "tts": "पर ये कहानी शुरू होती है... उस सुबह से।",
-   "caps": "कहानी *शुरू | उस *सुबह से",
+   "text": "Par ye kahani shuru hui thi... usi subah.",
+   "tts": "पर ये कहानी शुरू हुई थी... उसी सुबह।",
+   "caps": "कहानी *शुरू हुई | उसी *सुबह",
    "scenes": [
     {
      "type": "timecard",
@@ -86,30 +143,34 @@
    ]
   },
   {
-   "text": "Raigad ke neeche ek gaon. Hirkani, ek gwalan.",
-   "tts": "रायगढ़ के नीचे एक गाँव। हिरकणी, एक ग्वालन।",
-   "caps": "रायगढ़ के *नीचे | *हिरकणी | एक *ग्वालन",
+   "text": "Hirkani. Raigad ke neeche gaon ki ek gwalan.",
+   "tts": "हिरकणी। रायगढ़ के नीचे गाँव की एक ग्वालन।",
+   "caps": "*हिरकणी | गाँव की *ग्वालन",
    "scenes": [
     {
-     "type": "place",
-     "set": "fortDawn",
-     "camera": "pullout",
+     "type": "talk",
+     "who": "hirkani",
+     "set": "village",
+     "shot": "medium",
+     "mood": "smile",
+     "talk": false,
      "grade": "warm"
     },
     {
      "type": "move",
-     "from": "Hirkani",
+     "from": "gaon",
      "who": "hirkani",
      "pace": "walk",
      "carry": "pot",
-     "set": "forest"
+     "set": "village",
+     "mood": "smile"
     }
    ]
   },
   {
-   "text": "Ghar mein chhota sa bachcha... aur sir par doodh ka matka.",
-   "tts": "घर में छोटा सा बच्चा... और सिर पर दूध का मटका।",
-   "caps": "छोटा सा *बच्चा | सिर पर *मटका",
+   "text": "Ghar par ek chhota sa bachcha... jo maa ke bina sota nahi tha.",
+   "tts": "घर पर एक छोटा सा बच्चा... जो माँ के बिना सोता नहीं था।",
+   "caps": "छोटा सा *बच्चा | माँ के *बिना | *सोता नहीं था",
    "scenes": [
     {
      "type": "baby",
@@ -117,328 +178,349 @@
      "grade": "warm"
     },
     {
-     "type": "prop",
-     "from": "sir",
-     "kind": "pot",
-     "camera": "pushin"
+     "type": "hold",
+     "from": "maa",
+     "who": "hirkani",
+     "set": "village",
+     "mood": "smile",
+     "shot": "close"
     }
    ]
   },
   {
-   "text": "Roz ki tarah woh qile par doodh bechne chadhi.",
-   "tts": "रोज़ की तरह वो क़िले पर दूध बेचने चढ़ी।",
-   "caps": "*रोज़ की तरह | दूध *बेचने चढ़ी",
+   "text": "Roz subah woh sir par doodh ka matka rakhkar qile par jaati.",
+   "tts": "रोज़ सुबह वो सिर पर दूध का मटका रखकर क़िले पर जाती।",
+   "caps": "*रोज़ सुबह | सिर पर *मटका | क़िले पर *जाती",
    "scenes": [
     {
+     "type": "place",
+     "set": "raigadDawn"
+    },
+    {
+     "type": "prop",
+     "from": "doodh",
+     "kind": "pot"
+    },
+    {
      "type": "move",
+     "from": "qile",
      "who": "hirkani",
      "pace": "walk",
      "carry": "pot",
-     "set": "fortDawn",
+     "set": "raigadDawn",
      "shot": "wide",
-     "camera": "tiltup"
+     "mood": "calm"
     }
    ]
   },
   {
-   "text": "Par Raigad ka ek niyam tha... jo Maharaj ne khud banaya tha.",
-   "tts": "पर रायगढ़ का एक नियम था... जो महाराज ने ख़ुद बनाया था।",
-   "caps": "एक *नियम | महाराज ने *ख़ुद | *बनाया था",
-   "scenes": [
-    {
-     "type": "reveal",
-     "who": "shivaji",
-     "set": "fortDusk",
-     "kind": "maratha",
-     "count": 5
-    }
-   ]
-  },
-  {
-   "text": "Suraj dhalte hi darwaze band. Subah tak koi andar nahi, koi bahar nahi.",
-   "tts": "सूरज ढलते ही दरवाज़े बंद। सुबह तक कोई अंदर नहीं, कोई बाहर नहीं।",
-   "caps": "सूरज *ढलते ही | दरवाज़े *बंद | कोई *अंदर नहीं | कोई *बाहर नहीं",
-   "scenes": [
-    {
-     "type": "fort",
-     "mood": "dusk",
-     "camera": "pushin"
-    },
-    {
-     "type": "gate",
-     "from": "darwaze",
-     "mood": "dusk",
-     "at": "band"
-    },
-    {
-     "type": "talk",
-     "from": "koi",
-     "who": "mavla",
-     "set": "fortDusk",
-     "shot": "close",
-     "headShake": true,
-     "talk": false,
-     "camera": "low"
-    }
-   ]
-  },
-  {
-   "text": "Us din baaton baaton mein der ho gayi...",
-   "tts": "उस दिन बातों बातों में देर हो गई...",
-   "caps": "बातों *बातों में | *देर हो गई",
+   "text": "Us din doodh bechte bechte... shaam ho gayi.",
+   "tts": "उस दिन दूध बेचते बेचते... शाम हो गई।",
+   "caps": "दूध *बेचते बेचते | *शाम हो गई",
    "scenes": [
     {
      "type": "talk",
      "who": "hirkani",
-     "set": "fortDusk",
+     "set": "raigadWallDawn",
      "shot": "medium",
-     "mood": "shocked",
-     "talk": false,
-     "camera": "pushin",
+     "mood": "smile"
+    },
+    {
+     "type": "place",
+     "from": "shaam",
+     "set": "raigadWall",
      "grade": "warm"
     }
    ]
   },
   {
-   "text": "Woh darwaze ki taraf bhaagi... aur aankhon ke saamne darwaza band ho gaya!",
-   "tts": "वो दरवाज़े की तरफ़ भागी... और आँखों के सामने दरवाज़ा बंद हो गया!",
-   "caps": "दरवाज़े की तरफ़ *भागी | आँखों के *सामने | दरवाज़ा *बंद!",
+   "text": "Aur Raigad ka niyam tha... suraj dooba, toh darwaze band.",
+   "tts": "और रायगढ़ का नियम था... सूरज डूबा, तो दरवाज़े बंद।",
+   "caps": "रायगढ़ का *नियम | सूरज *डूबा | दरवाज़े *बंद",
+   "scenes": [
+    {
+     "type": "talk",
+     "who": "mavla",
+     "set": "raigadWall",
+     "shot": "medium",
+     "mood": "determined",
+     "talk": false
+    },
+    {
+     "type": "place",
+     "from": "suraj",
+     "set": "raigadDusk"
+    },
+    {
+     "type": "gate",
+     "from": "darwaze",
+     "mood": "dusk",
+     "at": "band",
+     "view": "outside"
+    }
+   ]
+  },
+  {
+   "text": "Hirkani bhaagi... par darwaza band ho chuka tha.",
+   "tts": "हिरकणी भागी... पर दरवाज़ा बंद हो चुका था।",
+   "caps": "हिरकणी *भागी | दरवाज़ा *बंद | हो *चुका था",
    "scenes": [
     {
      "type": "move",
      "who": "hirkani",
      "pace": "run",
-     "set": "fortDusk",
-     "shot": "feet"
+     "set": "raigadWall",
+     "shot": "feet",
+     "mood": "scared"
     },
     {
      "type": "move",
      "from": "bhaagi",
      "who": "hirkani",
      "pace": "run",
-     "set": "fortDusk",
-     "camera": "handheld"
+     "set": "raigadWall",
+     "camera": "handheld",
+     "mood": "scared"
     },
     {
-     "type": "gate",
-     "from": "aankhon",
-     "mood": "dusk",
-     "at": "band",
-     "camera": "crash"
+     "type": "talk",
+     "from": "darwaza",
+     "who": "hirkani",
+     "set": "raigadWall",
+     "shot": "close",
+     "mood": "shocked",
+     "talk": false
     }
    ]
   },
   {
-   "text": "Usne minnat ki. Pahredaar ne sir jhuka liya. Hukum hai, maaf karo.",
-   "tts": "उसने मिन्नत की। पहरेदार ने सिर झुका लिया। हुक्म है, माफ़ करो।",
-   "caps": "उसने *मिन्नत की | *पहरेदार ने | सिर *झुका लिया | *हुक्म है",
+   "text": "Usne pahredaar ke aage haath jode. Par pahredaar ne sir jhuka liya.",
+   "tts": "उसने पहरेदार के आगे हाथ जोड़े। पर पहरेदार ने सिर झुका लिया।",
+   "caps": "*पहरेदार के आगे | हाथ *जोड़े | *पहरेदार ने | *सिर झुका लिया",
    "scenes": [
     {
      "type": "talk",
      "who": "hirkani",
-     "set": "fortNight",
+     "set": "raigadWallNight",
      "shot": "close",
-     "mood": "sad",
-     "camera": "handheld",
+     "mood": "crying",
      "grade": "night"
     },
     {
      "type": "talk",
-     "from": "Pahredaar",
+     "from": "Par",
      "who": "mavla",
-     "set": "fortNight",
+     "set": "raigadWallNight",
      "shot": "close",
      "mood": "sad",
-     "headShake": true,
-     "camera": "dutch",
+     "talk": false,
      "grade": "night"
     }
    ]
   },
   {
-   "text": "Neeche gaon mein, andhere ghar mein... uska bachcha ro raha tha.",
-   "tts": "नीचे गाँव में, अँधेरे घर में... उसका बच्चा रो रहा था।",
-   "caps": "नीचे *गाँव में | *अँधेरे घर में | बच्चा *रो रहा था",
+   "text": "Maharaj ka hukum, subah se pehle nahi.",
+   "tts": "महाराज का हुक्म, सुबह से पहले नहीं।",
+   "caps": "महाराज का *हुक्म | सुबह से *पहले नहीं",
    "scenes": [
     {
-     "type": "fort",
-     "mood": "night",
-     "camera": "tiltdown"
+     "type": "talk",
+     "who": "mavla",
+     "set": "raigadWallNight",
+     "shot": "medium",
+     "mood": "determined",
+     "headShake": true,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "text": "Raat gehri hoti gayi. Neeche se bachche ke rone ki aawaaz...",
+   "tts": "रात गहरी होती गई। नीचे से बच्चे के रोने की आवाज़...",
+   "caps": "रात *गहरी | बच्चे के *रोने की | *आवाज़...",
+   "scenes": [
+    {
+     "type": "place",
+     "set": "raigadNight"
     },
     {
      "type": "baby",
-     "from": "andhere",
+     "from": "Neeche",
      "heartbeat": true,
      "grade": "night"
     }
    ]
   },
   {
-   "text": "Aur tab Hirkani ne qile ki deewar se neeche dekha.",
-   "tts": "और तब हिरकणी ने क़िले की दीवार से नीचे देखा।",
-   "caps": "और *तब | दीवार से *नीचे | *देखा",
+   "text": "Aur tab, us maa ne faisla kiya.",
+   "tts": "और तब, उस माँ ने फ़ैसला किया।",
+   "caps": "और *तब | माँ ने *फ़ैसला किया",
    "scenes": [
     {
      "type": "talk",
      "who": "hirkani",
-     "set": "fortNight",
+     "set": "raigadWallNight",
      "shot": "eyes",
      "mood": "determined",
      "talk": false,
-     "camera": "pushin",
-     "letterbox": true
-    },
-    {
-     "type": "climb",
-     "from": "neeche",
-     "who": "hirkani",
-     "shot": "wide",
-     "mood": "night",
-     "camera": "tiltdown"
+     "letterbox": true,
+     "grade": "night"
     }
    ]
   },
   {
-   "text": "Usne pallu kas ke baandha... aur utar gayi.",
-   "tts": "उसने पल्लू कस के बाँधा... और उतर गई।",
-   "caps": "पल्लू *कस के | *बाँधा | और *उतर गई",
+   "text": "Pallu kamar se kasa... aur deewar se neeche utar gayi.",
+   "tts": "पल्लू कमर से कसा... और दीवार से नीचे उतर गई।",
+   "caps": "पल्लू *कमर से कसा | नीचे *उतर गई",
    "scenes": [
     {
      "type": "talk",
      "who": "hirkani",
-     "set": "fortNight",
+     "set": "raigadWallNight",
      "shot": "close",
-     "mood": "determined",
+     "mood": "fierce",
      "talk": false,
-     "camera": "crash",
      "grade": "night"
     },
     {
      "type": "climb",
      "from": "utar",
      "who": "hirkani",
-     "mood": "night",
+     "time": "night",
+     "mood": "determined",
      "camera": "handheld",
      "heartbeat": true
     }
    ]
   },
   {
-   "text": "Kaante chubhe. Haath chhile. Ek baar pair phisla...",
-   "tts": "काँटे चुभे। हाथ छिले। एक बार पैर फिसला...",
-   "caps": "काँटे *चुभे | हाथ *छिले | पैर *फिसला...",
+   "text": "Kaante chubhe. Haath chhil gaye. Ek baar pair phisla...",
+   "tts": "काँटे चुभे। हाथ छिल गए। एक बार पैर फिसला...",
+   "caps": "काँटे *चुभे | हाथ *छिल गए | पैर *फिसला...",
    "scenes": [
     {
      "type": "climb",
      "who": "hirkani",
-     "mood": "night",
+     "time": "night",
+     "mood": "crying",
+     "grade": "night"
+    },
+    {
+     "type": "climb",
+     "from": "Ek",
+     "who": "hirkani",
+     "time": "night",
+     "mood": "scared",
      "slipAt": "phisla",
-     "camera": "handheld",
-     "grade": "night",
      "letterbox": true,
-     "heartbeat": true
+     "grade": "blood"
     }
    ]
   },
   {
-   "text": "Par ek maa ko uske bachche ki aawaaz kheench rahi thi.",
-   "tts": "पर एक माँ को उसके बच्चे की आवाज़ खींच रही थी।",
-   "caps": "एक *माँ को | बच्चे की *आवाज़ | *खींच रही थी",
+   "text": "Par bachche ki aawaaz use neeche kheench rahi thi.",
+   "tts": "पर बच्चे की आवाज़ उसे नीचे खींच रही थी।",
+   "caps": "बच्चे की *आवाज़ | नीचे *खींच रही थी",
    "scenes": [
     {
      "type": "baby",
-     "grade": "night",
-     "camera": "pushin"
+     "grade": "night"
     },
     {
      "type": "climb",
-     "from": "kheench",
+     "from": "neeche",
      "who": "hirkani",
      "shot": "wide",
-     "mood": "night"
+     "time": "night",
+     "mood": "determined"
     }
    ]
   },
   {
-   "text": "Pau phati... aur Hirkani apne bachche ke paas thi.",
-   "tts": "पौ फटी... और हिरकणी अपने बच्चे के पास थी।",
-   "caps": "पौ *फटी | अपने *बच्चे के पास",
+   "text": "Pau phati... aur Hirkani ne apne bachche ko seene se laga liya.",
+   "tts": "पौ फटी... और हिरकणी ने अपने बच्चे को सीने से लगा लिया।",
+   "caps": "पौ *फटी | बच्चे को *सीने से | लगा *लिया",
    "scenes": [
     {
-     "type": "fort",
-     "mood": "dawn",
-     "camera": "pullout"
+     "type": "place",
+     "grade": "gold",
+     "set": "raigadDawn"
     },
     {
-     "type": "baby",
+     "type": "hold",
      "from": "Hirkani",
-     "cry": false,
-     "grade": "gold"
+     "who": "hirkani",
+     "set": "village",
+     "mood": "crying",
+     "shot": "close",
+     "grade": "warm"
     }
    ]
   },
   {
-   "text": "Jab Shivaji Maharaj ko pata chala... toh woh hairaan reh gaye.",
-   "tts": "जब शिवाजी महाराज को पता चला... तो वो हैरान रह गए।",
-   "caps": "*शिवाजी महाराज | को *पता चला | *हैरान रह गए",
+   "text": "Subah baat Shivaji Maharaj tak pahunchi... woh hairaan reh gaye.",
+   "tts": "सुबह बात शिवाजी महाराज तक पहुँची... वो हैरान रह गए।",
+   "caps": "*शिवाजी महाराज | तक *पहुँची | *हैरान रह गए",
    "scenes": [
     {
      "type": "talk",
      "who": "shivaji",
-     "set": "fortDawn",
+     "set": "darbar",
      "shot": "medium",
-     "talk": false,
-     "camera": "pushin"
+     "talk": false
     },
     {
      "type": "talk",
      "from": "hairaan",
      "who": "shivaji",
-     "set": "fortDawn",
+     "set": "darbar",
      "shot": "close",
      "mood": "shocked",
-     "talk": false,
-     "camera": "crash"
+     "talk": false
     }
    ]
   },
   {
-   "text": "Unhone Hirkani ka sammaan kiya... aur us jagah ek buruj banwaaya.",
-   "tts": "उन्होंने हिरकणी का सम्मान किया... और उस जगह एक बुरुज बनवाया।",
-   "caps": "हिरकणी का *सम्मान | उस *जगह | एक *बुरुज",
+   "text": "Unhone Hirkani ko bulakar uska sammaan kiya.",
+   "tts": "उन्होंने हिरकणी को बुलाकर उसका सम्मान किया।",
+   "caps": "हिरकणी को *बुलाकर | उसका *सम्मान",
    "scenes": [
     {
      "type": "gift",
      "giver": "shivaji",
      "receiver": "hirkani",
-     "set": "fortDawn",
+     "set": "darbar",
      "at": "sammaan"
-    },
-    {
-     "type": "tower",
-     "from": "buruj",
-     "title": "हिरकणी बुरुज",
-     "at": "banwaaya"
     }
    ]
   },
   {
-   "text": "Kehte hain, aaj bhi Raigad par woh buruj khada hai... ye yaad dilane ke liye ki ek maa ko koi deewar nahi rok sakti.",
-   "tts": "कहते हैं, आज भी रायगढ़ पर वो बुरुज खड़ा है... ये याद दिलाने के लिए कि एक माँ को कोई दीवार नहीं रोक सकती।",
-   "caps": "*कहते हैं | आज भी *रायगढ़ पर | एक *माँ को | कोई *दीवार | नहीं *रोक सकती",
+   "text": "Aur jahan se woh utri thi... wahan ek buruj banwaaya. Hirkani Buruj.",
+   "tts": "और जहाँ से वो उतरी थी... वहाँ एक बुरुज बनवाया। हिरकणी बुरुज।",
+   "caps": "जहाँ से *उतरी थी | एक *बुरुज | *हिरकणी बुरुज",
    "scenes": [
     {
-     "type": "tower",
-     "title": "हिरकणी बुरुज",
-     "mood": "day",
-     "camera": "tiltup",
-     "at": "Kehte"
+     "type": "place",
+     "set": "cliffDawn"
     },
     {
+     "type": "tower",
+     "from": "wahan",
+     "title": "हिरकणी बुरुज",
+     "at": "Hirkani",
+     "camera": "tiltup"
+    }
+   ]
+  },
+  {
+   "text": "Kyunki ek maa ko... koi deewar nahi rok sakti.",
+   "tts": "क्योंकि एक माँ को... कोई दीवार नहीं रोक सकती।",
+   "caps": "एक *माँ को | कोई *दीवार | नहीं *रोक सकती",
+   "scenes": [
+    {
      "type": "hero",
-     "from": "yaad",
      "who": "hirkani",
-     "set": "fortDawn",
+     "set": "raigadDawn",
      "mood": "proud",
      "camera": "low",
      "grade": "gold"

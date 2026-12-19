@@ -11,8 +11,9 @@ Every day at **9:00 AM IST** GitHub Actions:
    - 25–40 shots that show what is said (climb, run, gate, reveal of an army…), with camera moves, colour grades, heartbeat and time cards. Scripts with too many talking heads are rejected automatically.
    - It follows `episodes/EPISODE_GUIDE.md` and the reference `episodes/examples/pratapgad.json`.
    - It is checked and test-rendered. Any error goes back to Claude to fix (up to 3 rounds).
+   - **Draws what the story needs:** if the story needs a real place or object the engine can't draw yet (a fort, temple, ship…), Opus draws it in the same style. The pipeline renders a test frame, Opus checks the image and fixes it, and only good drawings are kept (`engine/src/custom.js`; the library grows every day).
 3. **Voices it** with your ElevenLabs voice (word timestamps), sped up ×1.12.
-4. **Renders the video** in the same toon2d style as the Pratapgad reel.
+4. **Renders the video with cinematic sound:** ambience for each place (night wind and crickets, village birds, rain, armies), a score that follows the story (tanpura drone, tension strings, dhol at the climax, a warm ending), braams and risers on shocks, footsteps and hooves. Same toon2d style as the Pratapgad reel.
    - Same characters, sets, flashes, captions, sound and pacing.
    - Engine: `engine/`, SVG drawn in code, captured with headless Chrome.
 5. **Uploads to Google Drive.** Your Zapier zaps post it to YouTube Shorts and Instagram Reels.

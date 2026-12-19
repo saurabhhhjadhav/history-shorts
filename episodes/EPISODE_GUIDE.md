@@ -21,7 +21,8 @@ Think like a film director (Christopher Nolan, in this cartoon style), not a nar
 6. **Mood:** `grade` on any scene: `night`, `cold`, `warm`, `blood` (violence/shock), `gold` (glory/ending), `flashback`.
    `letterbox: true` for the most intense shots; `heartbeat: true` for suspense (adds heartbeats under that line).
 
-7. **Real, consistent places.** Use the set that looks like the real place, and the SAME set every time the story is there:
+7. **Real, consistent places.** (also for forts: Sinhagad → `sinhagad…`, Pratapgad → `pratapgad…`, Chittor → `chittor…`, Ayodhya → `ayodhya…`)
+    Use the set that looks like the real place, and the SAME set every time the story is there:
    Raigad → `raigad` / `raigadNight` (the flat-topped basalt mountain), people inside it → `raigadWall…`, its main gate → `mahaDarwaja` or `gate` (view outside/inside),
    its cliffs → `cliff` / `cliffTop`, the village at its foot → `village` / `villageNight`, a home → `baby`/`hold` with set `village`.
    Never use a generic set when a real one exists, and never put a village scene in a forest.
@@ -68,7 +69,6 @@ Think like a film director (Christopher Nolan, in this cartoon style), not a nar
 {
   "day": 12, "topic": "Hanuman leaps to Lanka", "series": "Ramayana", "event": "Hanuman Jayanti 2027" (or null),
   "badge": "DAY 12",                         (optional; default from SERIES.json)
-  "music": "none" | "tension",               (default none, like the Pratapgad reel)
   "cast": { "sugriv": { "base": "hanuman", "turbanColor": "#c8962a" } },   (optional: new characters, see Characters)
   "cover": { "title": "एक छलांग...|और समुद्र पार!", "sub": "हनुमान जी की लंका यात्रा", "who": "hanuman", "set": "ocean" }
            or { "title": "...|...", "sub": "...", "left": "afzal", "right": "shivaji", "leftSet": "shamiana", "rightSet": "forest" },
@@ -94,8 +94,13 @@ tan #d09060/#ad7046, blue #5f95d8/#4677b8 for Ram/Krishna/Vishnu, ash #9fbcd8/#7
 `forest` (Sahyadri dawn, Pratapgad) · `shamiana` (red-gold tent) · `darbar` (royal court) · `army` · `fortDusk` `fortDawn` `fortNight`
 · `palace` (Ayodhya/Hastinapur; `mood`: day|dusk|night) `palaceNight` (diyas) · `lanka` `lankaFire` · `kurukshetra` (chariots)
 · `kailash` (snow, moon) · `haldighati` (Aravalli hills, fort) · `ocean` (Ram Setu; `build` 0..1 or "grow") · `devlok` (divine sky)
-· `nightForest` (moonlit, fireflies) · `temple` (dawn, bells, diyas) · `raigad` `raigadDawn` `raigadDusk` `raigadNight` (REAL Raigad: flat-topped basalt mesa, walls + buruj on the rim) · `mahaDarwaja` `mahaDarwajaNight` (Raigad's main gate: two massive round bastions, spiked doors) · `raigadWall` `raigadWallNight` `raigadWallDawn` (INSIDE Raigad on the rampart: for people inside the fort) · `village` `villageDusk` `villageNight` (Konkan village at the fort's foot: huts, paddy, tulsi, cow) · `cliff` `cliffDawn` (empty sheer cliff face) · `cliffTop` (POV looking straight down from a fort wall: the drop, village lamps far below).
-`overlay` on most scenes: leaves | dust | petals | snow | arrows | fire | diyas.
+· `nightForest` (moonlit, fireflies) · `temple` (dawn, bells, diyas) · `raigad` `raigadDawn` `raigadDusk` `raigadNight` (REAL Raigad: flat-topped basalt mesa, walls + buruj on the rim) · `mahaDarwaja` `mahaDarwajaNight` (Raigad's main gate: two massive round bastions, spiked doors) · `raigadWall` `raigadWallNight` `raigadWallDawn` (INSIDE Raigad on the rampart: for people inside the fort) · `village` `villageDusk` `villageNight` (Konkan village at the fort's foot: huts, paddy, tulsi, cow) · `sinhagad` · `pratapgad` (upper + lower fort above the Javli forest, Bhavani temple) · `shivneri` (tall rock, zig-zag path: Shivaji Maharaj's birthplace)
+· `torna` (long ridge) · `chittor` (long mesa in the Rajasthan plains, Vijay Stambh) · `ghat` `ghatRain` (narrow Sahyadri pass: Pavan Khind, Umberkhind)
+· `panchavati` (hut under five banyans by the Godavari) · `ayodhya` (palaces on the Sarayu ghats) · `mughalCourt` (Agra, red sandstone arches, throne).
+  Any of sinhagad/pratapgad/shivneri/torna/chittor/ghat/panchavati/ayodhya takes a suffix `Dawn` `Dusk` `Night` `Day` (e.g. `sinhagadNight`).
+· `cliff` `cliffDawn` (empty sheer cliff face) · `cliffTop` (POV looking straight down from a fort wall: the drop, village lamps far below).
+`overlay` on most scenes: leaves | dust | petals | snow | arrows | fire | diyas | rain.
+If the story needs a place that is NOT in this list, the pipeline draws it first (automatic asset step) and adds it to this list for you.
 
 ## Places (`map`)
 ayodhya lanka rameshwaram chitrakoot panchavati kishkindha mithila kurukshetra hastinapur mathura dwarka indraprastha delhi agra
@@ -128,6 +133,7 @@ chittor udaipur haldighati kumbhalgarh raigad pratapgad pune sinhagad bijapur sh
 | `gate` | fort gate swings shut with a slam | `mood` (dusk/night/dawn), `at` word = slam, `view` (inside = doors + beam / outside = Maha Darwaja), `open` true (opens instead) |
 | `climb` | full body climbing a sheer cliff, pebbles fall | `who`, `time` (night/dawn), `mood` (expression), `dir` (down/up), `shot` (follow/wide), `slipAt` word |
 | `move` | full body walking / running, ground scrolls | `who`, `pace` (walk/run), `carry` (pot), `set`, `shot` (follow/wide/feet), `dir` (right/left), `mood` |
+| `ride` | a rider on a galloping horse (or a riderless horse) | `who` (rider or "none"), `horse` (coat: "#9aa4b4" Chetak blue-grey, "#f2ece0" white, "#6a3a1e" brown, "#2a2420" black), `set`, `shot` (follow/wide), `pace` (gallop/stand), `dir`, `jumpAt` word (leaps) |
 | `hold` | a parent holds a baby to the chest | `who`, `set`, `mood` (smile/crying/calm), `shot` (medium/close) |
 | `baby` | baby in a rocking cradle, lamp-lit hut | `cry` (true/false) |
 | `tower` | a bastion/tower, camera tilts up, name plaque | `title` (≤ 14 chars), `mood` (dawn/day/night), `at` word = plaque |

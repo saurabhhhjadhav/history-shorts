@@ -93,9 +93,37 @@ def heartbeat(**_):
     one = lambda d, f: np.sin(2 * np.pi * f * tt(d)) * env(int(d * SR), 0.004, 7)
     x = np.concatenate([one(0.16, 58), np.zeros(int(0.09 * SR)), one(0.2, 52) * 0.75]); return lp(x, 300) * 1.0
 
-FX = dict(inhale=inhale, heartbeat=heartbeat, whoosh=whoosh, slide=slide, pop=pop, plop=plop, gulp=gulp, boing=boing, bubbles=bubbles, sizzle=sizzle,
+def step(**_):
+    """a footstep on earth/stone: soft low thump + a little gravel"""
+    d = 0.12; t = tt(d); thump = np.sin(2 * np.pi * (90 + 60 * np.exp(-t * 60)) * t) * env(len(t), 0.002, 9)
+    return lp(thump * 0.8 + bp(noise(d), 500, 2500) * env(len(t), 0.001, 14) * 0.5, 3000)
+def pebble(**_):
+    """two or three small stones skittering down rock"""
+    x = np.zeros(int(0.7 * SR))
+    for k in range(int(rng.integers(2, 4))):
+        st = int(rng.uniform(0, 0.45) * SR); d = 0.04; c = bp(noise(d), 1400, 3800) * env(int(d * SR), 0.0005, 10) * (1 - k * 0.25)
+        x[st:st + len(c)] += c
+    return x
+def riser(d=1.0, **_):
+    """tension riser into a hit: noise + tone sweeping up, growing"""
+    t = tt(d); k = (t / d) ** 2.2
+    tone = sweep(110, 440, d) * 0.4 + sweep(165, 660, d) * 0.25
+    return lp(bp(noise(d), 300, 3500) * 0.6 + tone, 4000) * k
+def braam(**_):
+    """the cinematic 'braam': massive low brass with an opening filter + sub, long tail"""
+    d = 3.0; t = tt(d); x = np.zeros(len(t))
+    for f, g in [(36.7, 1.0), (73.4, 0.8), (110.0, 0.5), (146.8, 0.3)]:
+        for h in range(1, 9): x += np.sin(2 * np.pi * f * h * t * (1 + 0.002 * h)) * g / h
+    e = np.minimum(1, t / 0.06) * np.exp(-t * 0.9)
+    cut = 300 + 1800 * np.exp(-t * 2.5)
+    y = np.zeros_like(x); b = 512
+    for i in range(0, len(x), b):
+        bb, aa = signal.butter(2, min(cut[i], SR / 2 - 100) / (SR / 2), 'low'); y[i:i + b] = signal.lfilter(bb, aa, x[i:i + b])
+    return np.tanh(y * e * 1.4) + np.sin(2 * np.pi * 36.7 * t) * e * 0.6
+
+FX = dict(step=step, pebble=pebble, riser=riser, braam=braam, inhale=inhale, heartbeat=heartbeat, whoosh=whoosh, slide=slide, pop=pop, plop=plop, gulp=gulp, boing=boing, bubbles=bubbles, sizzle=sizzle,
           sparkle=sparkle, thud=thud, slam=slam, tock=tock, zip=zip_, alarm=alarm)
-LEVEL = dict(inhale=-15, heartbeat=-8, whoosh=-17, slide=-19, pop=-14, plop=-15, gulp=-11, boing=-15, bubbles=-21, sizzle=-18, sparkle=-17,
+LEVEL = dict(step=-20, pebble=-24, riser=-14, braam=-7, inhale=-15, heartbeat=-8, whoosh=-17, slide=-19, pop=-14, plop=-15, gulp=-11, boing=-15, bubbles=-21, sizzle=-18, sparkle=-17,
              thud=-11, slam=-9, tock=-18, zip=-14, alarm=-17)
 
 
@@ -133,6 +161,107 @@ def music_tension():
     x = lp(x, 2200); fade = np.ones(N); fo = int(1.5 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.8 * SR); fade[:fi] *= np.linspace(0, 1, fi)
     return x / (np.abs(x).max() + 1e-9) * fade
 
+# ---------- cinematic score + ambience, driven by the per-shot 'bed' cues ----------
+def reverb(x, sec=2.2, seed=3):
+    r = np.random.default_rng(seed); n = int(sec * SR); ir = r.standard_normal(n) * np.exp(-np.linspace(0, 7, n)); ir = lp(ir, 4000); ir /= np.sqrt((ir ** 2).sum())
+    return signal.fftconvolve(x, ir)[:len(x)]
+def smooth(w, sec=0.6):
+    k = max(1, int(sec * SR / 64)); w2 = w[::64]; w2 = np.convolve(w2, np.ones(k) / k, mode='same'); return np.interp(np.arange(len(w)), np.arange(len(w2)) * 64, w2)
+def pluck(f, d, bright=1.0):
+    t = tt(d); x = sum(np.sin(2 * np.pi * f * h * t) * np.exp(-t * (1.2 + h * 0.9 / bright)) / h for h in range(1, 11))
+    return np.tanh(x * 1.3) * np.minimum(1, t / 0.003)
+def strings(freqs, d, att=0.8):
+    t = tt(d); x = sum(sum(np.sin(2 * np.pi * f * dt * h * t + h) / h for h in range(1, 6)) for f in freqs for dt in (0.997, 1.0, 1.004))
+    e = np.minimum(1, t / att) * np.minimum(1, (d - t) / 0.8); return lp(x * e, 1400)
+def place(x, seg, st):
+    n = min(len(seg), len(x) - st)
+    if n > 0: x[st:st + n] += seg[:n]
+
+def stem_tanpura():   # Pa Sa Sa Sa, the drone of Indian music
+    x = np.zeros(N); seq = [110.0, 146.83, 146.83, 73.42]; k = 0
+    for st in np.arange(0, DUR, 0.95): place(x, pluck(seq[k % 4], 3.2, 1.6) * 0.5, int(st * SR)); k += 1
+    return lp(x, 2600)
+def stem_calm():      # D minor strings: Dm  Bb  F  C, 4 s each
+    x = np.zeros(N); ch = [[73.42, 146.83, 174.61, 220.0], [58.27, 116.54, 146.83, 174.61], [87.31, 174.61, 220.0, 261.63], [65.41, 130.81, 164.81, 196.0]]
+    for b, st in enumerate(np.arange(0, DUR, 4.0)): place(x, strings(ch[b % 4], 4.6, 1.2) * 0.25, int(st * SR))
+    return x
+def stem_tension():   # low drone with beating + staccato ostinato on D at 100 bpm
+    t = np.arange(N) / SR; x = (np.sin(2 * np.pi * 36.71 * t) + 0.7 * np.sin(2 * np.pi * 73.42 * t) + 0.5 * np.sin(2 * np.pi * 73.9 * t) + 0.3 * np.sin(2 * np.pi * 110.4 * t)) * 0.35
+    x = lp(x, 400); e8 = 60 / 100 / 2; pat = [73.42, 73.42, 87.31, 73.42, 77.78, 73.42, 87.31, 98.0]
+    for k, st in enumerate(np.arange(0, DUR, e8)): place(x, lp(pluck(pat[k % 8], 0.3, 0.7), 900) * 0.45, int(st * SR))
+    return x
+def drum(f0=58):
+    d = 0.7; t = tt(d); x = np.sin(2 * np.pi * (f0 + 70 * np.exp(-t * 35)) * t) * np.exp(-t * 6) + lp(noise(d), 900) * np.exp(-t * 30) * 0.5
+    return np.tanh(x * 1.5)
+def stem_climax():    # dhol / taiko pattern at 100 bpm
+    x = np.zeros(N); beat = 0.6; pat = [(0, 1.0, 55), (1.5, 0.6, 70), (2, 0.9, 55), (3, 0.7, 62), (3.5, 0.5, 80)]
+    for bar in np.arange(0, DUR, beat * 4):
+        for off, g, f in pat: place(x, drum(f) * g, int((bar + off * beat) * SR))
+    return x
+def stem_resolve():   # warm D major + a bansuri-like phrase
+    x = np.zeros(N)
+    for b, st in enumerate(np.arange(0, DUR, 4.0)): place(x, strings([73.42, 146.83, 185.0, 220.0] if b % 2 == 0 else [98.0, 196.0, 246.94, 293.66], 4.6, 1.5) * 0.22, int(st * SR))
+    mel = [(440.0, 1.0), (369.99, 0.5), (329.63, 0.5), (293.66, 2.0)]
+    for st in np.arange(0, DUR, 8.0):
+        o = st
+        for f, d in mel:
+            t = tt(d + 0.3); v = np.sin(2 * np.pi * f * t + 0.004 * f * np.sin(2 * np.pi * 5 * t)) * np.minimum(1, t / 0.08) * np.exp(-t * 0.8) * 0.18
+            place(x, lp(v + bp(noise(d + 0.3), f, min(f * 3, 4000)) * 0.02, 3000), int(o * SR)); o += d
+    return x
+def stem_shepard():   # endless rising tone (Nolan's Shepard tone) under climbs
+    t = np.arange(N) / SR; x = np.zeros(N); P = 8.0
+    for k in range(6):
+        ph = ((t / P) + k / 6) % 1; f = 55 * 2 ** (ph * 6); a = np.exp(-((ph - 0.5) ** 2) / 0.05)
+        x += np.sin(2 * np.pi * np.cumsum(f) / SR) * a
+    return lp(x, 2500) * 0.3
+def amb_layer(kind):
+    t = np.arange(N) / SR; base = lp(noise(DUR + 0.2)[:N], 380) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.13 * t) ** 2)
+    if kind == 'wind': return base * 1.2
+    if kind == 'snow': return bp(noise(DUR + 0.2)[:N], 500, 1400) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.2 * t) ** 2) + base
+    if kind == 'void': return np.sin(2 * np.pi * 41 * t) * 0.15
+    if kind == 'sea': return lp(noise(DUR + 0.2)[:N], 700) * (0.3 + 0.7 * np.sin(2 * np.pi * 0.1 * t) ** 4) * 1.4
+    if kind == 'rain': return bp(noise(DUR + 0.2)[:N], 700, 4000) * 0.9 + base * 0.4
+    x = base * 0.5
+    if kind in ('night', 'hut'):
+        for st in np.arange(0.3, DUR, 0.7):   # crickets: short pulsed chirps
+            if rng.random() < 0.7:
+                d = 0.18; tc = tt(d); c = np.sin(2 * np.pi * 3900 * tc) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 45 * tc))) * env(len(tc), 0.01, 3) * 0.12
+                place(x, c, int((st + rng.uniform(0, 0.3)) * SR))
+        if kind == 'hut':
+            for st in np.arange(0, DUR, 0.05):
+                if rng.random() < 0.12: place(x, lp(noise(0.01), 2500) * 0.4, int(st * SR))
+            x += lp(noise(DUR + 0.2)[:N], 150) * 0.6
+    if kind in ('village', 'hall'):
+        for st in np.arange(0.5, DUR, 1.3):   # birds
+            if rng.random() < (0.6 if kind == 'village' else 0.25):
+                f0 = rng.uniform(2200, 3400); b = sweep(f0, f0 * rng.uniform(1.1, 1.4), 0.08) * env(int(0.08 * SR), 0.005, 4) * 0.25
+                for r in range(int(rng.integers(1, 4))): place(x, b, int((st + r * 0.12) * SR))
+    if kind == 'fire':
+        x += lp(noise(DUR + 0.2)[:N], 300) * 0.8
+        for st in np.arange(0, DUR, 0.03):
+            if rng.random() < 0.2: place(x, bp(noise(0.015), 800, 3500) * 0.6, int(st * SR))
+    if kind == 'army':   # distant host: murmur + metal + horses' shuffle
+        m = sum(bp(noise(DUR + 0.2)[:N], f, f * 1.8) * (0.5 + 0.5 * np.sin(2 * np.pi * r * t + f)) for f, r in [(220, 0.31), (330, 0.47), (500, 0.23)])
+        x += m * 0.8
+        for st in np.arange(0, DUR, 0.4):
+            if rng.random() < 0.25: place(x, bp(noise(0.05), 1800, 4000) * env(int(0.05 * SR), 0.001, 8) * 0.3, int(st * SR))
+    return x
+
+def build_score():
+    beds = [c for c in cj['cues'] if c['type'] == 'bed']
+    if not beds: return None, None
+    lv = np.zeros(N); cl_ = np.zeros(N); amb_w = {}
+    for c in beds:
+        a, b = int(c['t'] * SR), min(N, int((c['t'] + c['dur']) * SR)); lv[a:b] = c['level']; cl_[a:b] = c.get('climb', 0)
+        amb_w.setdefault(c['amb'], np.zeros(N))[a:b] = 1
+    W = {k: smooth((lv == k).astype(float), 0.9) for k in range(5)}
+    music = (stem_tanpura() * (W[1] * 0.8 + W[2] * 0.35 + W[4] * 0.5) + stem_calm() * W[1] * 0.9 + stem_tension() * (W[2] + W[3]) * 0.9
+             + stem_climax() * W[3] * 0.8 + stem_resolve() * W[4] + stem_shepard() * smooth(cl_, 1.2) * 0.8 + amb_layer('void') * W[0] * 2)
+    music = music + reverb(music, 2.4) * 0.35
+    amb = sum(amb_layer(k) * smooth(w, 0.5) for k, w in amb_w.items())
+    fade = np.ones(N); fo = int(1.6 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.5 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+    return music * fade, amb * fade
+
 def load_audio(f):
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     a = np.frombuffer(out, dtype=np.float32).reshape(-1, 2).astype(np.float64); return a
@@ -147,8 +276,20 @@ if vf.exists():
     rms = np.sqrt(np.mean(voice ** 2) + 1e-12); voice *= db(-19) / rms
     mix += voice
 # music
-mus = script.get('music', 'none')
-if mus and mus != 'none':
+mus = script.get('music', 'score')
+duck = None
+if voice is not None:
+    lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9; duck = np.clip(lev * 3, 0, 1)
+if mus == 'score':
+    m, a = build_score()
+    if m is not None:
+        m = m / (np.sqrt(np.mean(m ** 2)) + 1e-9) * db(-27 if voice is not None else -21)
+        a = a / (np.sqrt(np.mean(a ** 2)) + 1e-9) * db(-33)
+        if duck is not None: m *= 1 - 0.5 * duck; a *= 1 - 0.3 * duck
+        mR = np.roll(m, int(0.011 * SR)); aR = np.roll(a, int(0.37 * SR))   # gentle stereo width (Haas) for score and air
+        mix[:, 0] += m * 0.6 + a * 0.6; mix[:, 1] += mR * 0.6 + aR * 0.6
+    mus = 'score (cinematic, by shot)'
+elif mus and mus != 'none':
     m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
@@ -166,6 +307,7 @@ def sample(name):
         _cache[name] = load_audio(f).mean(1) if f.exists() else None
     return _cache[name]
 for c in cj['cues']:
+    if c['type'] == 'bed': continue
     smp = sample(c['type'])
     if smp is not None:                       # recorded-style effect from sfx/ (same levels as the Pratapgad reel)
         x = smp / (np.abs(smp).max() + 1e-9) * db(-10) * c.get('gain', 0.5) * 1.6

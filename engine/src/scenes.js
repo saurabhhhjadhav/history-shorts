@@ -121,7 +121,7 @@ const SCENES = {
               trishul: `<g transform="translate(0,350) scale(0.75)">${trishulSVG()}</g>`, gada: `<g transform="translate(0,200) rotate(20) scale(0.9)">${gadaSVG()}</g>`,
               conch: `<g transform="scale(3)">${S('M-80,0 C-80,-70 60,-90 100,-20 C120,20 80,60 20,60 C-40,60 -80,40 -80,0 Z', '#fbf6ea')}${ln('M-40,0 C0,-30 50,-30 80,-10', 3, '#c9b48a')}</g>`,
               flute: `<g transform="rotate(-20) scale(1.8)">${S('M-260,-12 L260,-12 L260,12 L-260,12 Z', '#8a5a2a')}${[-150, -100, -50, 0, 50].map((x) => circ(x, 0, 5, OL, 'none', 0)).join('')}${S('M180,-30 C200,-70 240,-80 250,-40 C240,-20 210,-10 190,-10 Z', '#1f6aa8')}</g>`,
-              crown: `<g transform="translate(0,250) scale(2.2)">${mukut({ hair: '#1c120c', turbanColor: GOLD }, false)}</g>`, pot: potSVG(0, 0, 2.6) }[p.kind] || '';
+              crown: `<g transform="translate(0,250) scale(2.2)">${mukut({ hair: '#1c120c', turbanColor: GOLD }, false)}</g>`, pot: potSVG(0, 0, 2.6) }[p.kind] || (typeof CUSTOM_PROPS !== 'undefined' && CUSTOM_PROPS[p.kind] ? (() => { try { return CUSTOM_PROPS[p.kind](t); } catch (e) { return ''; } })() : '');
             return darkBg() + `<g transform="translate(540,900) scale(${sc})">${body}</g>` + gl; } } },
       cues: [[Math.max(0, (g ?? 0.9)), 'flash', { gain: 0.35 }]] };
   },
@@ -315,6 +315,19 @@ const SCENES = {
           circ(120, -70, 70, '#e9b07a', OL, 4) + ln('M92,-74 C100,-66 110,-66 116,-74', 4) + ln('M128,-74 C134,-66 144,-66 150,-74', 4) + ln('M112,-40 C120,-34 128,-34 134,-40', 4) +
           ln('M-150,20 C-60,60 60,60 170,10', 5, '#d8c8a0') + '</g>'); },
       cues: [] };
+  },
+  /** a rider on a galloping horse (or a riderless horse). who (rider, or none), horse (coat colour: "#9aa4b4" Chetak blue-grey, "#f2ece0" white, "#6a3a1e" brown, "#2a2420" black),
+   *  set, shot (follow = camera tracks / wide = crosses the frame), pace (gallop/stand), dir (right/left), jumpAt word (leaps, e.g. Chetak over the stream) */
+  ride(p, c) {
+    const run = p.pace !== 'stand', shot = p.shot || 'follow', dir = p.dir === -1 || p.dir === 'left' ? -1 : 1, J = c.at(p.jumpAt), rider = p.who && p.who !== 'none' ? castOf(p.who) : null;
+    return { note: `ride ${p.who || 'horse'}${J != null ? ' (jump)' : ''}`, flash: p.flash,
+      draw: (lt, d, t) => { const x = shot === 'wide' ? (dir > 0 ? -300 + (1680 * lt) / Math.max(d, 1) : 1380 - (1680 * lt) / Math.max(d, 1)) : 520;
+        const jy = J != null ? -Math.sin(Math.PI * cl((lt - J) / 0.8)) * 260 : 0;
+        let o = cam(1.08, 540, 900, setByName(p.set || 'haldighati', t, p)) + groundStrip(run ? t * dir : 0, 1100, p.ground || '#7a6a4a', 1500);
+        if (run) for (let i = 0; i < 4; i++) { const q = (t * 3 + i / 4) % 1; o += `<circle cx="${x - dir * (200 + q * 220)}" cy="${1480 - q * 40}" r="${26 + q * 50}" fill="#e0c89a" opacity="${0.5 * (1 - q)}"/>`; }
+        o += `<g transform="translate(${x},0) scale(${dir},1) translate(${-x},0)">${horseSVG(x, 1500 + jy, 1.05, t * 11, p.horse || '#9aa4b4', run, rider)}</g>`;
+        return o + overlay(p.overlay, t); },
+      cues: [[0.05, 'whoosh', { gain: 0.3 }], ...(J != null ? [[J, 'whoosh', { gain: 0.6 }], [J + 0.8, 'thud', { gain: 0.8 }]] : [])] };
   },
   /** the thumbnail (rendered with ?cover=1). title, sub, left + right (face-off) or who (hero), set */
   cover(p) {
