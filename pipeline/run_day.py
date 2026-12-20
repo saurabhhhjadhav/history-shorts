@@ -214,6 +214,20 @@ def test_render(ep):
     return sorted(set(errs))[:12] or [out[-1500:]]
 
 
+def posted_today(state):
+    """True when the scheduled episode (day next_day-1) was uploaded earlier today, by the Indian date.
+    Manual runs with a chosen day (tests) never count."""
+    import datetime as _dt
+    ist = _dt.timezone(_dt.timedelta(hours=5, minutes=30))
+    today = _dt.datetime.now(ist).date()
+    for e in reversed(state.get('log', [])):
+        if e.get('day') != state.get('next_day', 1) - 1: continue
+        try: at = _dt.datetime.strptime(e['at'], '%Y-%m-%d %H:%M UTC').replace(tzinfo=_dt.timezone.utc)
+        except (KeyError, ValueError): continue
+        if at.astimezone(ist).date() == today: return True
+    return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--day', type=int); ap.add_argument('--audio'); ap.add_argument('--estimate', action='store_true')
@@ -222,6 +236,9 @@ def main():
     ap.add_argument('--episode', help='render this episode JSON file (demo/test): never uploads, never changes progress')
     a = ap.parse_args()
     state = json.loads(STATE.read_text()) if STATE.exists() else {'next_day': 1, 'log': []}
+    if not a.day and not a.episode and not a.no_upload and not a.estimate and posted_today(state):
+        print(f"[run_day] Day {state['next_day'] - 1} was already posted today (IST). Nothing to do: this is the 10 AM retry or a repeat run.")
+        return
     day = a.day or state['next_day']
     epf = ROOT / 'episodes' / f'day-{day:03d}.json'
     if a.episode:

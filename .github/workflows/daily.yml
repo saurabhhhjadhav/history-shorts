@@ -3,6 +3,7 @@ name: Daily history short
 on:
   schedule:
     - cron: '30 3 * * *'        # 03:30 UTC = 09:00 IST, every day
+    - cron: '30 4 * * *'        # 04:30 UTC = 10:00 IST: retry. Does nothing if today's video was already posted.
   workflow_dispatch:
     inputs:
       day:
@@ -21,7 +22,7 @@ permissions:
 
 concurrency:
   group: daily-short
-  cancel-in-progress: false
+  cancel-in-progress: false   # a late 9 AM run and the 10 AM retry queue up, never run at the same time
 
 jobs:
   make:
@@ -41,6 +42,7 @@ jobs:
       DRIVE_FOLDER_NAME: ${{ vars.DRIVE_FOLDER_NAME || 'Shorts Channels/Itihaas ki Kahaniyan/Ready to post' }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # newest progress, even for a run that waited in the queue
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - uses: actions/setup-python@v5
