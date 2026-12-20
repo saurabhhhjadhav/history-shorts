@@ -29,13 +29,20 @@ def folder_id(svc, path):
     return parent
 
 
+def fit_prop(key, value):
+    """Drive limits each property to 124 bytes of UTF-8, key + value together. Hindi letters take 3 bytes each,
+    so cut by bytes (never in the middle of a letter). The full title is still the file name and in the description."""
+    room = 124 - len(key.encode()) - 4
+    return value.encode()[:room].decode('utf-8', 'ignore')
+
+
 def upload(path, fallback_name, title, description, tags):
     svc = service()
     fid = folder_id(svc, os.environ.get('DRIVE_FOLDER_NAME') or 'Shorts Channels/Itihaas ki Kahaniyan/Ready to post')
     name = (title or fallback_name).replace('/', '-').strip()
     if name.lower().endswith('.mp4'): name = name[:-4]   # file name = YouTube title (no extension)
     body = {'name': name, 'parents': [fid], 'description': description,
-            'properties': {'yt_title': (title or '')[:100], 'tags': ','.join(tags)[:100]}}
+            'properties': {'yt_title': fit_prop('yt_title', title or ''), 'tags': fit_prop('tags', ','.join(tags))}}
     f = svc.files().create(body=body, media_body=MediaFileUpload(str(path), mimetype='video/mp4', resumable=True), fields='id,webViewLink').execute()
     return f['webViewLink']
 
