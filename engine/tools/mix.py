@@ -10,7 +10,7 @@ track, any format ffmpeg reads). The music ducks under the voice.
 Sound rules (STYLE.md): every effect is soft and rounded, nothing above ~5 kHz, no ticks / hats / glitches / beeps.
 Cue types: whip stamp burst boom paper flash tank string pen (samples) · whoosh slide pop plop gulp boing bubbles sizzle sparkle thud slam tock zip alarm  (+ gain, dur)
 """
-import json, subprocess, sys
+import json, os, subprocess, sys
 from pathlib import Path
 import numpy as np
 from scipy import signal
@@ -21,6 +21,9 @@ SR = 48000
 rng = np.random.default_rng(11)
 cj = json.loads((P / 'data/cues.json').read_text())
 script = json.loads((P / 'script.json').read_text())
+# Score, ambience and effects sit this many dB lower than before (voice unchanged), so a song added in the
+# Instagram / YouTube app plays clearly under the narration. 0 = the original balance.
+BED_DB = float(os.environ.get('MIX_BED_DB', script.get('bed_db', -7)))
 DUR = float(cj['duration'])
 N = int(DUR * SR) + SR // 10
 
@@ -286,6 +289,7 @@ if mus == 'score':
         m = m / (np.sqrt(np.mean(m ** 2)) + 1e-9) * db(-27 if voice is not None else -21)
         a = a / (np.sqrt(np.mean(a ** 2)) + 1e-9) * db(-33)
         if duck is not None: m *= 1 - 0.5 * duck; a *= 1 - 0.3 * duck
+        m = m * db(BED_DB); a = a * db(BED_DB)
         mR = np.roll(m, int(0.011 * SR)); aR = np.roll(a, int(0.37 * SR))   # gentle stereo width (Haas) for score and air
         mix[:, 0] += m * 0.6 + a * 0.6; mix[:, 1] += mR * 0.6 + aR * 0.6
     mus = 'score (cinematic, by shot)'
@@ -293,7 +297,7 @@ elif mus and mus != 'none':
     m = music_bed() if mus == 'bed' else music_tension() if mus == 'tension' else None
     if m is None:
         a = load_audio(P / mus)[:N]; m = np.zeros(N); m[:len(a)] = a.mean(1); m /= np.abs(m).max() + 1e-9
-    m = np.stack([m, m], 1) * db(-24 if voice is not None else -20)
+    m = np.stack([m, m], 1) * db((-24 if voice is not None else -20) + BED_DB)
     if voice is not None:                                                        # duck under the voice
         lev = np.abs(voice.mean(1)); lev = signal.lfilter([1 - 0.9995], [1, -0.9995], lev); lev /= lev.max() + 1e-9
         m *= (1 - 0.55 * np.clip(lev * 3, 0, 1))[:, None]
@@ -316,6 +320,7 @@ for c in cj['cues']:
         if not fn: print('unknown cue type, skipped:', c['type']); continue
         x = fn(**({'d': c['dur']} if c.get('dur') else {}))
         x = lp(x, 5000) * db(LEVEL[c['type']]) * c.get('gain', 1.0) / (np.abs(x).max() + 1e-9) * 0.9
+    x = x * db(BED_DB)
     i = int(c['t'] * SR); n = min(len(x), N - i)
     if n > 0 and i >= 0: pan = c.get('pan', 0.0); mix[i:i + n, 0] += x[:n] * (1 - max(0, pan)); mix[i:i + n, 1] += x[:n] * (1 + min(0, pan))
 # master: gentle soft-clip, peak -1 dBFS
