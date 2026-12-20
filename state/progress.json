@@ -1,5 +1,5 @@
 {
- "next_day": 1,
+ "next_day": 2,
  "log": [
   {
    "day": 30,
@@ -9,6 +9,15 @@
    "niche": false,
    "at": "2026-12-19 20:49 UTC",
    "drive": "https://drive.google.com/file/d/1x4nG_r9FcwmfUh976rwZmkPhgaDk73gU/view?usp=drivesdk"
+  },
+  {
+   "day": 1,
+   "topic": "Arjun drops his bow: the moment the Gita began",
+   "event": "Gita Jayanti 2026",
+   "series": "Mahabharata",
+   "niche": false,
+   "at": "2026-12-20 05:07 UTC",
+   "drive": "https://drive.google.com/file/d/1Z_kKWujzThAjK1yMJxo2RDx1hhMk9kXv/view?usp=drivesdk"
   }
  ]
 }
