@@ -168,3 +168,15 @@ A full reference episode: `episodes/examples/pratapgad.json` (the original reel)
 ## Ending and niche episodes
 - **Do not write a "follow the channel" line.** The pipeline adds it automatically at the end of every episode, with an end card. Your last line is the story's punchline.
 - Field `"niche": true|false`: niche = a lesser-known story most viewers have never heard. Hook on the surprise, verify facts, name sources, and mark folk traditions as such ("कहते हैं").
+
+
+## EMOTIONAL STORY DESIGN (learned from a 1.2M-like reel; see docs/REFERENCE_NOTES.md; examples: day-003, day-004)
+Use it for stories with a human heart (a parent, a sacrifice, an outcast, a feared figure with a painful past).
+1. Hook = a paradox about ONE person: "जिस पिता ने पूरे देश को लड़ना सिखाया... उसी को अपने दोनों बेटे विदा करने पड़े".
+   First shot: extreme close-up of their eyes (talk shot='eyes'), then pull out (camera='pullout'), then their NAME as a bigtext label.
+2. Tell it through that person's feelings and relationships (father/son, wife, sister, guru), not only tactics.
+3. One-word bigtext labels at each emotional turn: बिछड़ना, आशीर्वाद, विदा, समर्पण, सम्मान.
+4. Hold the emotional beats: eyes shots with letterbox, fewer cuts there; keep action fast.
+5. End with the meaning viewers want to believe ("दुख को हिम्मत बना लेना"), then a COMMENT PROMPT line:
+   devotional ("कमेंट में लिखिए... वाहेगुरु / जय श्री राम / हर हर महादेव") or a question ("रायबाग़न सही थी या ग़लत? कमेंट करें").
+   The follow line is still added after it automatically.

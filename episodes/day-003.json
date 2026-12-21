@@ -1,9 +1,10 @@
 {
  "day": 3,
- "topic": "Battle of Chamkaur: forty Sikhs and the elder Sahibzade",
+ "topic": "Chamkaur 1704: a father sends his two sons into battle (Guru Gobind Singh ji)",
  "series": "Sikh history",
  "event": null,
  "niche": false,
+ "style": "emotional",
  "cast": {
   "guru": {
    "base": "shivaji",
@@ -62,12 +63,10 @@
   }
  },
  "cover": {
-  "title": "चालीस सिंह...|सामने हज़ारों",
-  "sub": "चमकौर की लड़ाई",
-  "left": "mughalGeneral",
-  "right": "guru",
-  "leftSet": "army",
-  "rightSet": "chamkaur"
+  "title": "एक पिता...|जिसने दोनों बेटे विदा किए",
+  "sub": "चमकौर · 1704",
+  "who": "guru",
+  "set": "chamkaurNight"
  },
  "sources": [
   "Battle of Chamkaur (December 1704): Sikh tradition and histories, e.g. Hari Ram Gupta, History of the Sikhs vol. 1",
@@ -75,21 +74,95 @@
  ],
  "lines": [
   {
-   "text": "Chaalis Singh. Ek kachchi garhi. Aur bahar... hazaaron ki Mughal fauj.",
-   "tts": "चालीस सिंह। एक कच्ची गढ़ी। और बाहर... हज़ारों की मुग़ल फ़ौज।",
-   "caps": "*चालीस सिंह | एक *कच्ची गढ़ी | *हज़ारों की फ़ौज",
+   "text": "Jis pita ne poore desh ko ladna sikhaaya... usi ko ek din, apne dono beton ko apne haathon se vida karna pada.",
+   "tts": "जिस पिता ने पूरे देश को लड़ना सिखाया... उसी को एक दिन, अपने दोनों बेटों को अपने हाथों से विदा करना पड़ा।",
+   "caps": "जिस *पिता ने | लड़ना *सिखाया | दोनों *बेटों को | *विदा करना पड़ा",
    "scenes": [
     {
-     "text": "४०",
-     "sub": "सिंह",
+     "who": "guru",
      "set": "chamkaurNight",
-     "camera": "crash",
-     "type": "bigtext"
+     "shot": "eyes",
+     "mood": "sad",
+     "talk": false,
+     "heartbeat": true,
+     "type": "talk"
     },
     {
-     "from": "kachchi",
+     "from": "usi",
+     "who": "guru",
      "set": "chamkaurNight",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "camera": "pullout",
+     "type": "talk"
+    },
+    {
+     "from": "vida",
+     "text": "गुरु गोबिंद सिंह जी",
+     "sub": "चमकौर, १७०४",
+     "set": "chamkaurNight",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Anandpur chhoot chuka tha. Sarsa nadi ki baadh mein, parivar bichhad gaya tha.",
+   "tts": "आनंदपुर छूट चुका था। सरसा नदी की बाढ़ में, परिवार बिछड़ गया था।",
+   "caps": "आनंदपुर *छूट चुका | सरसा की *बाढ़ | परिवार *बिछड़ गया",
+   "scenes": [
+    {
+     "set": "ghatRain",
+     "grade": "cold",
      "type": "place"
+    },
+    {
+     "from": "parivar",
+     "text": "बिछड़ना",
+     "set": "ghatRain",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Maa aur do chhote bete kahin aur. Saath bache bas do bade bete... Ajit Singh aur Jujhar Singh.",
+   "tts": "माँ और दो छोटे बेटे कहीं और। साथ बचे बस दो बड़े बेटे... अजीत सिंह और जुझार सिंह।",
+   "caps": "दो *छोटे बेटे | कहीं *और | *अजीत और जुझार",
+   "scenes": [
+    {
+     "set": "nightForest",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "Saath",
+     "left": "ajit",
+     "right": "jujhar",
+     "set": "chamkaur",
+     "talker": "none",
+     "leftMood": "calm",
+     "rightMood": "calm",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Chamkaur ki ek kachchi garhi. Andar chaalis Singh. Bahar... hazaaron ki Mughal fauj.",
+   "tts": "चमकौर की एक कच्ची गढ़ी। अंदर चालीस सिंह। बाहर... हज़ारों की मुग़ल फ़ौज।",
+   "caps": "एक *कच्ची गढ़ी | अंदर *चालीस सिंह | बाहर *हज़ारों",
+   "scenes": [
+    {
+     "set": "chamkaur",
+     "type": "place"
+    },
+    {
+     "from": "chaalis",
+     "text": "४०",
+     "sub": "सिंह",
+     "set": "chamkaur",
+     "type": "bigtext"
     },
     {
      "from": "hazaaron",
@@ -102,173 +175,89 @@
    ]
   },
   {
-   "text": "December, satrah sau chaar. Chamkaur. Guru Gobind Singh ji ghir chuke the.",
-   "tts": "दिसंबर, सत्रह सौ चार। चमकौर। गुरु गोबिंद सिंह जी घिर चुके थे।",
-   "caps": "*दिसंबर | *चमकौर | *गुरु जी | *घिर चुके थे",
+   "text": "Singh paanch paanch ke jathon mein bahar nikalte... aur laut kar nahi aate.",
+   "tts": "सिंह पाँच पाँच के जत्थों में बाहर निकलते... और लौट कर नहीं आते।",
+   "caps": "पाँच पाँच के *जत्थे | लौट कर *नहीं आते",
    "scenes": [
     {
-     "big": "१७०४",
-     "sub": "चमकौर, पंजाब",
-     "set": "chamkaur",
-     "type": "date"
-    },
-    {
-     "from": "Guru",
-     "who": "guru",
-     "set": "chamkaur",
-     "shot": "medium",
-     "mood": "calm",
-     "talk": false,
-     "type": "talk"
-    }
-   ]
-  },
-  {
-   "text": "Anandpur chhoot chuka tha. Sarsa nadi ki baadh mein parivar bichhad gaya tha.",
-   "tts": "आनंदपुर छूट चुका था। सरसा नदी की बाढ़ में परिवार बिछड़ गया था।",
-   "caps": "आनंदपुर *छूट चुका था | सरसा की *बाढ़ में | परिवार *बिछड़ गया",
-   "scenes": [
-    {
-     "text": "कुछ दिन पहले...",
-     "type": "timecard"
-    },
-    {
-     "from": "Sarsa",
-     "set": "ghatRain",
-     "grade": "cold",
-     "type": "place"
-    }
-   ]
-  },
-  {
-   "text": "Saath the bas do bade Sahibzade... Ajit Singh aur Jujhar Singh.",
-   "tts": "साथ थे बस दो बड़े साहिबज़ादे... अजीत सिंह और जुझार सिंह।",
-   "caps": "दो बड़े *साहिबज़ादे | *अजीत सिंह | *जुझार सिंह",
-   "scenes": [
-    {
-     "left": "ajit",
-     "right": "jujhar",
-     "set": "chamkaur",
-     "talker": "none",
-     "leftMood": "proud",
-     "rightMood": "calm",
-     "type": "duo"
-    }
-   ]
-  },
-  {
-   "text": "Mughal fauj ne garhi ko chaaron taraf se gher liya.",
-   "tts": "मुग़ल फ़ौज ने गढ़ी को चारों तरफ़ से घेर लिया।",
-   "caps": "*मुग़ल फ़ौज ने | *चारों तरफ़ | से *घेर लिया",
-   "scenes": [
-    {
-     "armyColor": "#2f6a4a",
-     "flagColor": "#2f6a4a",
-     "dense": 0.8,
-     "type": "march"
-    },
-    {
-     "from": "chaaron",
-     "set": "chamkaur",
-     "camera": "pullout",
-     "type": "place"
-    }
-   ]
-  },
-  {
-   "text": "Tab Singh paanch paanch ke jathon mein bahar nikle.",
-   "tts": "तब सिंह पाँच पाँच के जत्थों में बाहर निकले।",
-   "caps": "तब *सिंह | *पाँच पाँच | के *जत्थों में | बाहर *निकले",
-   "scenes": [
-    {
-     "who": "singh",
-     "set": "chamkaur",
-     "shot": "close",
-     "mood": "fierce",
-     "talk": false,
-     "type": "talk"
-    },
-    {
-     "from": "bahar",
      "kind": "sikh",
      "enemy": "#2f6a4a",
      "type": "charge"
-    }
-   ]
-  },
-  {
-   "text": "Har jatha ladta... aur laut kar nahi aata.",
-   "tts": "हर जत्था लड़ता... और लौट कर नहीं आता।",
-   "caps": "हर जत्था *लड़ता | लौट कर *नहीं आता",
-   "scenes": [
+    },
     {
+     "from": "laut",
      "kind": "sikh",
      "enemy": "#2f6a4a",
      "set": "chamkaur",
      "grade": "blood",
      "type": "battle"
-    },
-    {
-     "from": "laut",
-     "who": "guru",
-     "set": "chamkaur",
-     "shot": "close",
-     "mood": "sad",
-     "talk": false,
-     "type": "talk"
     }
    ]
   },
   {
-   "text": "Phir athaarah saal ke Ajit Singh aage aaye. Pita se aashirvaad liya.",
-   "tts": "फिर अठारह साल के अजीत सिंह आगे आए। पिता से आशीर्वाद लिया।",
-   "caps": "*अठारह साल | के *अजीत सिंह | पिता से *आशीर्वाद",
+   "text": "Tab athaarah saal ke Ajit Singh pita ke saamne aaye. Bole, ab meri baari.",
+   "tts": "तब अठारह साल के अजीत सिंह पिता के सामने आए। बोले, अब मेरी बारी।",
+   "caps": "अठारह साल के *अजीत | पिता के *सामने | अब मेरी *बारी",
    "scenes": [
     {
      "who": "ajit",
+     "pace": "walk",
      "set": "chamkaur",
-     "shot": "medium",
      "mood": "determined",
-     "talk": false,
-     "type": "talk"
-    },
-    {
-     "from": "Pita",
-     "left": "guru",
-     "right": "ajit",
-     "set": "chamkaur",
-     "talker": "none",
-     "leftMood": "proud",
-     "rightMood": "calm",
-     "type": "duo"
-    }
-   ]
-  },
-  {
-   "text": "Aur bahar nikle... jaise sher nikalta hai.",
-   "tts": "और बाहर निकले... जैसे शेर निकलता है।",
-   "caps": "और बाहर *निकले | जैसे *शेर निकलता है",
-   "scenes": [
-    {
-     "who": "ajit",
-     "pace": "run",
-     "set": "chamkaur",
-     "camera": "handheld",
-     "mood": "fierce",
      "type": "move"
     },
     {
-     "from": "jaise",
-     "kind": "sikh",
-     "enemy": "#2f6a4a",
-     "type": "charge"
+     "from": "Bole",
+     "who": "ajit",
+     "set": "chamkaur",
+     "shot": "close",
+     "mood": "determined",
+     "type": "talk"
     }
    ]
   },
   {
-   "text": "Woh lade. Aur veergati ko praapt hue.",
-   "tts": "वो लड़े। और वीरगति को प्राप्त हुए।",
-   "caps": "वो *लड़े | *वीरगति को | *प्राप्त हुए",
+   "text": "Ek pita jaanta tha, ye beta laut kar nahi aayega.",
+   "tts": "एक पिता जानता था, ये बेटा लौट कर नहीं आएगा।",
+   "caps": "एक पिता *जानता था | लौट कर *नहीं आएगा",
+   "scenes": [
+    {
+     "who": "guru",
+     "set": "chamkaur",
+     "shot": "eyes",
+     "mood": "sad",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Phir bhi Guru ji ne khud unhe shastra pehnaaye. Aur aashirvaad diya.",
+   "tts": "फिर भी गुरु जी ने ख़ुद उन्हें शस्त्र पहनाए। और आशीर्वाद दिया।",
+   "caps": "ख़ुद *शस्त्र पहनाए | और *आशीर्वाद",
+   "scenes": [
+    {
+     "giver": "guru",
+     "receiver": "ajit",
+     "set": "chamkaur",
+     "item": "#c0c8d8",
+     "at": "shastra",
+     "type": "gift"
+    },
+    {
+     "from": "aashirvaad",
+     "text": "आशीर्वाद",
+     "set": "chamkaur",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Ajit Singh sher ki tarah lade. Aur garhi ki deewar ke neeche... veergati ko praapt hue.",
+   "tts": "अजीत सिंह शेर की तरह लड़े। और गढ़ी की दीवार के नीचे... वीरगति को प्राप्त हुए।",
+   "caps": "*शेर की तरह | दीवार के *नीचे | *वीरगति",
    "scenes": [
     {
      "who": "ajit",
@@ -280,110 +269,124 @@
      "from": "veergati",
      "set": "chamkaurNight",
      "grade": "blood",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Upar se pita ne ye sab dekha. Aankh nahi jhuki.",
+   "tts": "ऊपर से पिता ने ये सब देखा। आँख नहीं झुकी।",
+   "caps": "ऊपर से *देखा | आँख *नहीं झुकी",
+   "scenes": [
+    {
+     "who": "guru",
+     "set": "chamkaurNight",
+     "shot": "close",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Tab chaudah saal ke Jujhar Singh aage aaye. Bhai gaya hai... main kaise ruk jaaun?",
+   "tts": "तब चौदह साल के जुझार सिंह आगे आए। भाई गया है... मैं कैसे रुक जाऊँ?",
+   "caps": "चौदह साल के *जुझार | भाई *गया है | कैसे *रुक जाऊँ?",
+   "scenes": [
+    {
+     "who": "jujhar",
+     "set": "chamkaurNight",
+     "shot": "close",
+     "mood": "determined",
+     "type": "talk"
+    },
+    {
+     "from": "Bhai",
+     "left": "guru",
+     "right": "jujhar",
+     "set": "chamkaurNight",
+     "talker": "right",
+     "leftMood": "sad",
+     "rightMood": "determined",
+     "type": "duo"
+    }
+   ]
+  },
+  {
+   "text": "Pita ne doosre bete ko bhi vida kiya.",
+   "tts": "पिता ने दूसरे बेटे को भी विदा किया।",
+   "caps": "दूसरे बेटे को *भी | *विदा",
+   "scenes": [
+    {
+     "who": "jujhar",
+     "pace": "walk",
+     "set": "chamkaurNight",
+     "mood": "determined",
+     "type": "move"
+    },
+    {
+     "from": "vida",
+     "text": "विदा",
+     "set": "chamkaurNight",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Jujhar Singh bhi ladte ladte shaheed hue. Ek hi shaam, dono bete.",
+   "tts": "जुझार सिंह भी लड़ते लड़ते शहीद हुए। एक ही शाम, दोनों बेटे।",
+   "caps": "लड़ते लड़ते *शहीद | एक ही *शाम | *दोनों बेटे",
+   "scenes": [
+    {
+     "kind": "sikh",
+     "enemy": "#2f6a4a",
+     "grade": "blood",
+     "type": "charge"
+    },
+    {
+     "from": "shaam",
+     "set": "chamkaurNight",
+     "grade": "cold",
      "letterbox": true,
      "type": "place"
     }
    ]
   },
   {
-   "text": "Chaudah saal ke Jujhar Singh ne dekha... aur kaha, ab meri baari.",
-   "tts": "चौदह साल के जुझार सिंह ने देखा... और कहा, अब मेरी बारी।",
-   "caps": "चौदह साल के *जुझार | और *कहा | अब मेरी *बारी",
-   "scenes": [
-    {
-     "who": "jujhar",
-     "set": "chamkaur",
-     "shot": "close",
-     "mood": "determined",
-     "type": "talk"
-    }
-   ]
-  },
-  {
-   "text": "Guru ji ne khud unhe taiyaar kiya... aur vida kiya.",
-   "tts": "गुरु जी ने ख़ुद उन्हें तैयार किया... और विदा किया।",
-   "caps": "गुरु जी ने *ख़ुद | उन्हें *तैयार किया | और *विदा किया",
-   "scenes": [
-    {
-     "left": "guru",
-     "right": "jujhar",
-     "set": "chamkaur",
-     "talker": "none",
-     "leftMood": "proud",
-     "rightMood": "determined",
-     "type": "duo"
-    },
-    {
-     "from": "vida",
-     "who": "jujhar",
-     "pace": "walk",
-     "set": "chamkaur",
-     "mood": "determined",
-     "type": "move"
-    }
-   ]
-  },
-  {
-   "text": "Jujhar Singh bhi ladte ladte shaheed hue.",
-   "tts": "जुझार सिंह भी लड़ते लड़ते शहीद हुए।",
-   "caps": "*जुझार सिंह | भी *लड़ते लड़ते | *शहीद हुए",
-   "scenes": [
-    {
-     "kind": "sikh",
-     "enemy": "#2f6a4a",
-     "type": "charge"
-    },
-    {
-     "from": "shaheed",
-     "set": "chamkaurNight",
-     "grade": "blood",
-     "type": "place"
-    }
-   ]
-  },
-  {
-   "text": "Ek hi din, ek pita ne apne do bete waar diye.",
-   "tts": "एक ही दिन, एक पिता ने अपने दो बेटे वार दिए।",
-   "caps": "एक ही *दिन | एक *पिता ने | दो बेटे *वार दिए",
+   "text": "Aur us raat Guru ji ne kya kaha? Unhone shukr kiya. Ki ye bete Waheguru ki amaanat the... laut gaye.",
+   "tts": "और उस रात गुरु जी ने क्या कहा? उन्होंने शुक्र किया। कि ये बेटे वाहेगुरु की अमानत थे... लौट गए।",
+   "caps": "*गुरु जी | ने *क्या कहा? | उन्होंने *शुक्र किया | वाहेगुरु की *अमानत",
    "scenes": [
     {
      "who": "guru",
      "set": "chamkaurNight",
      "shot": "eyes",
-     "mood": "proud",
+     "mood": "calm",
      "talk": false,
-     "letterbox": true,
-     "heartbeat": true,
      "type": "talk"
-    }
-   ]
-  },
-  {
-   "text": "Raat ko, Khalsa ke hukum par, Guru ji garhi se nikle... taaki ladai zinda rahe.",
-   "tts": "रात को, ख़ालसा के हुक्म पर, गुरु जी गढ़ी से निकले... ताकि लड़ाई ज़िंदा रहे।",
-   "caps": "ख़ालसा के *हुक्म पर | गढ़ी से *निकले | लड़ाई *ज़िंदा रहे",
-   "scenes": [
-    {
-     "set": "chamkaurNight",
-     "camera": "pushin",
-     "type": "place"
     },
     {
-     "from": "garhi",
-     "who": "guru",
-     "pace": "walk",
-     "set": "nightForest",
-     "mood": "determined",
-     "type": "move"
+     "from": "Waheguru",
+     "set": "gurdwara",
+     "grade": "gold",
+     "type": "place"
     }
    ]
   },
   {
-   "text": "Chamkaur aaj bhi kehta hai... hausla ginti se nahi naapa jaata.",
-   "tts": "चमकौर आज भी कहता है... हौसला गिनती से नहीं नापा जाता।",
-   "caps": "*चमकौर | *हौसला | *गिनती से | *नहीं नापा जाता",
+   "text": "Dukh ko himmat bana lena... yahi tha Guru ka raasta.",
+   "tts": "दुख को हिम्मत बना लेना... यही था गुरु का रास्ता।",
+   "caps": "दुख को *हिम्मत | गुरु का *रास्ता",
    "scenes": [
     {
+     "text": "दुख → हिम्मत",
+     "set": "chamkaurNight",
+     "grade": "gold",
+     "type": "bigtext"
+    },
+    {
+     "from": "Guru",
      "who": "guru",
      "set": "chamkaur",
      "camera": "low",
@@ -392,11 +395,32 @@
      "type": "hero"
     }
    ]
+  },
+  {
+   "text": "In veer Sahibzaadon ko naman. Comment mein likhiye... Waheguru.",
+   "tts": "इन वीर साहिबज़ादों को नमन। कमेंट में लिखिए... वाहेगुरु।",
+   "caps": "वीर *साहिबज़ादों को नमन | कमेंट में *लिखिए | *वाहेगुरु",
+   "scenes": [
+    {
+     "set": "gurdwara",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Comment",
+     "text": "वाहेगुरु",
+     "sub": "कमेंट में लिखिए",
+     "set": "gurdwara",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
   }
  ],
  "post": {
-  "title": "चालीस सिंह vs हज़ारों की फ़ौज | चमकौर की लड़ाई #shorts",
-  "description": "दिसंबर 1704, चमकौर की कच्ची गढ़ी। गुरु गोबिंद सिंह जी, चालीस सिंह, और दो बड़े साहिबज़ादे: बाबा अजीत सिंह और बाबा जुझार सिंह। 🙏\n#Chamkaur #Sahibzade #GuruGobindSinghJi #SikhHistory #shorts",
+  "title": "एक पिता, जिसने एक शाम में दोनों बेटे विदा किए | चमकौर 1704 #shorts",
+  "description": "चमकौर की कच्ची गढ़ी, दिसंबर 1704। गुरु गोबिंद सिंह जी ने अपने हाथों से बाबा अजीत सिंह और बाबा जुझार सिंह को युद्ध के लिए तैयार किया। कमेंट में लिखिए: वाहेगुरु 🙏\n#Chamkaur #Sahibzade #GuruGobindSinghJi #VeerBaalDiwas #SikhHistory #shorts",
   "tags": [
    "Chamkaur",
    "Sahibzade",
