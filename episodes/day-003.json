@@ -36,6 +36,24 @@
    "trim": "#e2b13c",
    "iris": "#3a2210"
   },
+  "karnaStudent": {
+   "base": "karna",
+   "broad": true,
+   "kavach": true,
+   "armor": false,
+   "bareArms": true,
+   "moustache": false,
+   "browUp": 2,
+   "skin": "#d99a62",
+   "skinShade": "#b87a44",
+   "cloth": "#e8803a",
+   "clothShade": "#c0601a",
+   "trim": "#e2b13c",
+   "iris": "#3a2210",
+   "turban": "jata",
+   "hair": "#1c120c",
+   "mark": "urdhva"
+  },
   "surya": {
    "base": "vishnu",
    "skin": "#f2b45a",
@@ -257,7 +275,7 @@
    "scenes": [
     {
      "who": "radha",
-     "set": "village",
+     "set": "river",
      "mood": "smile",
      "shot": "medium",
      "type": "hold"
@@ -265,7 +283,7 @@
     {
      "from": "Radhey",
      "text": "राधेय",
-     "set": "village",
+     "set": "river",
      "grade": "warm",
      "type": "bigtext"
     }
@@ -318,7 +336,7 @@
    "caps": "ख़ून *बहता रहा | कर्ण *हिला नहीं | गुरु की *नींद",
    "scenes": [
     {
-     "who": "karnaPlain",
+     "who": "karnaStudent",
      "set": "tapasya",
      "shot": "eyes",
      "mood": "sad",
