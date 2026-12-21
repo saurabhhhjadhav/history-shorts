@@ -1,388 +1,433 @@
 {
  "day": 5,
- "topic": "The bow that 5000 men pulled: Ram breaks Shiva's bow",
- "series": "Ramayana",
+ "topic": "Chamkaur 1704: a father sends his two sons into battle (Guru Gobind Singh ji)",
+ "series": "Sikh history",
  "event": null,
  "niche": false,
+ "style": "emotional",
  "cast": {
-  "janak": {
-   "base": "bhishma",
-   "cloth": "#e2b13c",
-   "clothShade": "#b8862a",
-   "turban": "mukut",
-   "turbanColor": "#e2b13c",
-   "beard": "full"
-  },
-  "vishwamitra": {
-   "base": "bhishma",
-   "cloth": "#e8803a",
-   "clothShade": "#c0601a",
-   "turban": "jata",
+  "guru": {
+   "base": "shivaji",
+   "cloth": "#f2ede0",
+   "clothShade": "#d8ceb8",
+   "turbanColor": "#ffb02a",
+   "turbanShade": "#c8801a",
    "beard": "full",
-   "hair": "#e8e4dc",
-   "mark": "tripundra"
+   "sash": "#1f2a6a",
+   "sashShade": "#141c4a",
+   "tilak": false,
+   "mark": null,
+   "pearls": true,
+   "earring": false
+  },
+  "singh": {
+   "mark": null,
+   "tilak": false,
+   "earring": false,
+   "base": "mavla",
+   "turban": "round",
+   "turbanColor": "#1f2a6a",
+   "turbanShade": "#141c4a",
+   "cloth": "#2f3e8a",
+   "clothShade": "#1f2a6a",
+   "beard": "full",
+   "trim": "#ff8a1e"
+  },
+  "ajit": {
+   "mark": null,
+   "tilak": false,
+   "earring": false,
+   "base": "tanaji",
+   "beard": null,
+   "turban": "round",
+   "turbanColor": "#ff8a1e",
+   "turbanShade": "#c8601a",
+   "cloth": "#2f3e8a",
+   "clothShade": "#1f2a6a"
+  },
+  "jujhar": {
+   "mark": null,
+   "tilak": false,
+   "earring": false,
+   "base": "tanaji",
+   "beard": null,
+   "moustache": false,
+   "turban": "round",
+   "turbanColor": "#1f2a6a",
+   "turbanShade": "#141c4a",
+   "cloth": "#ff8a1e",
+   "clothShade": "#c8601a"
+  },
+  "mughalGeneral": {
+   "base": "afzal"
   }
  },
  "cover": {
-  "title": "5000 लोग खींचकर लाए...|राम ने तोड़ दिया",
-  "sub": "शिव धनुष · मिथिला",
-  "who": "ram",
-  "set": "palace"
+  "title": "एक पिता...|जिसने दोनों बेटे विदा किए",
+  "sub": "चमकौर · 1704",
+  "who": "guru",
+  "set": "chamkaurNight"
  },
  "sources": [
-  "Valmiki Ramayana, Bala Kanda, sargas 66-67 (Janaka's bow, the eight-wheeled cart, the breaking)"
+  "Battle of Chamkaur (December 1704): Sikh tradition and histories, e.g. Hari Ram Gupta, History of the Sikhs vol. 1",
+  "Government of India, Veer Baal Diwas background note"
  ],
  "lines": [
   {
-   "text": "Ek dhanush... jise paanch hazaar log kheench kar laaye.",
-   "tts": "एक धनुष... जिसे पाँच हज़ार लोग खींच कर लाए।",
-   "caps": "एक *धनुष | *पाँच हज़ार | लोग *खींच कर लाए",
+   "text": "Jis pita ne poore desh ko ladna sikhaaya... usi ko ek din, apne dono beton ko apne haathon se vida karna pada.",
+   "tts": "जिस पिता ने पूरे देश को लड़ना सिखाया... उसी को एक दिन, अपने दोनों बेटों को अपने हाथों से विदा करना पड़ा।",
+   "caps": "जिस *पिता ने | लड़ना *सिखाया | दोनों *बेटों को | *विदा करना पड़ा",
    "scenes": [
     {
-     "kind": "bow",
-     "camera": "pushin",
+     "who": "guru",
+     "set": "chamkaurNight",
+     "shot": "eyes",
+     "mood": "sad",
+     "talk": false,
      "heartbeat": true,
-     "type": "prop"
+     "type": "talk"
     },
     {
-     "from": "paanch",
-     "text": "५०००",
-     "sub": "लोग",
-     "set": "palace",
-     "type": "bigtext"
-    }
-   ]
-  },
-  {
-   "text": "Mithila ke Raja Janak ke paas tha Shiv ka dhanush.",
-   "tts": "मिथिला के राजा जनक के पास था शिव का धनुष।",
-   "caps": "*मिथिला | राजा *जनक | *शिव का धनुष",
-   "scenes": [
-    {
-     "set": "palace",
-     "type": "place"
-    },
-    {
-     "from": "Raja",
-     "who": "janak",
-     "set": "palace",
+     "from": "usi",
+     "who": "guru",
+     "set": "chamkaurNight",
      "shot": "medium",
      "mood": "calm",
      "talk": false,
-     "type": "talk"
-    }
-   ]
-  },
-  {
-   "text": "Aur unki beti Sita... jo hal chalaate samay dharti se mili thi.",
-   "tts": "और उनकी बेटी सीता... जो हल चलाते समय धरती से मिली थी।",
-   "caps": "उनकी बेटी *सीता | *हल चलाते समय | *धरती से मिली",
-   "scenes": [
-    {
-     "who": "sita",
-     "set": "palace",
-     "shot": "close",
-     "mood": "smile",
-     "talk": false,
+     "camera": "pullout",
      "type": "talk"
     },
     {
-     "from": "hal",
-     "text": "धरती की बेटी",
-     "set": "palace",
-     "grade": "flashback",
+     "from": "vida",
+     "text": "गुरु गोबिंद सिंह जी",
+     "sub": "चमकौर, १७०४",
+     "set": "chamkaurNight",
+     "grade": "gold",
      "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Janak ka pran tha: jo is dhanush par pratyancha chadha de, Sita usi ki.",
-   "tts": "जनक का प्रण था: जो इस धनुष पर प्रत्यंचा चढ़ा दे, सीता उसी की।",
-   "caps": "जनक का *प्रण | प्रत्यंचा *चढ़ा दे | सीता *उसी की",
+   "text": "Anandpur chhoot chuka tha. Sarsa nadi ki baadh mein, parivar bichhad gaya tha.",
+   "tts": "आनंदपुर छूट चुका था। सरसा नदी की बाढ़ में, परिवार बिछड़ गया था।",
+   "caps": "आनंदपुर *छूट चुका | सरसा की *बाढ़ | परिवार *बिछड़ गया",
    "scenes": [
     {
-     "set": "palace",
-     "grade": "gold",
+     "set": "ghatRain",
+     "grade": "cold",
      "type": "place"
     },
     {
-     "from": "pratyancha",
-     "kind": "bow",
-     "type": "prop"
-    }
-   ]
-  },
-  {
-   "text": "Kehte hain, isi dhanush se kabhi Shiv ne Daksh ke yagya mein devtaon ko dara diya tha.",
-   "tts": "कहते हैं, इसी धनुष से कभी शिव ने दक्ष के यज्ञ में देवताओं को डरा दिया था।",
-   "caps": "*कहते हैं | दक्ष के *यज्ञ में | देवताओं को *डरा दिया",
-   "scenes": [
-    {
-     "who": "shiva",
-     "set": "kailash",
-     "arms": "open",
-     "grade": "flashback",
-     "type": "divine"
-    },
-    {
-     "from": "Daksh",
-     "set": "tapasya",
-     "grade": "flashback",
-     "type": "place"
-    }
-   ]
-  },
-  {
-   "text": "Bade bade raja aaye. Koi use hila bhi nahi paaya.",
-   "tts": "बड़े बड़े राजा आए। कोई उसे हिला भी नहीं पाया।",
-   "caps": "बड़े बड़े *राजा | हिला भी *नहीं पाया",
-   "scenes": [
-    {
-     "armyColor": "#8a1f2a",
-     "flagColor": "#e2b13c",
-     "dense": 0.4,
-     "type": "march"
-    },
-    {
-     "from": "Koi",
-     "text": "नाकाम",
-     "set": "palace",
+     "from": "parivar",
+     "text": "बिछड़ना",
+     "set": "ghatRain",
      "grade": "cold",
      "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Phir ek din, rishi Vishwamitra ke saath do raajkumar aaye.",
-   "tts": "फिर एक दिन, ऋषि विश्वामित्र के साथ दो राजकुमार आए।",
-   "caps": "ऋषि *विश्वामित्र | दो *राजकुमार आए",
+   "text": "Maa aur do chhote bete kahin aur. Saath bache bas do bade bete... Ajit Singh aur Jujhar Singh.",
+   "tts": "माँ और दो छोटे बेटे कहीं और। साथ बचे बस दो बड़े बेटे... अजीत सिंह और जुझार सिंह।",
+   "caps": "दो *छोटे बेटे | कहीं *और | *अजीत और जुझार",
    "scenes": [
     {
-     "who": "vishwamitra",
-     "set": "palace",
-     "shot": "medium",
-     "mood": "calm",
-     "talk": false,
-     "type": "talk"
+     "set": "nightForest",
+     "grade": "cold",
+     "type": "place"
     },
     {
-     "from": "do",
-     "left": "lakshman",
-     "right": "ram",
-     "set": "palace",
+     "from": "Saath",
+     "left": "ajit",
+     "right": "jujhar",
+     "set": "chamkaur",
      "talker": "none",
-     "leftMood": "smile",
+     "leftMood": "calm",
      "rightMood": "calm",
      "type": "duo"
     }
    ]
   },
   {
-   "text": "Ram aur Lakshman.",
-   "tts": "राम और लक्ष्मण।",
-   "caps": "*राम और लक्ष्मण",
+   "text": "Chamkaur ki ek kachchi garhi. Andar chaalis Singh. Bahar... hazaaron ki Mughal fauj.",
+   "tts": "चमकौर की एक कच्ची गढ़ी। अंदर चालीस सिंह। बाहर... हज़ारों की मुग़ल फ़ौज।",
+   "caps": "एक *कच्ची गढ़ी | अंदर *चालीस सिंह | बाहर *हज़ारों",
    "scenes": [
     {
-     "who": "ram",
-     "set": "palace",
-     "flag": false,
-     "mood": "calm",
-     "type": "hero"
-    }
-   ]
-  },
-  {
-   "text": "Dhanush ko aath pahiyon wali gaadi par laaya gaya.",
-   "tts": "धनुष को आठ पहियों वाली गाड़ी पर लाया गया।",
-   "caps": "आठ *पहियों वाली | *गाड़ी पर",
-   "scenes": [
-    {
-     "armyColor": "#e8dcc0",
-     "flagColor": "#e2b13c",
-     "dense": 0.9,
-     "type": "march"
+     "set": "chamkaur",
+     "type": "place"
     },
     {
-     "from": "gaadi",
-     "kind": "bow",
-     "glintAt": "gaadi",
-     "type": "prop"
-    }
-   ]
-  },
-  {
-   "text": "Sabki saansein ruk gayin.",
-   "tts": "सबकी साँसें रुक गईं।",
-   "caps": "सबकी *साँसें | *रुक गईं",
-   "scenes": [
-    {
-     "who": "sita",
-     "set": "palace",
-     "shot": "eyes",
-     "mood": "worried",
-     "talk": false,
-     "letterbox": true,
-     "heartbeat": true,
-     "type": "talk"
-    }
-   ]
-  },
-  {
-   "text": "Ram aage badhe... aur dhanush ko aise uthaya jaise koi phool ho.",
-   "tts": "राम आगे बढ़े... और धनुष को ऐसे उठाया जैसे कोई फूल हो।",
-   "caps": "राम *आगे बढ़े | धनुष को *उठाया | जैसे कोई *फूल हो",
-   "scenes": [
-    {
-     "who": "ram",
-     "pace": "walk",
-     "set": "palace",
-     "mood": "calm",
-     "type": "move"
-    },
-    {
-     "from": "dhanush",
-     "kind": "bow",
-     "grade": "gold",
-     "type": "prop"
-    }
-   ]
-  },
-  {
-   "text": "Pratyancha chadhayi. Kheencha...",
-   "tts": "प्रत्यंचा चढ़ाई। खींचा...",
-   "caps": "*प्रत्यंचा चढ़ाई | *खींचा",
-   "scenes": [
-    {
-     "who": "ram",
-     "set": "palace",
-     "shot": "close",
-     "mood": "determined",
-     "talk": false,
-     "camera": "pushin",
-     "type": "talk"
-    }
-   ]
-  },
-  {
-   "text": "Aur dhanush beech se toot gaya!",
-   "tts": "और धनुष बीच से टूट गया!",
-   "caps": "और धनुष *बीच से | *टूट गया!",
-   "scenes": [
-    {
-     "set": "palace",
-     "at": "toot",
-     "type": "snap"
-    }
-   ]
-  },
-  {
-   "text": "Aisi garjana hui, jaise bijli giri ho. Log behosh ho gaye.",
-   "tts": "ऐसी गर्जना हुई, जैसे बिजली गिरी हो। लोग बेहोश हो गए।",
-   "caps": "ऐसी *गर्जना | जैसे *बिजली गिरी | लोग *बेहोश",
-   "scenes": [
-    {
-     "text": "गर्जना!",
-     "set": "palace",
-     "camera": "crash",
-     "grade": "gold",
+     "from": "chaalis",
+     "text": "४०",
+     "sub": "सिंह",
+     "set": "chamkaur",
      "type": "bigtext"
     },
     {
-     "from": "Log",
-     "set": "palace",
-     "grade": "cold",
+     "from": "hazaaron",
+     "who": "mughalGeneral",
+     "set": "army",
+     "army": "#2f6a4a",
+     "count": 5,
+     "type": "reveal"
+    }
+   ]
+  },
+  {
+   "text": "Singh paanch paanch ke jathon mein bahar nikalte... aur laut kar nahi aate.",
+   "tts": "सिंह पाँच पाँच के जत्थों में बाहर निकलते... और लौट कर नहीं आते।",
+   "caps": "पाँच पाँच के *जत्थे | लौट कर *नहीं आते",
+   "scenes": [
+    {
+     "kind": "sikh",
+     "enemy": "#2f6a4a",
+     "type": "charge"
+    },
+    {
+     "from": "laut",
+     "kind": "sikh",
+     "enemy": "#2f6a4a",
+     "set": "chamkaur",
+     "grade": "blood",
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "text": "Tab athaarah saal ke Ajit Singh pita ke saamne aaye. Bole, ab meri baari.",
+   "tts": "तब अठारह साल के अजीत सिंह पिता के सामने आए। बोले, अब मेरी बारी।",
+   "caps": "अठारह साल के *अजीत | पिता के *सामने | अब मेरी *बारी",
+   "scenes": [
+    {
+     "who": "ajit",
+     "pace": "walk",
+     "set": "chamkaur",
+     "mood": "determined",
+     "type": "move"
+    },
+    {
+     "from": "Bole",
+     "who": "ajit",
+     "set": "chamkaur",
+     "shot": "close",
+     "mood": "determined",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ek pita jaanta tha, ye beta laut kar nahi aayega.",
+   "tts": "एक पिता जानता था, ये बेटा लौट कर नहीं आएगा।",
+   "caps": "एक पिता *जानता था | लौट कर *नहीं आएगा",
+   "scenes": [
+    {
+     "who": "guru",
+     "set": "chamkaur",
+     "shot": "eyes",
+     "mood": "sad",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Phir bhi Guru ji ne khud unhe shastra pehnaaye. Aur aashirvaad diya.",
+   "tts": "फिर भी गुरु जी ने ख़ुद उन्हें शस्त्र पहनाए। और आशीर्वाद दिया।",
+   "caps": "ख़ुद *शस्त्र पहनाए | और *आशीर्वाद",
+   "scenes": [
+    {
+     "giver": "guru",
+     "receiver": "ajit",
+     "set": "chamkaur",
+     "item": "#c0c8d8",
+     "at": "shastra",
+     "type": "gift"
+    },
+    {
+     "from": "aashirvaad",
+     "text": "आशीर्वाद",
+     "set": "chamkaur",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Ajit Singh sher ki tarah lade. Aur garhi ki deewar ke neeche... veergati ko praapt hue.",
+   "tts": "अजीत सिंह शेर की तरह लड़े। और गढ़ी की दीवार के नीचे... वीरगति को प्राप्त हुए।",
+   "caps": "*शेर की तरह | दीवार के *नीचे | *वीरगति",
+   "scenes": [
+    {
+     "who": "ajit",
+     "set": "chamkaur",
+     "weapon": "sword",
+     "type": "attack"
+    },
+    {
+     "from": "veergati",
+     "set": "chamkaurNight",
+     "grade": "blood",
      "type": "place"
     }
    ]
   },
   {
-   "text": "Janak ne haath joda... Sita, Ram ki hui.",
-   "tts": "जनक ने हाथ जोड़ा... सीता, राम की हुई।",
-   "caps": "जनक ने *हाथ जोड़ा | सीता, *राम की हुई",
+   "text": "Upar se pita ne ye sab dekha. Aankh nahi jhuki.",
+   "tts": "ऊपर से पिता ने ये सब देखा। आँख नहीं झुकी।",
+   "caps": "ऊपर से *देखा | आँख *नहीं झुकी",
    "scenes": [
     {
-     "who": "janak",
-     "set": "palace",
-     "shot": "medium",
-     "mood": "smile",
+     "who": "guru",
+     "set": "chamkaurNight",
+     "shot": "close",
+     "mood": "proud",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Tab chaudah saal ke Jujhar Singh aage aaye. Bhai gaya hai... main kaise ruk jaaun?",
+   "tts": "तब चौदह साल के जुझार सिंह आगे आए। भाई गया है... मैं कैसे रुक जाऊँ?",
+   "caps": "चौदह साल के *जुझार | भाई *गया है | कैसे *रुक जाऊँ?",
+   "scenes": [
+    {
+     "who": "jujhar",
+     "set": "chamkaurNight",
+     "shot": "close",
+     "mood": "determined",
      "type": "talk"
     },
     {
-     "from": "Sita",
-     "left": "sita",
-     "right": "ram",
-     "set": "palace",
-     "talker": "none",
-     "leftMood": "smile",
-     "rightMood": "smile",
-     "overlay": "petals",
+     "from": "Bhai",
+     "left": "guru",
+     "right": "jujhar",
+     "set": "chamkaurNight",
+     "talker": "right",
+     "leftMood": "sad",
+     "rightMood": "determined",
      "type": "duo"
     }
    ]
   },
   {
-   "text": "Sandesh Ayodhya gaya. Raja Dashrath baraat lekar Mithila aaye.",
-   "tts": "संदेश अयोध्या गया। राजा दशरथ बारात लेकर मिथिला आए।",
-   "caps": "संदेश *अयोध्या गया | राजा *दशरथ | *बारात लेकर",
+   "text": "Pita ne doosre bete ko bhi vida kiya.",
+   "tts": "पिता ने दूसरे बेटे को भी विदा किया।",
+   "caps": "दूसरे बेटे को *भी | *विदा",
    "scenes": [
     {
-     "set": "ayodhya",
-     "type": "place"
+     "who": "jujhar",
+     "pace": "walk",
+     "set": "chamkaurNight",
+     "mood": "determined",
+     "type": "move"
     },
     {
-     "from": "Raja",
-     "armyColor": "#ffd35a",
-     "flagColor": "#ff8a1e",
-     "dense": 0.5,
-     "type": "march"
+     "from": "vida",
+     "text": "विदा",
+     "set": "chamkaurNight",
+     "grade": "cold",
+     "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Aur ek nahi, chaar vivaah hue. Ram aur Sita, Lakshman aur Urmila, Bharat aur Mandavi, Shatrughna aur Shrutakirti.",
-   "tts": "और एक नहीं, चार विवाह हुए। राम और सीता, लक्ष्मण और उर्मिला, भरत और मांडवी, शत्रुघ्न और श्रुतकीर्ति।",
-   "caps": "एक नहीं, *चार विवाह | *राम और सीता | *लक्ष्मण और उर्मिला | *भरत और मांडवी | *शत्रुघ्न और श्रुतकीर्ति",
+   "text": "Jujhar Singh bhi ladte ladte shaheed hue. Ek hi shaam, dono bete.",
+   "tts": "जुझार सिंह भी लड़ते लड़ते शहीद हुए। एक ही शाम, दोनों बेटे।",
+   "caps": "लड़ते लड़ते *शहीद | एक ही *शाम | *दोनों बेटे",
    "scenes": [
     {
-     "text": "चार विवाह",
-     "set": "palace",
+     "kind": "sikh",
+     "enemy": "#2f6a4a",
+     "grade": "blood",
+     "type": "charge"
+    },
+    {
+     "from": "shaam",
+     "set": "chamkaurNight",
+     "grade": "cold",
+     "letterbox": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Aur us raat Guru ji ne kya kaha? Unhone shukr kiya. Ki ye bete Waheguru ki amaanat the... laut gaye.",
+   "tts": "और उस रात गुरु जी ने क्या कहा? उन्होंने शुक्र किया। कि ये बेटे वाहेगुरु की अमानत थे... लौट गए।",
+   "caps": "*गुरु जी | ने *क्या कहा? | उन्होंने *शुक्र किया | वाहेगुरु की *अमानत",
+   "scenes": [
+    {
+     "who": "guru",
+     "set": "chamkaurNight",
+     "shot": "eyes",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Waheguru",
+     "set": "gurdwara",
      "grade": "gold",
-     "overlay": "petals",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Dukh ko himmat bana lena... yahi tha Guru ka raasta.",
+   "tts": "दुख को हिम्मत बना लेना... यही था गुरु का रास्ता।",
+   "caps": "दुख को *हिम्मत | गुरु का *रास्ता",
+   "scenes": [
+    {
+     "text": "दुख → हिम्मत",
+     "set": "chamkaurNight",
+     "grade": "gold",
      "type": "bigtext"
     },
     {
-     "from": "Ram",
-     "set": "palace",
-     "overlay": "petals",
-     "type": "place"
-    }
-   ]
-  },
-  {
-   "text": "Ek dhanush jo hazaaron se nahi hila... Ram ke liye ek khel tha.",
-   "tts": "एक धनुष जो हज़ारों से नहीं हिला... राम के लिए एक खेल था।",
-   "caps": "हज़ारों से *नहीं हिला | *राम के | लिए *एक खेल",
-   "scenes": [
-    {
-     "who": "ram",
-     "set": "surat",
+     "from": "Guru",
+     "who": "guru",
+     "set": "chamkaur",
      "camera": "low",
      "grade": "gold",
      "flag": false,
      "type": "hero"
     }
    ]
+  },
+  {
+   "text": "In veer Sahibzaadon ko naman. Comment mein likhiye... Waheguru.",
+   "tts": "इन वीर साहिबज़ादों को नमन। कमेंट में लिखिए... वाहेगुरु।",
+   "caps": "वीर *साहिबज़ादों को नमन | कमेंट में *लिखिए | *वाहेगुरु",
+   "scenes": [
+    {
+     "set": "gurdwara",
+     "camera": "pullout",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Comment",
+     "text": "वाहेगुरु",
+     "sub": "कमेंट में लिखिए",
+     "set": "gurdwara",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
   }
  ],
  "post": {
-  "title": "5000 लोग खींचकर लाए, राम ने तोड़ दिया! | शिव धनुष की कहानी #shorts",
-  "description": "वाल्मीकि रामायण: शिव का धनुष आठ पहियों वाली गाड़ी पर पाँच हज़ार लोग खींचकर लाए। बड़े बड़े राजा हार गए... और फिर राम आए। 🏹\n#Ram #Sita #Ramayana #ShivDhanush #ValmikiRamayana #shorts",
+  "title": "एक पिता, जिसने एक शाम में दोनों बेटे विदा किए | चमकौर 1704 #shorts",
+  "description": "चमकौर की कच्ची गढ़ी, दिसंबर 1704। गुरु गोबिंद सिंह जी ने अपने हाथों से बाबा अजीत सिंह और बाबा जुझार सिंह को युद्ध के लिए तैयार किया। कमेंट में लिखिए: वाहेगुरु 🙏\n#Chamkaur #Sahibzade #GuruGobindSinghJi #VeerBaalDiwas #SikhHistory #shorts",
   "tags": [
-   "Ram",
-   "Sita",
-   "Ramayana",
-   "Shiv Dhanush",
-   "Sita Swayamvar",
+   "Chamkaur",
+   "Sahibzade",
+   "Guru Gobind Singh",
+   "Ajit Singh",
+   "Jujhar Singh",
+   "Sikh history",
    "shorts"
   ]
  }

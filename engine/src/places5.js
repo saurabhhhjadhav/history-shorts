@@ -75,3 +75,47 @@ function peepalSet(t, mood = 'day') {
   for (let i = 0; i < 70; i++) { const a = (i * 137.5) * Math.PI / 180, r = 40 + (i * 7) % 380, x = 530 + Math.cos(a) * r * 1.2, y = 640 + Math.sin(a) * r * 0.65; o += S(`M${x},${y} C${x - 22},${y - 10} ${x - 22},${y - 40} ${x},${y - 56} C${x + 22},${y - 40} ${x + 22},${y - 10} ${x},${y} Z`, i % 3 ? '#3a7a3a' : '#4a8a42', 'stroke-width="2"'); }
   return o + nightVeil(mood, 0.2);
 }
+
+/** a wide river between low banks (Ganga / any plains river). basket = a woven basket with a baby drifting on it; mood dawn/day/dusk/night */
+function riverSet(t, mood = 'dusk', basket = false) {
+  const night = mood === 'night';
+  let o = skyFor('rvS', mood, t) + ridge(980, 140, night ? '#1a2238' : '#6a7a6a', 7);
+  o += F('M0,1000 C300,980 700,990 1080,1000 L1080,1080 L0,1080 Z', night ? '#1c2a22' : '#4a6a3a') + trees(1010, 9, mood);
+  o += F('M0,1060 L1080,1060 L1080,1700 L0,1700 Z', night ? '#1a2a44' : mood === 'dusk' ? '#5a6a8a' : '#4a7a9a');
+  o += `<rect x="0" y="1060" width="1080" height="640" fill="${mood === 'dusk' ? '#ff9a5a' : '#bfe4ff'}" opacity="0.18"/>`;
+  for (let i = 0; i < 26; i++) { const y = 1080 + (i * 37) % 600, x = ((i * 173) + t * (20 + i % 5 * 8)) % 1240 - 80; o += ln(`M${x.toFixed(0)},${y} l${60 + (i % 4) * 30},0`, 3, '#e8f4ff', `opacity="${0.18 + (i % 3) * 0.08}"`); }
+  o += F('M0,1700 C300,1660 700,1680 1080,1690 L1080,1920 L0,1920 Z', night ? '#2a2418' : '#8a7a4a');
+  for (let i = 0; i < 14; i++) { const x = i * 80 + 20; o += ln(`M${x},1720 l${-8 + (i % 3) * 8},-70`, 5, '#5a6a2a'); }
+  if (basket) {
+    const bx = 160 + ((t * 28) % 900), by = 1330 + Math.sin(t * 1.6) * 10, r = Math.sin(t * 1.2) * 3;
+    o += `<g transform="translate(${bx.toFixed(1)},${by.toFixed(1)}) rotate(${r.toFixed(2)})">`;
+    o += `<ellipse cx="0" cy="40" rx="150" ry="22" fill="#000" opacity="0.18"/>`;
+    o += S('M-130,-10 C-120,50 120,50 130,-10 Z', '#b8823a') + S('M-130,-10 C-80,-30 80,-30 130,-10 C80,8 -80,8 -130,-10 Z', '#8a5a24');
+    for (let i = -5; i <= 5; i++) o += ln(`M${i * 22},${-4} C${i * 22},18 ${i * 20},30 ${i * 18},38`, 3, '#7a4a1a');
+    o += S('M-60,-16 C-60,-60 50,-62 60,-18 Z', '#f6ecd6') + circ(-30, -34, 22, '#e2a86f', OL, 3) + ln('M-38,-36 l6,0 M-24,-36 l6,0', 3);
+    o += `<circle cx="-30" cy="-34" r="70" fill="#ffd35a" opacity="0.18"/>`;   // the glow of the divine armour
+    o += S('M-6,-30 C10,-44 36,-40 44,-22 C30,-26 12,-24 -6,-18 Z', '#ffd35a');
+    o += '</g>';
+  }
+  return o + nightVeil(mood, 0.25);
+}
+
+/** Surya: a huge blazing sun with slowly turning rays and a golden halo, over a warm sky (Surya dev, sunrise of a god) */
+function sunSet(t) {
+  let o = `<defs><radialGradient id="sunG" cx="0.5" cy="0.38" r="0.7"><stop offset="0" stop-color="#fff2c0"/><stop offset="0.35" stop-color="#ffc34a"/><stop offset="0.75" stop-color="#e8762a"/><stop offset="1" stop-color="#7a2a1a"/></radialGradient>
+  <radialGradient id="sunC"><stop offset="0" stop-color="#fffbe8"/><stop offset="0.7" stop-color="#ffd860"/><stop offset="1" stop-color="#ffb030"/></radialGradient>
+  <radialGradient id="sunH"><stop offset="0.45" stop-color="#fff0b0" stop-opacity="0.75"/><stop offset="1" stop-color="#fff0b0" stop-opacity="0"/></radialGradient></defs>`;
+  o += `<rect width="1080" height="1920" fill="url(#sunG)"/>`;
+  const cx = 540, cy = 720;
+  let rays = ''; for (let i = 0; i < 36; i++) { const a = (i / 36) * Math.PI * 2 + t * 0.08, w = i % 2 ? 0.035 : 0.06, L = i % 2 ? 900 : 1300;
+    rays += `<path d="M${cx},${cy} L${(cx + Math.cos(a - w) * L).toFixed(0)},${(cy + Math.sin(a - w) * L).toFixed(0)} L${(cx + Math.cos(a + w) * L).toFixed(0)},${(cy + Math.sin(a + w) * L).toFixed(0)} Z"/>`; }
+  o += `<g fill="#fff3c8" opacity="0.16" style="mix-blend-mode:screen">${rays}</g>`;
+  o += `<circle cx="${cx}" cy="${cy}" r="${420 + Math.sin(t * 2) * 10}" fill="url(#sunH)"/>`;
+  let flares = ''; for (let i = 0; i < 24; i++) { const a = (i / 24) * Math.PI * 2 - t * 0.2, r1 = 236, r2 = 262 + (i % 3) * 14 + Math.sin(t * 3 + i) * 6;
+    flares += `<path d="M${(cx + Math.cos(a - 0.05) * r1).toFixed(0)},${(cy + Math.sin(a - 0.05) * r1).toFixed(0)} L${(cx + Math.cos(a) * r2).toFixed(0)},${(cy + Math.sin(a) * r2).toFixed(0)} L${(cx + Math.cos(a + 0.05) * r1).toFixed(0)},${(cy + Math.sin(a + 0.05) * r1).toFixed(0)} Z"/>`; }
+  o += `<g fill="#ffd860" stroke="${OL}" stroke-width="3">${flares}</g>`;
+  o += `<circle cx="${cx}" cy="${cy}" r="240" fill="url(#sunC)" stroke="${OL}" stroke-width="5"/>`;
+  o += `<path d="M${cx - 150},${cy - 120} C${cx - 90},${cy - 190} ${cx + 10},${cy - 200} ${cx + 70},${cy - 170}" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" opacity="0.5"/>`;
+  o += F('M0,1560 C200,1500 420,1540 560,1500 C720,1460 900,1520 1080,1490 L1080,1920 L0,1920 Z', '#6a2a1e') + F('M0,1700 C300,1650 700,1690 1080,1660 L1080,1920 L0,1920 Z', '#3a1612');
+  return o;
+}

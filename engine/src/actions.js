@@ -81,7 +81,7 @@ function figure(p, x, y, k = 1, pose = {}) {
   else if (!monkey) g.push(S(`M-38,${hy - 4} C-40,${hy - 46} 40,${hy - 46} 38,${hy - 4} C20,${hy - 26} -20,${hy - 26} -38,${hy - 4} Z`, hair, 'stroke-width="3"'));
   // carried pot (matka) on the head
   if (pose.carry === 'pot') g.push(potSVG(0, hy - 78, 0.55));
-  return `<g transform="translate(${x},${y + bob}) scale(${k})">${g.join('')}</g>`;
+  return `<g transform="translate(${x},${y + bob}) scale(${k})">${lit(g.join(''))}</g>`;
 }
 
 /** an earthen milk pot (matka); (x, y) = centre */

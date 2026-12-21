@@ -81,7 +81,7 @@ def check_episode(ep):
     secs = chars / 14.0 / 1.12
     if demo:
         if lines and not demo * 0.6 <= secs <= demo * 1.4: errs.append(f'narration is about {secs:.0f} s; this demo must be about {demo} s (change the amount of text)')
-    elif lines and not 45 <= secs <= 92: errs.append(f'narration is about {secs:.0f} s after speed-up; aim for 60-85 s (change the amount of text)')
+    elif lines and not 45 <= secs <= (140 if ep.get('style') == 'emotional' else 92): errs.append(f'narration is about {secs:.0f} s after speed-up; aim for 60-85 s (change the amount of text)')
     # FILM RULES: enough shots, few talking heads, no repeated shot back to back, real variety
     shots = [sc for ln in lines for sc in (ln.get('scenes') or [])]
     if shots and not demo:

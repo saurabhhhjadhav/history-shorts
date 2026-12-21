@@ -6,6 +6,8 @@ ROOT = Path(__file__).resolve().parents[2]
 def L(text, tts, caps, *scenes): return {'text': text, 'tts': tts, 'caps': caps, 'scenes': list(scenes)}
 def S(type_, **k): k['type'] = type_; return k
 EP = {}
+SPARE = {}
+F = lambda w: {'from': w}   # written but not scheduled yet (next batch)
 
 # ---------------------------------------------------------------- 1. Gita Jayanti (20 Dec)
 EP[1] = dict(topic='Arjun drops his bow: the moment the Gita began', series='Mahabharata', event='Gita Jayanti 2026', niche=False,
@@ -99,7 +101,85 @@ EP[2] = dict(topic="Why Ravana had ten heads (Valmiki, Uttara Kanda)", series='R
 # ---------------------------------------------------------------- 3. Chamkaur (Dec 1704)
 SINGH = {'mark': None, 'tilak': False, 'earring': False, 'base': 'mavla', 'turban': 'round', 'turbanColor': '#1f2a6a', 'turbanShade': '#141c4a', 'cloth': '#2f3e8a', 'clothShade': '#1f2a6a', 'beard': 'full', 'trim': '#ff8a1e'}
 GURU = {'base': 'shivaji', 'cloth': '#f2ede0', 'clothShade': '#d8ceb8', 'turbanColor': '#ffb02a', 'turbanShade': '#c8801a', 'beard': 'full', 'sash': '#1f2a6a', 'sashShade': '#141c4a', 'tilak': False, 'mark': None, 'pearls': True, 'earring': False}
-EP[3] = dict(topic='Chamkaur 1704: a father sends his two sons into battle (Guru Gobind Singh ji)', series='Sikh history', event=None, niche=False, style='emotional',
+# ---------------------------------------------------------------- 3. Karna (emotional backstory, long form)
+KARNA = {'base': 'karna', 'broad': True, 'kavach': True, 'armor': False, 'bareArms': True, 'moustache': False, 'browUp': 2,
+         'skin': '#d99a62', 'skinShade': '#b87a44', 'cloth': '#c8202f', 'clothShade': '#951722', 'trim': '#e2b13c', 'iris': '#3a2210'}
+EP[3] = dict(topic='Karna: abandoned on the day he was born', series='Mahabharata', event=None, niche=False, style='emotional',
+  cast={'karnaH': KARNA,
+        'karnaPlain': dict(KARNA, kavach=False, cloth='#f2ede0', clothShade='#d8cfb8'),
+        'surya': {'base': 'vishnu', 'skin': '#f2b45a', 'skinShade': '#d0883a', 'cloth': '#c8202f', 'clothShade': '#951722', 'trim': '#e2b13c',
+                  'turban': 'mukut', 'turbanColor': '#e2b13c', 'halo': True, 'pearls': True, 'garland': True, 'earring': True, 'mark': 'urdhva', 'prop': None, 'moustache': True},
+        'kunti': {'base': 'sita', 'cloth': '#e8e0d0', 'clothShade': '#c8bfa8', 'veil': '#c8a040'},
+        'adhiratha': {'base': 'bhishma', 'cloth': '#c8a070', 'clothShade': '#a8804a', 'turban': 'round', 'turbanColor': '#f2ede0', 'turbanShade': '#d8cfb8', 'beard': 'full', 'hair': '#3a2a1a'},
+        'radha': {'base': 'jijabai', 'cloth': '#8a4a2a', 'clothShade': '#6a321a', 'veil': '#b8582a', 'turban': 'veil'},
+        'parashurama': {'base': 'bhishma', 'cloth': '#e8803a', 'clothShade': '#c0601a', 'turban': 'jata', 'beard': 'full', 'hair': '#e8e4dc', 'mark': 'tripundra'},
+        'indraBrahmin': {'base': 'bhishma', 'cloth': '#f2ede0', 'clothShade': '#d8cfb8', 'turban': 'jata', 'beard': 'full', 'hair': '#cfcfcf', 'mark': 'urdhva'}},
+  cover={'title': 'जिसे माँ ने जन्म के दिन|नदी में बहा दिया', 'sub': 'कर्ण', 'who': 'karnaH', 'set': 'riverDusk'},
+  sources=['Vyasa Mahabharata, Adi Parva (Kunti, Surya and the basket; Adhiratha and Radha; the tournament, Kripa and Bhima, Anga)',
+           'Shanti Parva 2-3 (Parashurama\'s curse; the worm)', 'Vana Parva, Kundalaharana Parva (Indra takes the kavach and kundala)',
+           'Udyoga Parva (Kunti meets Karna)', 'Karna Parva (the chariot wheel, Karna\'s death); Stri/Shanti Parva (the Pandavas learn he was their brother)'],
+  lines=[
+  L('Mahabharat ka sabse bada yoddha... jise uski apni maa ne, janm ke din hi, nadi mein baha diya.', 'महाभारत का सबसे बड़ा योद्धा... जिसे उसकी अपनी माँ ने, जन्म के दिन ही, नदी में बहा दिया।', 'सबसे बड़ा *योद्धा | उसकी अपनी *माँ ने | नदी में *बहा दिया',
+    S('talk', who='karnaH', set='kurukshetra', shot='eyes', mood='sad', talk=False, heartbeat=True), S('place', **F('maa'), set='riverDusk', camera='pullout'), S('bigtext', **F('nadi'), text='कर्ण', sub='सूर्य पुत्र', set='riverDusk', grade='gold')),
+  L('Raajkumari Kunti ko rishi Durvasa se ek mantra mila tha. Jis devta ko bulaati, woh aa jaate.', 'राजकुमारी कुंती को ऋषि दुर्वासा से एक मंत्र मिला था। जिस देवता को बुलाती, वो आ जाते।', 'राजकुमारी *कुंती | ऋषि *दुर्वासा | एक *मंत्र',
+    S('move', who='kunti', pace='walk', set='palace', mood='calm'), S('bigtext', **F('mantra'), text='मंत्र', set='palace', grade='gold')),
+  L('Bachpane ki utsukta mein, usne Surya dev ko pukaara. Aur Surya dev saamne prakat ho gaye.', 'बचपने की उत्सुकता में, उसने सूर्य देव को पुकारा। और सूर्य देव सामने प्रकट हो गए।', 'बचपने की *उत्सुकता | *सूर्य देव | *प्रकट हो गए',
+    S('divine', who='surya', set='sun', arms='bless')),
+  L('Unke aashirvaad se Kunti ko ek beta hua. Janm se hi kavach aur kundal pehne, suraj jaisa chamakta.', 'उनके आशीर्वाद से कुंती को एक बेटा हुआ। जन्म से ही कवच और कुंडल पहने, सूरज जैसा चमकता।', 'एक *बेटा | *कवच और कुंडल | सूरज जैसा *चमकता',
+    S('hold', who='kunti', set='palaceNight', mood='smile', shot='medium'), S('bigtext', **F('kavach'), text='कवच कुंडल', set='palaceNight', grade='gold')),
+  L('Par Kunti kunwaari thi. Duniya kya kahegi? Woh darr gayi.', 'पर कुंती कुँवारी थी। दुनिया क्या कहेगी? वो डर गई।', 'कुंती *कुँवारी थी | दुनिया क्या *कहेगी? | वो *डर गई',
+    S('talk', who='kunti', set='palaceNight', shot='eyes', mood='scared', talk=False, letterbox=True)),
+  L('Roti hui aankhon se usne bachche ko ek tokri mein rakha... aur nadi mein chhod diya.', 'रोती हुई आँखों से उसने बच्चे को एक टोकरी में रखा... और नदी में छोड़ दिया।', 'रोती हुई *आँखें | एक *टोकरी | नदी में *छोड़ दिया',
+    S('talk', who='kunti', set='riverDusk', shot='close', mood='crying', talk=False), S('place', **F('nadi'), set='riverBasket')),
+  L('Tokri behti rahi. Aur Ganga ke kinaare, ek saarathi Adhirath ko mili.', 'टोकरी बहती रही। और गंगा के किनारे, एक सारथी अधिरथ को मिली।', 'टोकरी *बहती रही | गंगा के *किनारे | सारथी *अधिरथ',
+    S('place', set='riverBasket', camera='pushin'), S('move', **F('saarathi'), who='adhiratha', pace='walk', set='river', mood='shocked')),
+  L('Adhirath aur unki patni Radha ne use apna beta banaaya. Naam pada... Radhey.', 'अधिरथ और उनकी पत्नी राधा ने उसे अपना बेटा बनाया। नाम पड़ा... राधेय।', 'अपना *बेटा बनाया | नाम पड़ा *राधेय',
+    S('hold', who='radha', set='village', mood='smile', shot='medium'), S('bigtext', **F('Radhey'), text='राधेय', set='village', grade='warm')),
+  L('Sabse bada dhanurdhar banne ke liye, woh Parshuram ke paas gaya... ek braahman ban kar.', 'सबसे बड़ा धनुर्धर बनने के लिए, वो परशुराम के पास गया... एक ब्राह्मण बन कर।', 'सबसे बड़ा *धनुर्धर | *परशुराम के पास | *ब्राह्मण बन कर',
+    S('prop', kind='bow', glintAt='dhanurdhar', grade='gold'), S('talk', **F('Parshuram'), who='parashurama', set='tapasya', shot='medium', mood='calm', talk=False)),
+  L('Ek din guru uski god mein sir rakh kar so gaye. Tabhi ek keeda uski jaangh mein ghus gaya.', 'एक दिन गुरु उसकी गोद में सिर रख कर सो गए। तभी एक कीड़ा उसकी जाँघ में घुस गया।', 'गुरु *सो गए | एक *कीड़ा | जाँघ में *घुसा',
+    S('place', set='tapasya', grade='warm'), S('bigtext', **F('keeda'), text='दर्द', set='tapasya', grade='blood')),
+  L('Khoon behta raha. Par Karna hila nahi... taaki guru ki neend na toote.', 'ख़ून बहता रहा। पर कर्ण हिला नहीं... ताकि गुरु की नींद न टूटे।', 'ख़ून *बहता रहा | कर्ण *हिला नहीं | गुरु की *नींद',
+    S('talk', who='karnaPlain', set='tapasya', shot='eyes', mood='sad', talk=False, heartbeat=True)),
+  L('Guru jaage. Bole: itna dard koi braahman nahi seh sakta. Sach bata, tu kaun hai?', 'गुरु जागे। बोले: इतना दर्द कोई ब्राह्मण नहीं सह सकता। सच बता, तू कौन है?', 'गुरु *जागे | इतना *दर्द | तू *कौन है?',
+    S('talk', who='parashurama', set='tapasya', shot='close', mood='angry')),
+  L('Aur shraap mila: jis din tujhe meri vidya sabse zyaada chahiye hogi... usi din tu use bhool jaayega.', 'और श्राप मिला: जिस दिन तुझे मेरी विद्या सबसे ज़्यादा चाहिए होगी... उसी दिन तू उसे भूल जाएगा।', 'और *श्राप मिला | सबसे *ज़्यादा ज़रूरत | तू *भूल जाएगा',
+    S('bigtext', text='श्राप', set='tapasya', grade='blood', camera='crash')),
+  L('Hastinapur ki pratiyogita mein usne Arjun ko lalkaara. Kripacharya ne poochha: tumhare pita kaun hain?', 'हस्तिनापुर की प्रतियोगिता में उसने अर्जुन को ललकारा। कृपाचार्य ने पूछा: तुम्हारे पिता कौन हैं?', 'अर्जुन को *ललकारा | तुम्हारे *पिता कौन?',
+    S('duo', left='karnaH', right='arjun', set='kurukshetra', talker='left', leftMood='determined', rightMood='proud'), S('bigtext', **F('Kripacharya'), text='पिता कौन?', set='kurukshetra', grade='cold')),
+  L('Karna ka sir jhuk gaya. Bheem hansa: jaao, ghode ka chaabuk pakdo, sootputra.', 'कर्ण का सिर झुक गया। भीम हँसा: जाओ, घोड़े का चाबुक पकड़ो, सूतपुत्र।', 'कर्ण का सिर *झुका | भीम *हँसा | *सूतपुत्र',
+    S('talk', who='karnaH', set='kurukshetra', shot='eyes', mood='sad', talk=False, letterbox=True), S('bigtext', **F('Bheem'), text='सूतपुत्र!', set='kurukshetra', grade='blood')),
+  L('Aur bheed mein, ek maa ne us kavach ko pehchaan liya. Kunti. Woh behosh ho gayi.', 'और भीड़ में, एक माँ ने उस कवच को पहचान लिया। कुंती। वो बेहोश हो गई।', 'कवच को *पहचाना | *कुंती | *बेहोश',
+    S('talk', who='kunti', set='palace', shot='close', mood='shocked', talk=False), S('bigtext', **F('behosh'), text='माँ', set='palace', grade='cold')),
+  L('Tab sirf ek aadmi ne uska haath thaama. Duryodhan. Usi pal use Ang desh ka raja bana diya.', 'तब सिर्फ़ एक आदमी ने उसका हाथ थामा। दुर्योधन। उसी पल उसे अंग देश का राजा बना दिया।', 'सिर्फ़ एक *आदमी | *दुर्योधन | अंग का *राजा',
+    S('move', who='duryodhan', pace='walk', set='kurukshetra', mood='smile'), S('gift', **F('Ang'), giver='duryodhan', receiver='karnaH', set='palace', item='#e2b13c', at='raja')),
+  L('Jisne izzat di, use Karna ne zindagi bhar ki dosti di. Chaahe woh galat ho.', 'जिसने इज़्ज़त दी, उसे कर्ण ने ज़िंदगी भर की दोस्ती दी। चाहे वो ग़लत हो।', 'जिसने *इज़्ज़त दी | ज़िंदगी भर की *दोस्ती | चाहे *ग़लत हो',
+    S('duo', left='karnaH', right='duryodhan', set='palace', talker='none', leftMood='proud', rightMood='smile'), S('bigtext', **F('dosti'), text='दोस्ती', set='palace', grade='gold')),
+  L('Phir Indra ek braahman ban kar aaye. Daan mein maanga... uska kavach aur kundal.', 'फिर इंद्र एक ब्राह्मण बन कर आए। दान में माँगा... उसका कवच और कुंडल।', 'इंद्र *ब्राह्मण बन कर | दान में *माँगा | *कवच और कुंडल',
+    S('talk', who='indraBrahmin', set='riverDusk', shot='medium', mood='sly', talk=False), S('hero', **F('kavach'), who='karnaH', set='riverDusk', flag=False, mood='calm')),
+  L('Karna jaanta tha, ye kavach hi uski jaan hai. Phir bhi usne apne shareer se kaat kar de diya.', 'कर्ण जानता था, ये कवच ही उसकी जान है। फिर भी उसने अपने शरीर से काट कर दे दिया।', 'कवच ही उसकी *जान | शरीर से *काट कर | *दे दिया',
+    S('gift', giver='karnaH', receiver='indraBrahmin', set='riverDusk', item='#ffd35a', at='kaat'), S('bigtext', **F('diya'), text='दानवीर', set='riverDusk', grade='gold')),
+  L('Yuddh se pehle Kunti aayi. Boli: tum mere sabse bade bete ho.', 'युद्ध से पहले कुंती आई। बोली: तुम मेरे सबसे बड़े बेटे हो।', 'युद्ध से *पहले | सबसे बड़े *बेटे',
+    S('place', set='riverDusk', grade='gold'), S('duo', **F('Boli'), left='kunti', right='karnaPlain', set='riverDusk', talker='left', leftMood='crying', rightMood='shocked')),
+  L('Karna ne bas itna kaha: maa, jab duniya mujhe sootputra keh rahi thi... tab tum kahaan thi?', 'कर्ण ने बस इतना कहा: माँ, जब दुनिया मुझे सूतपुत्र कह रही थी... तब तुम कहाँ थी?', 'जब दुनिया *सूतपुत्र | तब तुम *कहाँ थी?',
+    S('talk', who='karnaPlain', set='riverDusk', shot='eyes', mood='crying', talk=False, letterbox=True)),
+  L('Kurukshetra, satrahvaan din. Rath ka pahiya zameen mein dhans gaya. Aur shraap ki tarah, mantra yaad hi nahi aaya.', 'कुरुक्षेत्र, सत्रहवाँ दिन। रथ का पहिया ज़मीन में धँस गया। और श्राप की तरह, मंत्र याद ही नहीं आया।', 'सत्रहवाँ *दिन | पहिया *धँस गया | मंत्र *याद नहीं',
+    S('date', big='१७', sub='वाँ दिन', set='kurukshetra'), S('battle', **F('pahiya'), kind='pandava', enemy='#c8202f', set='kurukshetra', grade='blood'), S('talk', **F('mantra'), who='karnaPlain', set='kurukshetra', shot='close', mood='shocked', talk=False)),
+  L('Arjun ka teer chala. Aur Surya ka putra... dhalte suraj ke saath gir gaya.', 'अर्जुन का तीर चला। और सूर्य का पुत्र... ढलते सूरज के साथ गिर गया।', 'अर्जुन का *तीर | सूर्य का *पुत्र | *गिर गया',
+    S('prop', kind='bow', grade='blood', camera='crash'), S('place', **F('Surya'), set='riverDusk', grade='cold')),
+  L('Tab Pandavon ko pata chala... jise woh sootputra kehte rahe, woh unka sabse bada bhai tha.', 'तब पांडवों को पता चला... जिसे वो सूतपुत्र कहते रहे, वो उनका सबसे बड़ा भाई था।', 'तब *पता चला | सबसे बड़ा *भाई',
+    S('talk', who='arjun', set='kurukshetra', shot='close', mood='crying', talk=False), S('bigtext', **F('bhai'), text='भाई', set='kurukshetra', grade='cold')),
+  L('Karna khalnaayak nahi tha. Woh us apmaan ka jawaab tha... jo duniya ne ek bachche ko diya.', 'कर्ण खलनायक नहीं था। वो उस अपमान का जवाब था... जो दुनिया ने एक बच्चे को दिया।', 'खलनायक *नहीं था | अपमान का *जवाब | एक *बच्चे को',
+    S('place', set='riverBasket', grade='gold'), S('hero', **F('apmaan'), who='karnaH', set='kurukshetra', camera='low', grade='gold', flag=False)),
+  L('Aapko kya lagta hai, Karna sahi tha ya galat? Comment karke batayiye.', 'आपको क्या लगता है, कर्ण सही था या ग़लत? कमेंट करके बताइए।', 'कर्ण *सही था | या *ग़लत? | *कमेंट करें',
+    S('bigtext', text='सही या ग़लत?', sub='कमेंट करें', set='sun', grade='gold')),
+  ],
+  post={'title': 'जिसे माँ ने जन्म के दिन नदी में बहा दिया | कर्ण की पूरी कहानी #shorts',
+        'description': 'महाभारत: सूर्य पुत्र कर्ण। टोकरी में नदी में बहाया गया, सारथी के घर पला, परशुराम से श्राप मिला, दुनिया ने "सूतपुत्र" कहा, इंद्र को अपना कवच दान कर दिया... और मरने के बाद पता चला कि वो पांडवों का सबसे बड़ा भाई था। आपको क्या लगता है, कर्ण सही था? 🏹\n#Karna #Mahabharata #Kunti #SuryaPutra #DaanVeer #shorts',
+        'tags': ['Karna', 'Mahabharata', 'Kunti', 'Surya Putra', 'Daanveer Karna', 'Parshuram', 'shorts']})
+
+# ---------------------------------------------------------------- 5. Chamkaur (moved from day 3)
+EP[5] = dict(topic='Chamkaur 1704: a father sends his two sons into battle (Guru Gobind Singh ji)', series='Sikh history', event=None, niche=False, style='emotional',
   cast={'guru': GURU, 'singh': SINGH,
         'ajit': {'mark': None, 'tilak': False, 'earring': False, 'base': 'tanaji', 'beard': None, 'turban': 'round', 'turbanColor': '#ff8a1e', 'turbanShade': '#c8601a', 'cloth': '#2f3e8a', 'clothShade': '#1f2a6a'},
         'jujhar': {'mark': None, 'tilak': False, 'earring': False, 'base': 'tanaji', 'beard': None, 'moustache': False, 'turban': 'round', 'turbanColor': '#1f2a6a', 'turbanShade': '#141c4a', 'cloth': '#ff8a1e', 'clothShade': '#c8601a'},
@@ -189,7 +269,7 @@ EP[4] = dict(topic='Umberkhind 1661: the Maratha woman on the Mughal side (Raiba
 # ---------------------------------------------------------------- 5. Sita swayamvar / Shiva's bow
 JANAK = {'base': 'bhishma', 'cloth': '#e2b13c', 'clothShade': '#b8862a', 'turban': 'mukut', 'turbanColor': '#e2b13c', 'beard': 'full'}
 VISHWAMITRA = {'base': 'bhishma', 'cloth': '#e8803a', 'clothShade': '#c0601a', 'turban': 'jata', 'beard': 'full', 'hair': '#e8e4dc', 'mark': 'tripundra'}
-EP[5] = dict(topic='The bow that 5000 men pulled: Ram breaks Shiva\'s bow', series='Ramayana', event=None, niche=False,
+SPARE['shiva_bow'] = dict(topic='The bow that 5000 men pulled: Ram breaks Shiva\'s bow', series='Ramayana', event=None, niche=False,
   cast={'janak': JANAK, 'vishwamitra': VISHWAMITRA},
   cover={'title': '5000 लोग खींचकर लाए...|राम ने तोड़ दिया', 'sub': 'शिव धनुष · मिथिला', 'who': 'ram', 'set': 'palace'},
   sources=['Valmiki Ramayana, Bala Kanda, sargas 66-67 (Janaka\'s bow, the eight-wheeled cart, the breaking)'],

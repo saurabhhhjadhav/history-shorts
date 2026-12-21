@@ -25,6 +25,7 @@ function draw(t) {
   if (sh.letterbox) { const h = 170 * ease(cl(lt / 0.4)); out += `<rect width="1080" height="${h}" fill="#000"/><rect y="${1920 - h}" width="1080" height="${h}" fill="#000"/>`; }
   if (sh.zoomIn) out = `<g transform="translate(540,900) scale(${sh.zoomIn}) translate(-540,-900)">${out}</g>`;
   if (sh.red) out += `<rect width="1080" height="1920" fill="#8a0a0a" opacity="${sh.red}" style="mix-blend-mode:multiply"/>`;
+  out = FINISH_DEFS + out + topLight() + motes(t, sh.grade);
   out += `<defs><radialGradient id="vig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#vig)"/>`;
   const cover = location.search.includes('cover=1');
   if (!cover) {
@@ -45,7 +46,7 @@ function draw(t) {
     buildCaptions(script);
     const { shots, cues } = buildShots(script);
     shots.sort((a, b) => a.at - b.at);
-    OP._shots = shots; OP.script = script;
+    OP._shots = shots; OP.script = script; if (script.finish === false) FINISH.on = false;
     OP.duration = () => T.dur;
     OP.draw = draw;
     OP.label = (txt) => { const el = document.getElementById('lbl'); el.textContent = txt || ''; el.style.display = txt ? 'block' : 'none'; };

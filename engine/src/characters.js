@@ -47,6 +47,16 @@ function character(p, x, y, k = 1, st = {}) {
     let r = ''; for (let yy = 300; yy < 1000; yy += 26) for (let xx = -sw + 40; xx < sw - 30; xx += 30) r += `<ellipse cx="${xx + ((yy / 26) % 2) * 15}" cy="${yy}" rx="12" ry="10" fill="none" stroke="#5a606a" stroke-width="3"/>`;
     g.push(`<g opacity="0.55">${r}</g>`) + g.push(S(`M-120,250 C-60,300 60,300 120,250 L140,320 C60,370 -60,370 -140,320 Z`, '#9aa1ac'));
   }
+  if (p.kavach) {   // Karna's golden kavach: sun-plated breastplate that glows
+    g.push(`<ellipse cx="0" cy="560" rx="${sw + 40}" ry="420" fill="#ffd35a" opacity="0.18"/>`);
+    g.push(S(`M${-sw + 30},430 C${-sw + 40},330 -170,270 -70,250 L70,250 C170,270 ${sw - 40},330 ${sw - 30},430 L${sw - 40},1050 C200,1110 -200,1110 ${-sw + 40},1050 Z`, '#e8b23a'));
+    g.push(F(`M${-sw + 30},430 C${-sw + 40},330 -170,270 -70,250 L-40,250 C-120,320 -150,600 -140,1080 C-200,1070 ${-sw + 60},1060 ${-sw + 40},1050 Z`, '#c8902a', 'opacity="0.85"'));
+    for (let r = 0; r < 5; r++) g.push(ln(`M${-sw + 50},${560 + r * 110} C-100,${600 + r * 110} 100,${600 + r * 110} ${sw - 50},${560 + r * 110}`, 4, '#a8741c'));
+    g.push(circ(0, 560, 92, '#ffe9a0', OL, 5));
+    for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; g.push(S(`M${(Math.cos(a - 0.12) * 92).toFixed(0)},${(560 + Math.sin(a - 0.12) * 92).toFixed(0)} L${(Math.cos(a) * 128).toFixed(0)},${(560 + Math.sin(a) * 128).toFixed(0)} L${(Math.cos(a + 0.12) * 92).toFixed(0)},${(560 + Math.sin(a + 0.12) * 92).toFixed(0)} Z`, '#ffd35a', 'stroke-width="3"')); }
+    g.push(circ(0, 560, 52, '#fff6d0', OL, 3));
+    g.push(`<path d="M${-sw + 70},420 C-150,330 -80,300 0,300" fill="none" stroke="#fff6d8" stroke-width="16" stroke-linecap="round" opacity="0.55"/>`);
+  }
   if (p.armsOpen) {
     for (const s of [-1, 1]) {
       g.push(`<g transform="rotate(${s * A.armA} ${s * (sw - 30)} 360)">`);
@@ -60,7 +70,14 @@ function character(p, x, y, k = 1, st = {}) {
       g.push('</g>');
     }
   } else {
-    for (const s of [-1, 1]) { g.push(S(`M${s * (sw - 20)},360 C${s * (sw + 30)},500 ${s * (sw + 40)},800 ${s * (sw + 30)},1300 L${s * (sw - 90)},1300 C${s * (sw - 80)},900 ${s * (sw - 80)},600 ${s * (sw - 60)},420 Z`, cloth)); g.push(F(`M${s * (sw - 60)},420 C${s * (sw - 80)},600 ${s * (sw - 80)},900 ${s * (sw - 90)},1300 L${s * (sw - 40)},1300 C${s * (sw - 30)},900 ${s * (sw - 20)},600 ${s * (sw - 10)},460 Z`, clothS, 'opacity="0.8"')); }
+    for (const s of [-1, 1]) { g.push(S(`M${s * (sw - 20)},360 C${s * (sw + 30)},500 ${s * (sw + 40)},800 ${s * (sw + 30)},1300 L${s * (sw - 90)},1300 C${s * (sw - 80)},900 ${s * (sw - 80)},600 ${s * (sw - 60)},420 Z`, p.bareArms ? skin : cloth)); g.push(F(`M${s * (sw - 60)},420 C${s * (sw - 80)},600 ${s * (sw - 80)},900 ${s * (sw - 90)},1300 L${s * (sw - 40)},1300 C${s * (sw - 30)},900 ${s * (sw - 20)},600 ${s * (sw - 10)},460 Z`, p.bareArms ? skinS : clothS, 'opacity="0.8"')); }
+    if (p.bareArms) for (const s of [-1, 1]) {   // muscular bare arms: shoulder cap, biceps, forearm line, gold armlet (bajuband)
+      g.push(S(`M${s * (sw - 30)},360 C${s * (sw + 50)},360 ${s * (sw + 70)},470 ${s * (sw + 40)},540 C${s * sw},500 ${s * (sw - 40)},450 ${s * (sw - 50)},420 Z`, skin, 'stroke-width="3"'));
+      g.push(ln(`M${s * (sw + 30)},600 C${s * (sw + 48)},680 ${s * (sw + 44)},760 ${s * (sw + 22)},820`, 4, skinS));
+      g.push(ln(`M${s * (sw - 62)},640 C${s * (sw - 40)},700 ${s * (sw - 36)},760 ${s * (sw - 52)},820`, 3, skinS));
+      g.push(S(`M${s * (sw - 78)},560 C${s * (sw - 20)},590 ${s * (sw + 30)},590 ${s * (sw + 42)},560 L${s * (sw + 44)},600 C${s * (sw + 30)},630 ${s * (sw - 20)},630 ${s * (sw - 80)},600 Z`, GOLD));
+      g.push(circ(s * (sw - 18), 600, 12, '#c8202f', OL, 3));
+    }
     if (p.bare) for (const s of [-1, 1]) g.push(circ(s * (sw - 25), 520, 0, 'none') + S(`M${s * (sw - 70)},560 l${s * 80},0 l0,36 l${s * -80},0 Z`, GOLD));   // armlets
   }
   // angarkha / jama crossover with gold border (not on bare chests or saris)
@@ -83,7 +100,7 @@ function character(p, x, y, k = 1, st = {}) {
   if (p.prop === 'flute') g.push(`<g transform="translate(-40,520) rotate(-14)">${S('M-260,-12 L260,-12 L260,12 L-260,12 Z', '#8a5a2a')}${[-150, -100, -50, 0, 50].map((x) => circ(x, 0, 5, OL, 'none', 0)).join('')}${S('M-260,-14 L-230,-14 L-230,14 L-260,14 Z', GOLD)}${S('M180,-30 C200,-70 240,-80 250,-40 C240,-20 210,-10 190,-10 Z', '#1f6aa8')}</g>`);
   if (p.prop === 'conch') g.push(`<g transform="translate(0,560)">${S('M-80,0 C-80,-70 60,-90 100,-20 C120,20 80,60 20,60 C-40,60 -80,40 -80,0 Z', '#fbf6ea')}${ln('M-40,0 C0,-30 50,-30 80,-10', 3, '#c9b48a')}</g>`);
   const headStr = head(p, A, skin, skinS, false);
-  return `<g transform="translate(${x},${y - A.breathe * 4}) scale(${k})">${g.join('')}<g transform="rotate(${A.tilt} 0 170)">${headStr}</g></g>`;
+  return `<g transform="translate(${x},${y - A.breathe * 4}) scale(${k})">${lit(g.join('') + `<g transform="rotate(${A.tilt} 0 170)">${headStr}</g>`)}</g>`;
 }
 
 /** the head (ears, face, marks, brows, eyes, nose, mouth, beard, moustache, headwear) */
@@ -122,6 +139,10 @@ function head(p, A, skin, skinS, extra) {
     if (p.female) g.push(ln(`M${ex + s * 30},${ey - 12} l${s * 12},-10 M${ex + s * 18},${ey - 16} l${s * 8},-12`, 2.5));
     g.push('</g>');
     g.push(ln(`M${ex - 22},${ey + 18} C${ex - 8},${ey + 24} ${ex + 10},${ey + 24} ${ex + 24},${ey + 16}`, 2, skinS));
+  }
+  if (FINISH.on && !elephant && !monkey) {   // blush + soft sheen on the forehead (premium toy look)
+    for (const s of [-1, 1]) g.push(`<ellipse cx="${s * 78}" cy="44" rx="30" ry="15" fill="#ff7a6a" opacity="${p.female ? 0.32 : 0.2}"/>`);
+    g.push(`<path d="M-96,-96 C-60,-128 10,-132 56,-118 C10,-112 -50,-96 -88,-58 Z" fill="#fff" opacity="0.16"/>`);
   }
   if (elephant) {   // trunk instead of nose and mouth, one tusk
     const sw2 = Math.sin((A.t || 0) * 2) * 12;

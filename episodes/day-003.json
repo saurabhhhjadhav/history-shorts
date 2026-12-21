@@ -1,86 +1,122 @@
 {
  "day": 3,
- "topic": "Chamkaur 1704: a father sends his two sons into battle (Guru Gobind Singh ji)",
- "series": "Sikh history",
+ "topic": "Karna: abandoned on the day he was born",
+ "series": "Mahabharata",
  "event": null,
  "niche": false,
  "style": "emotional",
  "cast": {
-  "guru": {
-   "base": "shivaji",
-   "cloth": "#f2ede0",
-   "clothShade": "#d8ceb8",
-   "turbanColor": "#ffb02a",
-   "turbanShade": "#c8801a",
-   "beard": "full",
-   "sash": "#1f2a6a",
-   "sashShade": "#141c4a",
-   "tilak": false,
-   "mark": null,
-   "pearls": true,
-   "earring": false
-  },
-  "singh": {
-   "mark": null,
-   "tilak": false,
-   "earring": false,
-   "base": "mavla",
-   "turban": "round",
-   "turbanColor": "#1f2a6a",
-   "turbanShade": "#141c4a",
-   "cloth": "#2f3e8a",
-   "clothShade": "#1f2a6a",
-   "beard": "full",
-   "trim": "#ff8a1e"
-  },
-  "ajit": {
-   "mark": null,
-   "tilak": false,
-   "earring": false,
-   "base": "tanaji",
-   "beard": null,
-   "turban": "round",
-   "turbanColor": "#ff8a1e",
-   "turbanShade": "#c8601a",
-   "cloth": "#2f3e8a",
-   "clothShade": "#1f2a6a"
-  },
-  "jujhar": {
-   "mark": null,
-   "tilak": false,
-   "earring": false,
-   "base": "tanaji",
-   "beard": null,
+  "karnaH": {
+   "base": "karna",
+   "broad": true,
+   "kavach": true,
+   "armor": false,
+   "bareArms": true,
    "moustache": false,
-   "turban": "round",
-   "turbanColor": "#1f2a6a",
-   "turbanShade": "#141c4a",
-   "cloth": "#ff8a1e",
-   "clothShade": "#c8601a"
+   "browUp": 2,
+   "skin": "#d99a62",
+   "skinShade": "#b87a44",
+   "cloth": "#c8202f",
+   "clothShade": "#951722",
+   "trim": "#e2b13c",
+   "iris": "#3a2210"
   },
-  "mughalGeneral": {
-   "base": "afzal"
+  "karnaPlain": {
+   "base": "karna",
+   "broad": true,
+   "kavach": false,
+   "armor": false,
+   "bareArms": true,
+   "moustache": false,
+   "browUp": 2,
+   "skin": "#d99a62",
+   "skinShade": "#b87a44",
+   "cloth": "#f2ede0",
+   "clothShade": "#d8cfb8",
+   "trim": "#e2b13c",
+   "iris": "#3a2210"
+  },
+  "surya": {
+   "base": "vishnu",
+   "skin": "#f2b45a",
+   "skinShade": "#d0883a",
+   "cloth": "#c8202f",
+   "clothShade": "#951722",
+   "trim": "#e2b13c",
+   "turban": "mukut",
+   "turbanColor": "#e2b13c",
+   "halo": true,
+   "pearls": true,
+   "garland": true,
+   "earring": true,
+   "mark": "urdhva",
+   "prop": null,
+   "moustache": true
+  },
+  "kunti": {
+   "base": "sita",
+   "cloth": "#e8e0d0",
+   "clothShade": "#c8bfa8",
+   "veil": "#c8a040"
+  },
+  "adhiratha": {
+   "base": "bhishma",
+   "cloth": "#c8a070",
+   "clothShade": "#a8804a",
+   "turban": "round",
+   "turbanColor": "#f2ede0",
+   "turbanShade": "#d8cfb8",
+   "beard": "full",
+   "hair": "#3a2a1a"
+  },
+  "radha": {
+   "base": "jijabai",
+   "cloth": "#8a4a2a",
+   "clothShade": "#6a321a",
+   "veil": "#b8582a",
+   "turban": "veil"
+  },
+  "parashurama": {
+   "base": "bhishma",
+   "cloth": "#e8803a",
+   "clothShade": "#c0601a",
+   "turban": "jata",
+   "beard": "full",
+   "hair": "#e8e4dc",
+   "mark": "tripundra"
+  },
+  "indraBrahmin": {
+   "base": "bhishma",
+   "cloth": "#f2ede0",
+   "clothShade": "#d8cfb8",
+   "turban": "jata",
+   "beard": "full",
+   "hair": "#cfcfcf",
+   "mark": "urdhva"
   }
  },
  "cover": {
-  "title": "एक पिता...|जिसने दोनों बेटे विदा किए",
-  "sub": "चमकौर · 1704",
-  "who": "guru",
-  "set": "chamkaurNight"
+  "title": "जिसे माँ ने जन्म के दिन|नदी में बहा दिया",
+  "sub": "कर्ण",
+  "who": "karnaH",
+  "set": "riverDusk"
  },
  "sources": [
-  "Battle of Chamkaur (December 1704): Sikh tradition and histories, e.g. Hari Ram Gupta, History of the Sikhs vol. 1",
-  "Government of India, Veer Baal Diwas background note"
+  "Vyasa Mahabharata, Adi Parva (Kunti, Surya and the basket; Adhiratha and Radha; the tournament, Kripa and Bhima, Anga)",
+  "Shanti Parva 2-3 (Parashurama's curse; the worm)",
+  "Vana Parva, Kundalaharana Parva (Indra takes the kavach and kundala)",
+  "Udyoga Parva (Kunti meets Karna)",
+  "Karna Parva (the chariot wheel, Karna's death); Stri/Shanti Parva (the Pandavas learn he was their brother)"
  ],
  "lines": [
   {
-   "text": "Jis pita ne poore desh ko ladna sikhaaya... usi ko ek din, apne dono beton ko apne haathon se vida karna pada.",
-   "tts": "जिस पिता ने पूरे देश को लड़ना सिखाया... उसी को एक दिन, अपने दोनों बेटों को अपने हाथों से विदा करना पड़ा।",
-   "caps": "जिस *पिता ने | लड़ना *सिखाया | दोनों *बेटों को | *विदा करना पड़ा",
+   "text": "Mahabharat ka sabse bada yoddha... jise uski apni maa ne, janm ke din hi, nadi mein baha diya.",
+   "tts": "महाभारत का सबसे बड़ा योद्धा... जिसे उसकी अपनी माँ ने, जन्म के दिन ही, नदी में बहा दिया।",
+   "caps": "सबसे बड़ा *योद्धा | उसकी अपनी *माँ ने | नदी में *बहा दिया",
    "scenes": [
     {
-     "who": "guru",
-     "set": "chamkaurNight",
+     "who": "karnaH",
+     "set": "kurukshetra",
      "shot": "eyes",
      "mood": "sad",
      "talk": false,
@@ -88,307 +124,520 @@
      "type": "talk"
     },
     {
-     "from": "usi",
-     "who": "guru",
-     "set": "chamkaurNight",
-     "shot": "medium",
-     "mood": "calm",
-     "talk": false,
+     "from": "maa",
+     "set": "riverDusk",
      "camera": "pullout",
-     "type": "talk"
+     "type": "place"
     },
     {
-     "from": "vida",
-     "text": "गुरु गोबिंद सिंह जी",
-     "sub": "चमकौर, १७०४",
-     "set": "chamkaurNight",
+     "from": "nadi",
+     "text": "कर्ण",
+     "sub": "सूर्य पुत्र",
+     "set": "riverDusk",
      "grade": "gold",
      "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Anandpur chhoot chuka tha. Sarsa nadi ki baadh mein, parivar bichhad gaya tha.",
-   "tts": "आनंदपुर छूट चुका था। सरसा नदी की बाढ़ में, परिवार बिछड़ गया था।",
-   "caps": "आनंदपुर *छूट चुका | सरसा की *बाढ़ | परिवार *बिछड़ गया",
+   "text": "Raajkumari Kunti ko rishi Durvasa se ek mantra mila tha. Jis devta ko bulaati, woh aa jaate.",
+   "tts": "राजकुमारी कुंती को ऋषि दुर्वासा से एक मंत्र मिला था। जिस देवता को बुलाती, वो आ जाते।",
+   "caps": "राजकुमारी *कुंती | ऋषि *दुर्वासा | एक *मंत्र",
    "scenes": [
     {
-     "set": "ghatRain",
-     "grade": "cold",
-     "type": "place"
-    },
-    {
-     "from": "parivar",
-     "text": "बिछड़ना",
-     "set": "ghatRain",
-     "grade": "cold",
-     "type": "bigtext"
-    }
-   ]
-  },
-  {
-   "text": "Maa aur do chhote bete kahin aur. Saath bache bas do bade bete... Ajit Singh aur Jujhar Singh.",
-   "tts": "माँ और दो छोटे बेटे कहीं और। साथ बचे बस दो बड़े बेटे... अजीत सिंह और जुझार सिंह।",
-   "caps": "दो *छोटे बेटे | कहीं *और | *अजीत और जुझार",
-   "scenes": [
-    {
-     "set": "nightForest",
-     "grade": "cold",
-     "type": "place"
-    },
-    {
-     "from": "Saath",
-     "left": "ajit",
-     "right": "jujhar",
-     "set": "chamkaur",
-     "talker": "none",
-     "leftMood": "calm",
-     "rightMood": "calm",
-     "type": "duo"
-    }
-   ]
-  },
-  {
-   "text": "Chamkaur ki ek kachchi garhi. Andar chaalis Singh. Bahar... hazaaron ki Mughal fauj.",
-   "tts": "चमकौर की एक कच्ची गढ़ी। अंदर चालीस सिंह। बाहर... हज़ारों की मुग़ल फ़ौज।",
-   "caps": "एक *कच्ची गढ़ी | अंदर *चालीस सिंह | बाहर *हज़ारों",
-   "scenes": [
-    {
-     "set": "chamkaur",
-     "type": "place"
-    },
-    {
-     "from": "chaalis",
-     "text": "४०",
-     "sub": "सिंह",
-     "set": "chamkaur",
-     "type": "bigtext"
-    },
-    {
-     "from": "hazaaron",
-     "who": "mughalGeneral",
-     "set": "army",
-     "army": "#2f6a4a",
-     "count": 5,
-     "type": "reveal"
-    }
-   ]
-  },
-  {
-   "text": "Singh paanch paanch ke jathon mein bahar nikalte... aur laut kar nahi aate.",
-   "tts": "सिंह पाँच पाँच के जत्थों में बाहर निकलते... और लौट कर नहीं आते।",
-   "caps": "पाँच पाँच के *जत्थे | लौट कर *नहीं आते",
-   "scenes": [
-    {
-     "kind": "sikh",
-     "enemy": "#2f6a4a",
-     "type": "charge"
-    },
-    {
-     "from": "laut",
-     "kind": "sikh",
-     "enemy": "#2f6a4a",
-     "set": "chamkaur",
-     "grade": "blood",
-     "type": "battle"
-    }
-   ]
-  },
-  {
-   "text": "Tab athaarah saal ke Ajit Singh pita ke saamne aaye. Bole, ab meri baari.",
-   "tts": "तब अठारह साल के अजीत सिंह पिता के सामने आए। बोले, अब मेरी बारी।",
-   "caps": "अठारह साल के *अजीत | पिता के *सामने | अब मेरी *बारी",
-   "scenes": [
-    {
-     "who": "ajit",
+     "who": "kunti",
      "pace": "walk",
-     "set": "chamkaur",
-     "mood": "determined",
+     "set": "palace",
+     "mood": "calm",
      "type": "move"
     },
     {
-     "from": "Bole",
-     "who": "ajit",
-     "set": "chamkaur",
-     "shot": "close",
-     "mood": "determined",
+     "from": "mantra",
+     "text": "मंत्र",
+     "set": "palace",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Bachpane ki utsukta mein, usne Surya dev ko pukaara. Aur Surya dev saamne prakat ho gaye.",
+   "tts": "बचपने की उत्सुकता में, उसने सूर्य देव को पुकारा। और सूर्य देव सामने प्रकट हो गए।",
+   "caps": "बचपने की *उत्सुकता | *सूर्य देव | *प्रकट हो गए",
+   "scenes": [
+    {
+     "who": "surya",
+     "set": "sun",
+     "arms": "bless",
+     "type": "divine"
+    }
+   ]
+  },
+  {
+   "text": "Unke aashirvaad se Kunti ko ek beta hua. Janm se hi kavach aur kundal pehne, suraj jaisa chamakta.",
+   "tts": "उनके आशीर्वाद से कुंती को एक बेटा हुआ। जन्म से ही कवच और कुंडल पहने, सूरज जैसा चमकता।",
+   "caps": "एक *बेटा | *कवच और कुंडल | सूरज जैसा *चमकता",
+   "scenes": [
+    {
+     "who": "kunti",
+     "set": "palaceNight",
+     "mood": "smile",
+     "shot": "medium",
+     "type": "hold"
+    },
+    {
+     "from": "kavach",
+     "text": "कवच कुंडल",
+     "set": "palaceNight",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Par Kunti kunwaari thi. Duniya kya kahegi? Woh darr gayi.",
+   "tts": "पर कुंती कुँवारी थी। दुनिया क्या कहेगी? वो डर गई।",
+   "caps": "कुंती *कुँवारी थी | दुनिया क्या *कहेगी? | वो *डर गई",
+   "scenes": [
+    {
+     "who": "kunti",
+     "set": "palaceNight",
+     "shot": "eyes",
+     "mood": "scared",
+     "talk": false,
+     "letterbox": true,
      "type": "talk"
     }
    ]
   },
   {
-   "text": "Ek pita jaanta tha, ye beta laut kar nahi aayega.",
-   "tts": "एक पिता जानता था, ये बेटा लौट कर नहीं आएगा।",
-   "caps": "एक पिता *जानता था | लौट कर *नहीं आएगा",
+   "text": "Roti hui aankhon se usne bachche ko ek tokri mein rakha... aur nadi mein chhod diya.",
+   "tts": "रोती हुई आँखों से उसने बच्चे को एक टोकरी में रखा... और नदी में छोड़ दिया।",
+   "caps": "रोती हुई *आँखें | एक *टोकरी | नदी में *छोड़ दिया",
    "scenes": [
     {
-     "who": "guru",
-     "set": "chamkaur",
+     "who": "kunti",
+     "set": "riverDusk",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "nadi",
+     "set": "riverBasket",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Tokri behti rahi. Aur Ganga ke kinaare, ek saarathi Adhirath ko mili.",
+   "tts": "टोकरी बहती रही। और गंगा के किनारे, एक सारथी अधिरथ को मिली।",
+   "caps": "टोकरी *बहती रही | गंगा के *किनारे | सारथी *अधिरथ",
+   "scenes": [
+    {
+     "set": "riverBasket",
+     "camera": "pushin",
+     "type": "place"
+    },
+    {
+     "from": "saarathi",
+     "who": "adhiratha",
+     "pace": "walk",
+     "set": "river",
+     "mood": "shocked",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Adhirath aur unki patni Radha ne use apna beta banaaya. Naam pada... Radhey.",
+   "tts": "अधिरथ और उनकी पत्नी राधा ने उसे अपना बेटा बनाया। नाम पड़ा... राधेय।",
+   "caps": "अपना *बेटा बनाया | नाम पड़ा *राधेय",
+   "scenes": [
+    {
+     "who": "radha",
+     "set": "village",
+     "mood": "smile",
+     "shot": "medium",
+     "type": "hold"
+    },
+    {
+     "from": "Radhey",
+     "text": "राधेय",
+     "set": "village",
+     "grade": "warm",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Sabse bada dhanurdhar banne ke liye, woh Parshuram ke paas gaya... ek braahman ban kar.",
+   "tts": "सबसे बड़ा धनुर्धर बनने के लिए, वो परशुराम के पास गया... एक ब्राह्मण बन कर।",
+   "caps": "सबसे बड़ा *धनुर्धर | *परशुराम के पास | *ब्राह्मण बन कर",
+   "scenes": [
+    {
+     "kind": "bow",
+     "glintAt": "dhanurdhar",
+     "grade": "gold",
+     "type": "prop"
+    },
+    {
+     "from": "Parshuram",
+     "who": "parashurama",
+     "set": "tapasya",
+     "shot": "medium",
+     "mood": "calm",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Ek din guru uski god mein sir rakh kar so gaye. Tabhi ek keeda uski jaangh mein ghus gaya.",
+   "tts": "एक दिन गुरु उसकी गोद में सिर रख कर सो गए। तभी एक कीड़ा उसकी जाँघ में घुस गया।",
+   "caps": "गुरु *सो गए | एक *कीड़ा | जाँघ में *घुसा",
+   "scenes": [
+    {
+     "set": "tapasya",
+     "grade": "warm",
+     "type": "place"
+    },
+    {
+     "from": "keeda",
+     "text": "दर्द",
+     "set": "tapasya",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Khoon behta raha. Par Karna hila nahi... taaki guru ki neend na toote.",
+   "tts": "ख़ून बहता रहा। पर कर्ण हिला नहीं... ताकि गुरु की नींद न टूटे।",
+   "caps": "ख़ून *बहता रहा | कर्ण *हिला नहीं | गुरु की *नींद",
+   "scenes": [
+    {
+     "who": "karnaPlain",
+     "set": "tapasya",
+     "shot": "eyes",
+     "mood": "sad",
+     "talk": false,
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Guru jaage. Bole: itna dard koi braahman nahi seh sakta. Sach bata, tu kaun hai?",
+   "tts": "गुरु जागे। बोले: इतना दर्द कोई ब्राह्मण नहीं सह सकता। सच बता, तू कौन है?",
+   "caps": "गुरु *जागे | इतना *दर्द | तू *कौन है?",
+   "scenes": [
+    {
+     "who": "parashurama",
+     "set": "tapasya",
+     "shot": "close",
+     "mood": "angry",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aur shraap mila: jis din tujhe meri vidya sabse zyaada chahiye hogi... usi din tu use bhool jaayega.",
+   "tts": "और श्राप मिला: जिस दिन तुझे मेरी विद्या सबसे ज़्यादा चाहिए होगी... उसी दिन तू उसे भूल जाएगा।",
+   "caps": "और *श्राप मिला | सबसे *ज़्यादा ज़रूरत | तू *भूल जाएगा",
+   "scenes": [
+    {
+     "text": "श्राप",
+     "set": "tapasya",
+     "grade": "blood",
+     "camera": "crash",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Hastinapur ki pratiyogita mein usne Arjun ko lalkaara. Kripacharya ne poochha: tumhare pita kaun hain?",
+   "tts": "हस्तिनापुर की प्रतियोगिता में उसने अर्जुन को ललकारा। कृपाचार्य ने पूछा: तुम्हारे पिता कौन हैं?",
+   "caps": "अर्जुन को *ललकारा | तुम्हारे *पिता कौन?",
+   "scenes": [
+    {
+     "left": "karnaH",
+     "right": "arjun",
+     "set": "kurukshetra",
+     "talker": "left",
+     "leftMood": "determined",
+     "rightMood": "proud",
+     "type": "duo"
+    },
+    {
+     "from": "Kripacharya",
+     "text": "पिता कौन?",
+     "set": "kurukshetra",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Karna ka sir jhuk gaya. Bheem hansa: jaao, ghode ka chaabuk pakdo, sootputra.",
+   "tts": "कर्ण का सिर झुक गया। भीम हँसा: जाओ, घोड़े का चाबुक पकड़ो, सूतपुत्र।",
+   "caps": "कर्ण का सिर *झुका | भीम *हँसा | *सूतपुत्र",
+   "scenes": [
+    {
+     "who": "karnaH",
+     "set": "kurukshetra",
      "shot": "eyes",
      "mood": "sad",
      "talk": false,
      "letterbox": true,
      "type": "talk"
+    },
+    {
+     "from": "Bheem",
+     "text": "सूतपुत्र!",
+     "set": "kurukshetra",
+     "grade": "blood",
+     "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Phir bhi Guru ji ne khud unhe shastra pehnaaye. Aur aashirvaad diya.",
-   "tts": "फिर भी गुरु जी ने ख़ुद उन्हें शस्त्र पहनाए। और आशीर्वाद दिया।",
-   "caps": "ख़ुद *शस्त्र पहनाए | और *आशीर्वाद",
+   "text": "Aur bheed mein, ek maa ne us kavach ko pehchaan liya. Kunti. Woh behosh ho gayi.",
+   "tts": "और भीड़ में, एक माँ ने उस कवच को पहचान लिया। कुंती। वो बेहोश हो गई।",
+   "caps": "कवच को *पहचाना | *कुंती | *बेहोश",
    "scenes": [
     {
-     "giver": "guru",
-     "receiver": "ajit",
-     "set": "chamkaur",
-     "item": "#c0c8d8",
-     "at": "shastra",
-     "type": "gift"
+     "who": "kunti",
+     "set": "palace",
+     "shot": "close",
+     "mood": "shocked",
+     "talk": false,
+     "type": "talk"
     },
     {
-     "from": "aashirvaad",
-     "text": "आशीर्वाद",
-     "set": "chamkaur",
+     "from": "behosh",
+     "text": "माँ",
+     "set": "palace",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Tab sirf ek aadmi ne uska haath thaama. Duryodhan. Usi pal use Ang desh ka raja bana diya.",
+   "tts": "तब सिर्फ़ एक आदमी ने उसका हाथ थामा। दुर्योधन। उसी पल उसे अंग देश का राजा बना दिया।",
+   "caps": "सिर्फ़ एक *आदमी | *दुर्योधन | अंग का *राजा",
+   "scenes": [
+    {
+     "who": "duryodhan",
+     "pace": "walk",
+     "set": "kurukshetra",
+     "mood": "smile",
+     "type": "move"
+    },
+    {
+     "from": "Ang",
+     "giver": "duryodhan",
+     "receiver": "karnaH",
+     "set": "palace",
+     "item": "#e2b13c",
+     "at": "raja",
+     "type": "gift"
+    }
+   ]
+  },
+  {
+   "text": "Jisne izzat di, use Karna ne zindagi bhar ki dosti di. Chaahe woh galat ho.",
+   "tts": "जिसने इज़्ज़त दी, उसे कर्ण ने ज़िंदगी भर की दोस्ती दी। चाहे वो ग़लत हो।",
+   "caps": "जिसने *इज़्ज़त दी | ज़िंदगी भर की *दोस्ती | चाहे *ग़लत हो",
+   "scenes": [
+    {
+     "left": "karnaH",
+     "right": "duryodhan",
+     "set": "palace",
+     "talker": "none",
+     "leftMood": "proud",
+     "rightMood": "smile",
+     "type": "duo"
+    },
+    {
+     "from": "dosti",
+     "text": "दोस्ती",
+     "set": "palace",
      "grade": "gold",
      "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Ajit Singh sher ki tarah lade. Aur garhi ki deewar ke neeche... veergati ko praapt hue.",
-   "tts": "अजीत सिंह शेर की तरह लड़े। और गढ़ी की दीवार के नीचे... वीरगति को प्राप्त हुए।",
-   "caps": "*शेर की तरह | दीवार के *नीचे | *वीरगति",
+   "text": "Phir Indra ek braahman ban kar aaye. Daan mein maanga... uska kavach aur kundal.",
+   "tts": "फिर इंद्र एक ब्राह्मण बन कर आए। दान में माँगा... उसका कवच और कुंडल।",
+   "caps": "इंद्र *ब्राह्मण बन कर | दान में *माँगा | *कवच और कुंडल",
    "scenes": [
     {
-     "who": "ajit",
-     "set": "chamkaur",
-     "weapon": "sword",
-     "type": "attack"
-    },
-    {
-     "from": "veergati",
-     "set": "chamkaurNight",
-     "grade": "blood",
-     "type": "place"
-    }
-   ]
-  },
-  {
-   "text": "Upar se pita ne ye sab dekha. Aankh nahi jhuki.",
-   "tts": "ऊपर से पिता ने ये सब देखा। आँख नहीं झुकी।",
-   "caps": "ऊपर से *देखा | आँख *नहीं झुकी",
-   "scenes": [
-    {
-     "who": "guru",
-     "set": "chamkaurNight",
-     "shot": "close",
-     "mood": "proud",
+     "who": "indraBrahmin",
+     "set": "riverDusk",
+     "shot": "medium",
+     "mood": "sly",
      "talk": false,
      "type": "talk"
+    },
+    {
+     "from": "kavach",
+     "who": "karnaH",
+     "set": "riverDusk",
+     "flag": false,
+     "mood": "calm",
+     "type": "hero"
     }
    ]
   },
   {
-   "text": "Tab chaudah saal ke Jujhar Singh aage aaye. Bhai gaya hai... main kaise ruk jaaun?",
-   "tts": "तब चौदह साल के जुझार सिंह आगे आए। भाई गया है... मैं कैसे रुक जाऊँ?",
-   "caps": "चौदह साल के *जुझार | भाई *गया है | कैसे *रुक जाऊँ?",
+   "text": "Karna jaanta tha, ye kavach hi uski jaan hai. Phir bhi usne apne shareer se kaat kar de diya.",
+   "tts": "कर्ण जानता था, ये कवच ही उसकी जान है। फिर भी उसने अपने शरीर से काट कर दे दिया।",
+   "caps": "कवच ही उसकी *जान | शरीर से *काट कर | *दे दिया",
    "scenes": [
     {
-     "who": "jujhar",
-     "set": "chamkaurNight",
-     "shot": "close",
-     "mood": "determined",
-     "type": "talk"
+     "giver": "karnaH",
+     "receiver": "indraBrahmin",
+     "set": "riverDusk",
+     "item": "#ffd35a",
+     "at": "kaat",
+     "type": "gift"
     },
     {
-     "from": "Bhai",
-     "left": "guru",
-     "right": "jujhar",
-     "set": "chamkaurNight",
-     "talker": "right",
-     "leftMood": "sad",
-     "rightMood": "determined",
+     "from": "diya",
+     "text": "दानवीर",
+     "set": "riverDusk",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Yuddh se pehle Kunti aayi. Boli: tum mere sabse bade bete ho.",
+   "tts": "युद्ध से पहले कुंती आई। बोली: तुम मेरे सबसे बड़े बेटे हो।",
+   "caps": "युद्ध से *पहले | सबसे बड़े *बेटे",
+   "scenes": [
+    {
+     "set": "riverDusk",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Boli",
+     "left": "kunti",
+     "right": "karnaPlain",
+     "set": "riverDusk",
+     "talker": "left",
+     "leftMood": "crying",
+     "rightMood": "shocked",
      "type": "duo"
     }
    ]
   },
   {
-   "text": "Pita ne doosre bete ko bhi vida kiya.",
-   "tts": "पिता ने दूसरे बेटे को भी विदा किया।",
-   "caps": "दूसरे बेटे को *भी | *विदा",
+   "text": "Karna ne bas itna kaha: maa, jab duniya mujhe sootputra keh rahi thi... tab tum kahaan thi?",
+   "tts": "कर्ण ने बस इतना कहा: माँ, जब दुनिया मुझे सूतपुत्र कह रही थी... तब तुम कहाँ थी?",
+   "caps": "जब दुनिया *सूतपुत्र | तब तुम *कहाँ थी?",
    "scenes": [
     {
-     "who": "jujhar",
-     "pace": "walk",
-     "set": "chamkaurNight",
-     "mood": "determined",
-     "type": "move"
-    },
-    {
-     "from": "vida",
-     "text": "विदा",
-     "set": "chamkaurNight",
-     "grade": "cold",
-     "type": "bigtext"
+     "who": "karnaPlain",
+     "set": "riverDusk",
+     "shot": "eyes",
+     "mood": "crying",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
     }
    ]
   },
   {
-   "text": "Jujhar Singh bhi ladte ladte shaheed hue. Ek hi shaam, dono bete.",
-   "tts": "जुझार सिंह भी लड़ते लड़ते शहीद हुए। एक ही शाम, दोनों बेटे।",
-   "caps": "लड़ते लड़ते *शहीद | एक ही *शाम | *दोनों बेटे",
+   "text": "Kurukshetra, satrahvaan din. Rath ka pahiya zameen mein dhans gaya. Aur shraap ki tarah, mantra yaad hi nahi aaya.",
+   "tts": "कुरुक्षेत्र, सत्रहवाँ दिन। रथ का पहिया ज़मीन में धँस गया। और श्राप की तरह, मंत्र याद ही नहीं आया।",
+   "caps": "सत्रहवाँ *दिन | पहिया *धँस गया | मंत्र *याद नहीं",
    "scenes": [
     {
-     "kind": "sikh",
-     "enemy": "#2f6a4a",
-     "grade": "blood",
-     "type": "charge"
+     "big": "१७",
+     "sub": "वाँ दिन",
+     "set": "kurukshetra",
+     "type": "date"
     },
     {
-     "from": "shaam",
-     "set": "chamkaurNight",
+     "from": "pahiya",
+     "kind": "pandava",
+     "enemy": "#c8202f",
+     "set": "kurukshetra",
+     "grade": "blood",
+     "type": "battle"
+    },
+    {
+     "from": "mantra",
+     "who": "karnaPlain",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "shocked",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Arjun ka teer chala. Aur Surya ka putra... dhalte suraj ke saath gir gaya.",
+   "tts": "अर्जुन का तीर चला। और सूर्य का पुत्र... ढलते सूरज के साथ गिर गया।",
+   "caps": "अर्जुन का *तीर | सूर्य का *पुत्र | *गिर गया",
+   "scenes": [
+    {
+     "kind": "bow",
+     "grade": "blood",
+     "camera": "crash",
+     "type": "prop"
+    },
+    {
+     "from": "Surya",
+     "set": "riverDusk",
      "grade": "cold",
-     "letterbox": true,
      "type": "place"
     }
    ]
   },
   {
-   "text": "Aur us raat Guru ji ne kya kaha? Unhone shukr kiya. Ki ye bete Waheguru ki amaanat the... laut gaye.",
-   "tts": "और उस रात गुरु जी ने क्या कहा? उन्होंने शुक्र किया। कि ये बेटे वाहेगुरु की अमानत थे... लौट गए।",
-   "caps": "*गुरु जी | ने *क्या कहा? | उन्होंने *शुक्र किया | वाहेगुरु की *अमानत",
+   "text": "Tab Pandavon ko pata chala... jise woh sootputra kehte rahe, woh unka sabse bada bhai tha.",
+   "tts": "तब पांडवों को पता चला... जिसे वो सूतपुत्र कहते रहे, वो उनका सबसे बड़ा भाई था।",
+   "caps": "तब *पता चला | सबसे बड़ा *भाई",
    "scenes": [
     {
-     "who": "guru",
-     "set": "chamkaurNight",
-     "shot": "eyes",
-     "mood": "calm",
+     "who": "arjun",
+     "set": "kurukshetra",
+     "shot": "close",
+     "mood": "crying",
      "talk": false,
      "type": "talk"
     },
     {
-     "from": "Waheguru",
-     "set": "gurdwara",
-     "grade": "gold",
-     "type": "place"
+     "from": "bhai",
+     "text": "भाई",
+     "set": "kurukshetra",
+     "grade": "cold",
+     "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Dukh ko himmat bana lena... yahi tha Guru ka raasta.",
-   "tts": "दुख को हिम्मत बना लेना... यही था गुरु का रास्ता।",
-   "caps": "दुख को *हिम्मत | गुरु का *रास्ता",
+   "text": "Karna khalnaayak nahi tha. Woh us apmaan ka jawaab tha... jo duniya ne ek bachche ko diya.",
+   "tts": "कर्ण खलनायक नहीं था। वो उस अपमान का जवाब था... जो दुनिया ने एक बच्चे को दिया।",
+   "caps": "खलनायक *नहीं था | अपमान का *जवाब | एक *बच्चे को",
    "scenes": [
     {
-     "text": "दुख → हिम्मत",
-     "set": "chamkaurNight",
+     "set": "riverBasket",
      "grade": "gold",
-     "type": "bigtext"
+     "type": "place"
     },
     {
-     "from": "Guru",
-     "who": "guru",
-     "set": "chamkaur",
+     "from": "apmaan",
+     "who": "karnaH",
+     "set": "kurukshetra",
      "camera": "low",
      "grade": "gold",
      "flag": false,
@@ -397,21 +646,14 @@
    ]
   },
   {
-   "text": "In veer Sahibzaadon ko naman. Comment mein likhiye... Waheguru.",
-   "tts": "इन वीर साहिबज़ादों को नमन। कमेंट में लिखिए... वाहेगुरु।",
-   "caps": "वीर *साहिबज़ादों को नमन | कमेंट में *लिखिए | *वाहेगुरु",
+   "text": "Aapko kya lagta hai, Karna sahi tha ya galat? Comment karke batayiye.",
+   "tts": "आपको क्या लगता है, कर्ण सही था या ग़लत? कमेंट करके बताइए।",
+   "caps": "कर्ण *सही था | या *ग़लत? | *कमेंट करें",
    "scenes": [
     {
-     "set": "gurdwara",
-     "camera": "pullout",
-     "grade": "gold",
-     "type": "place"
-    },
-    {
-     "from": "Comment",
-     "text": "वाहेगुरु",
-     "sub": "कमेंट में लिखिए",
-     "set": "gurdwara",
+     "text": "सही या ग़लत?",
+     "sub": "कमेंट करें",
+     "set": "sun",
      "grade": "gold",
      "type": "bigtext"
     }
@@ -419,15 +661,15 @@
   }
  ],
  "post": {
-  "title": "एक पिता, जिसने एक शाम में दोनों बेटे विदा किए | चमकौर 1704 #shorts",
-  "description": "चमकौर की कच्ची गढ़ी, दिसंबर 1704। गुरु गोबिंद सिंह जी ने अपने हाथों से बाबा अजीत सिंह और बाबा जुझार सिंह को युद्ध के लिए तैयार किया। कमेंट में लिखिए: वाहेगुरु 🙏\n#Chamkaur #Sahibzade #GuruGobindSinghJi #VeerBaalDiwas #SikhHistory #shorts",
+  "title": "जिसे माँ ने जन्म के दिन नदी में बहा दिया | कर्ण की पूरी कहानी #shorts",
+  "description": "महाभारत: सूर्य पुत्र कर्ण। टोकरी में नदी में बहाया गया, सारथी के घर पला, परशुराम से श्राप मिला, दुनिया ने \"सूतपुत्र\" कहा, इंद्र को अपना कवच दान कर दिया... और मरने के बाद पता चला कि वो पांडवों का सबसे बड़ा भाई था। आपको क्या लगता है, कर्ण सही था? 🏹\n#Karna #Mahabharata #Kunti #SuryaPutra #DaanVeer #shorts",
   "tags": [
-   "Chamkaur",
-   "Sahibzade",
-   "Guru Gobind Singh",
-   "Ajit Singh",
-   "Jujhar Singh",
-   "Sikh history",
+   "Karna",
+   "Mahabharata",
+   "Kunti",
+   "Surya Putra",
+   "Daanveer Karna",
+   "Parshuram",
    "shorts"
   ]
  }
