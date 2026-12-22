@@ -1,5 +1,5 @@
 {
- "next_day": 3,
+ "next_day": 4,
  "log": [
   {
    "day": 30,
@@ -27,6 +27,15 @@
    "niche": true,
    "at": "2026-12-21 04:27 UTC",
    "drive": "https://drive.google.com/file/d/1SkyxTe7wLWnv3QMX-5IQ8L_WvWVA2jjJ/view?usp=drivesdk"
+  },
+  {
+   "day": 3,
+   "topic": "Karna: abandoned on the day he was born",
+   "event": null,
+   "series": "Mahabharata",
+   "niche": false,
+   "at": "2026-12-22 04:33 UTC",
+   "drive": "https://drive.google.com/file/d/1KvAzFVR_K9wUWoqRautNi4A0aM6jHXFO/view?usp=drivesdk"
   }
  ]
 }
