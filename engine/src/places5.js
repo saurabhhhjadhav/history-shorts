@@ -119,3 +119,22 @@ function sunSet(t) {
   o += F('M0,1560 C200,1500 420,1540 560,1500 C720,1460 900,1520 1080,1490 L1080,1920 L0,1920 Z', '#6a2a1e') + F('M0,1700 C300,1650 700,1690 1080,1660 L1080,1920 L0,1920 Z', '#3a1612');
   return o;
 }
+
+/** 3D-rendered background plates (engine/assets/plates/*.jpg, made with three.js, 15% larger than the frame).
+ *  The plate drifts slowly (parallax-like), with live fog and fire flicker on top. names: camp, banyan, fort, burning */
+function plateSet(name, t, o = {}) {
+  const dx = Math.sin(t * 0.13) * 40 - 81, dy = Math.cos(t * 0.11) * 26 - 144, k = 1 + 0.03 * Math.sin(t * 0.07);
+  const SQ = globalThis.PLATE_SEQ && PLATE_SEQ[name];
+  if (SQ) {   // a real 3D camera move: one rendered frame per video frame, the move spread over the shot (up to 6 s)
+    const lt = globalThis.SHOT_LT || 0, d = Math.max(1, Math.min(6, globalThis.SHOT_D || 3)), off = o.seqStart != null ? o.seqStart : 0;
+    const u = Math.min(1, off + (lt / d) * (1 - off) * Math.min(1, d / 6) * 1.0);
+    const idx = Math.min(SQ - 1, Math.max(0, Math.round(u * (SQ - 1))));
+    let out = `<image href="assets/seq/${name}/f${String(idx).padStart(3, '0')}.jpg" x="0" y="0" width="1080" height="1920" preserveAspectRatio="none"/>`;
+    if (name === 'burning' || name === 'camp') out += `<rect width="1080" height="1920" fill="#ff6a1a" opacity="${(0.03 + 0.03 * Math.abs(Math.sin(t * 7.3) * Math.sin(t * 3.1))).toFixed(3)}" style="mix-blend-mode:screen"/>`;
+    return out;
+  }
+  let out = `<rect width="1080" height="1920" fill="#05060c"/><g transform="translate(540,960) scale(${k.toFixed(4)}) translate(-540,-960)"><image href="assets/plates/${name}.jpg" x="${dx.toFixed(1)}" y="${dy.toFixed(1)}" width="1242" height="2208" preserveAspectRatio="none"/></g>`;
+  if (name === 'burning' || name === 'camp') out += `<rect width="1080" height="1920" fill="#ff6a1a" opacity="${(0.04 + 0.04 * Math.abs(Math.sin(t * 7.3) * Math.sin(t * 3.1))).toFixed(3)}" style="mix-blend-mode:screen"/>`;
+  for (let i = 0; i < 4; i++) { const x = ((t * (18 + i * 7) + i * 300) % 1600) - 260; out += `<ellipse cx="${x.toFixed(0)}" cy="${1350 + i * 110}" rx="420" ry="70" fill="${name === 'burning' ? '#3a1a10' : '#8a96c0'}" opacity="0.09"/>`; }
+  return out;
+}

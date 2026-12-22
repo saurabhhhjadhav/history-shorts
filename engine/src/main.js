@@ -6,6 +6,7 @@ function draw(t) {
   t = cl(t, 0, T.dur - 1e-4);
   const S = OP._shots; let i = S.length - 1; while (i > 0 && S[i].at > t) i--;
   const sh = S[i], end = i < S.length - 1 ? S[i + 1].at : T.dur, d = Math.max(0.2, end - sh.at), lt = t - sh.at;
+  globalThis.SHOT_LT = lt; globalThis.SHOT_D = d;
   let out = sh.draw(lt, d, t);
   if (sh.camera) { const u = ease(cl(lt / d)), C = sh.camera;
     const tf = C === 'pushin' ? `translate(540,960) scale(${1 + 0.28 * u}) translate(-540,-960)`
@@ -46,6 +47,7 @@ function draw(t) {
     buildCaptions(script);
     const { shots, cues } = buildShots(script);
     shots.sort((a, b) => a.at - b.at);
+    OP.imgs = async () => { const C = (OP._ic = OP._ic || {}); await Promise.all([...document.querySelectorAll('image')].map((im) => { const u = im.getAttribute('href'); return C[u] || (C[u] = new Promise((r) => { const I = new Image(); I.onload = I.onerror = () => r(); I.src = u; })); })); await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))); };
     OP._shots = shots; OP.script = script; if (script.finish === false) FINISH.on = false;
     OP.duration = () => T.dur;
     OP.draw = draw;

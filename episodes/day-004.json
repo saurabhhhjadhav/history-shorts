@@ -1,171 +1,133 @@
 {
  "day": 4,
- "topic": "Umberkhind 1661: the Maratha woman on the Mughal side (Raibagan)",
- "series": "Shivaji Maharaj",
+ "topic": "Ashwatthama: the night massacre and the curse (horror special)",
+ "series": "Mahabharata",
  "event": null,
  "niche": true,
  "style": "emotional",
- "hook_style": "paradox",
+ "hook_style": "secret",
+ "genre": "horror",
+ "voice_id": "Aano0MRpH01ekWzUtv60",
+ "speed": 1.02,
  "cast": {
-  "kartalab": {
-   "base": "afzal",
-   "cloth": "#3a5a7a",
-   "clothShade": "#26405a",
-   "armsOpen": false
+  "ash": {
+   "base": "arjun",
+   "cloth": "#2a2a3a",
+   "clothShade": "#1a1a26",
+   "trim": "#8a8a9a",
+   "turban": "jata",
+   "hair": "#1a120c",
+   "beard": "full",
+   "mark": null,
+   "prop": null,
+   "gem": true,
+   "iris": "#2a1a10"
   },
-  "raibagan": {
-   "base": "jijabai",
-   "cloth": "#5a2a2a",
-   "clothShade": "#3a1a1a",
-   "veil": "#7a3a2a",
-   "turban": "veil"
+  "ashCursed": {
+   "base": "arjun",
+   "cloth": "#3a3630",
+   "clothShade": "#24221e",
+   "trim": "#5a564e",
+   "turban": "jata",
+   "hair": "#4a4844",
+   "beard": "full",
+   "mark": null,
+   "prop": null,
+   "gem": false,
+   "iris": "#2a1a10",
+   "wound": true,
+   "glowEyes": true,
+   "skin": "#a8988a",
+   "skinShade": "#857668",
+   "browUp": 0
+  },
+  "ashMad": {
+   "base": "arjun",
+   "cloth": "#2a2a3a",
+   "clothShade": "#1a1a26",
+   "trim": "#8a8a9a",
+   "turban": "jata",
+   "hair": "#1a120c",
+   "beard": "full",
+   "mark": null,
+   "prop": null,
+   "gem": true,
+   "iris": "#2a1a10",
+   "glowEyes": true
   }
  },
  "cover": {
-  "title": "मुग़लों की तरफ़ से लड़ी...|फिर भी झुकी शिवाजी के आगे",
-  "sub": "रायबाग़न · उंबरखिंड 1661",
-  "left": "raibagan",
-  "right": "shivaji",
-  "leftSet": "ghat",
-  "rightSet": "ghatDawn"
+  "title": "हर सुबह मंदिर में|ताज़े फूल... कौन चढ़ाता है?",
+  "sub": "अश्वत्थामा",
+  "who": "ashCursed",
+  "set": "fort3d"
  },
  "sources": [
-  "Jadunath Sarkar, Shivaji and His Times (Umberkhind, Feb 1661; Raibagan of Mahur)",
-  "Sabhasad Bakhar; Maharashtra State Gazetteer, Pune district"
+  "Vyasa Mahabharata, Sauptika Parva 1 (the owl and the crows), 6-8 (the being at the gate, Shiva, the night massacre), 10-16 (Draupadi, the gem, the Brahmashira, Krishna's curse of 3000 years)",
+  "Asirgarh fort (Burhanpur, MP): local belief that Ashwatthama worships at the Gupteshwar Mahadev temple (folk tradition)"
  ],
  "lines": [
   {
-   "text": "Ek Marathi aurat... jo Mughalon ki taraf se lad rahi thi. Aur usi ne ek Mughal fauj ko Shivaji ke aage jhukaaya.",
-   "tts": "एक मराठी औरत... जो मुग़लों की तरफ़ से लड़ रही थी। और उसी ने एक मुग़ल फ़ौज को शिवाजी के आगे झुकाया।",
-   "caps": "एक *मराठी औरत | *मुग़लों की तरफ़ | शिवाजी के *आगे झुकाया",
+   "text": "Raat ke teen baje... Asirgarh ke qile ka ek puraana Shiv mandir.",
+   "tts": "रात के तीन बजे... असीरगढ़ के क़िले का एक पुराना शिव मंदिर।",
+   "caps": "रात के *तीन बजे | *असीरगढ़ का क़िला | पुराना *शिव मंदिर",
    "scenes": [
     {
-     "who": "raibagan",
-     "set": "ghat",
-     "shot": "eyes",
-     "mood": "worried",
-     "talk": false,
+     "set": "fort3d",
+     "camera": "pushin",
      "heartbeat": true,
-     "type": "talk"
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Pujaari subah pahunchte hain... to shivling par pehle se taaze phool chadhe milte hain.",
+   "tts": "पुजारी सुबह पहुँचते हैं... तो शिवलिंग पर पहले से ताज़े फूल चढ़े मिलते हैं।",
+   "caps": "पुजारी *सुबह पहुँचते | पहले से *ताज़े फूल",
+   "scenes": [
+    {
+     "set": "fort3d",
+     "seqStart": 0.5,
+     "type": "place"
     },
     {
-     "from": "Mughalon",
-     "who": "raibagan",
-     "set": "army",
-     "shot": "medium",
-     "mood": "determined",
-     "talk": false,
-     "camera": "pullout",
-     "type": "talk"
-    },
-    {
-     "from": "jhukaaya",
-     "text": "रायबाग़न",
-     "sub": "मराठी सरदारनी",
-     "set": "ghat",
-     "grade": "gold",
+     "from": "phool",
+     "text": "ताज़े फूल",
+     "set": "fort3d",
+     "grade": "cold",
      "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Mahur ke Deshmukh ki vidhwa. Pati Mughalon ki naukri mein the. Unke jaane ke baad... unki fauj usne sambhaali.",
-   "tts": "माहूर के देशमुख की विधवा। पति मुग़लों की नौकरी में थे। उनके जाने के बाद... उनकी फ़ौज उसने सँभाली।",
-   "caps": "देशमुख की *विधवा | मुग़लों की *नौकरी | फ़ौज *सँभाली",
+   "text": "Kaun chadhaata hai? Gaon waale bas ek naam phusphusaate hain.",
+   "tts": "कौन चढ़ाता है? गाँव वाले बस एक नाम फुसफुसाते हैं।",
+   "caps": "*कौन चढ़ाता है? | एक *नाम",
    "scenes": [
     {
-     "set": "palaceNight",
-     "grade": "cold",
-     "type": "place"
-    },
-    {
-     "from": "Pati",
-     "text": "अकेली",
-     "set": "palaceNight",
-     "grade": "cold",
+     "text": "कौन?",
+     "set": "banyan3d",
+     "grade": "night",
      "type": "bigtext"
     },
     {
-     "from": "fauj",
-     "armyColor": "#5a2a2a",
-     "flagColor": "#2f6a4a",
-     "dense": 0.6,
-     "type": "march"
-    }
-   ]
-  },
-  {
-   "text": "Farvari, solah sau iksath. Shaista Khan ne Kartalab Khan ko Konkan bheja. Raibagan bhi saath thi.",
-   "tts": "फ़रवरी, सोलह सौ इकसठ। शाइस्ता ख़ान ने कारतलब ख़ान को कोंकण भेजा। रायबाग़न भी साथ थी।",
-   "caps": "सोलह सौ *इकसठ | *कारतलब ख़ान | रायबाग़न भी *साथ",
-   "scenes": [
-    {
-     "big": "१६६१",
-     "sub": "फ़रवरी",
-     "set": "army",
-     "type": "date"
-    },
-    {
-     "from": "Kartalab",
-     "who": "kartalab",
-     "set": "army",
-     "army": "#3a5a7a",
-     "count": 4,
-     "type": "reveal"
-    }
-   ]
-  },
-  {
-   "text": "Raasta tha Umberkhind. Sahyadri ki ek tang, ghani ghaati.",
-   "tts": "रास्ता था उंबरखिंड। सह्याद्रि की एक तंग, घनी घाटी।",
-   "caps": "रास्ता था *उंबरखिंड | *तंग, घनी घाटी",
-   "scenes": [
-    {
-     "set": "ghat",
-     "camera": "tiltdown",
+     "from": "naam",
+     "set": "banyan3d",
+     "seqStart": 0.6,
      "type": "place"
     }
    ]
   },
   {
-   "text": "Kartalab hansa: chhota sa jungle hai. Par Raibagan chup thi. Woh ye pahaad pehchaanti thi.",
-   "tts": "कारतलब हँसा: छोटा सा जंगल है। पर रायबाग़न चुप थी। वो ये पहाड़ पहचानती थी।",
-   "caps": "छोटा सा *जंगल | रायबाग़न *चुप थी | ये पहाड़ *पहचानती थी",
+   "text": "Ashwatthama.",
+   "tts": "अश्वत्थामा।",
+   "caps": "*अश्वत्थामा",
    "scenes": [
     {
-     "who": "kartalab",
-     "set": "army",
-     "shot": "close",
-     "mood": "sly",
-     "type": "talk"
-    },
-    {
-     "from": "Raibagan",
-     "who": "raibagan",
-     "set": "ghat",
-     "shot": "close",
-     "mood": "worried",
-     "talk": false,
-     "type": "talk"
-    }
-   ]
-  },
-  {
-   "text": "Par Kartalab ek baat nahi jaanta tha. In pahaadon mein, har pathar ke peeche... Shivaji ke maawle chhipe the.",
-   "tts": "पर कारतलब एक बात नहीं जानता था। इन पहाड़ों में, हर पत्थर के पीछे... शिवाजी के मावले छिपे थे।",
-   "caps": "एक बात *नहीं जानता | हर *पत्थर के पीछे | शिवाजी के *मावले",
-   "scenes": [
-    {
-     "set": "ghatDawn",
-     "overlay": "leaves",
-     "type": "place"
-    },
-    {
-     "from": "maawle",
-     "who": "mavla",
-     "set": "ghat",
+     "who": "ashCursed",
+     "set": "fort3d",
      "shot": "eyes",
-     "mood": "fierce",
+     "mood": "angry",
      "talk": false,
      "letterbox": true,
      "type": "talk"
@@ -173,203 +135,446 @@
    ]
   },
   {
-   "text": "Poori fauj andar aayi... aur dono taraf se raasta band.",
-   "tts": "पूरी फ़ौज अंदर आई... और दोनों तरफ़ से रास्ता बंद।",
-   "caps": "पूरी फ़ौज *अंदर | दोनों तरफ़ *रास्ता बंद",
+   "text": "Woh yoddha... jise log maante hain, paanch hazaar saal se maut nahi aayi.",
+   "tts": "वो योद्धा... जिसे लोग मानते हैं, पाँच हज़ार साल से मौत नहीं आई।",
+   "caps": "लोग *मानते हैं | पाँच हज़ार *साल | मौत *नहीं आई",
    "scenes": [
     {
-     "who": "kartalab",
-     "set": "ghat",
-     "army": "#2f6a4a",
-     "count": 4,
-     "type": "reveal"
+     "text": "५०००",
+     "sub": "साल",
+     "set": "fort3d",
+     "grade": "night",
+     "type": "bigtext"
     },
     {
-     "from": "raasta",
-     "text": "घिर गए",
-     "set": "ghat",
+     "from": "maut",
+     "who": "ashCursed",
+     "set": "fort3d",
+     "camera": "low",
+     "grade": "night",
+     "flag": false,
+     "mood": "angry",
+     "type": "hero"
+    }
+   ]
+  },
+  {
+   "text": "Par ye shraap mila kyun? Kahaani shuru hoti hai Kurukshetra ki aakhri raat se.",
+   "tts": "पर ये श्राप मिला क्यों? कहानी शुरू होती है कुरुक्षेत्र की आख़िरी रात से।",
+   "caps": "श्राप *मिला क्यों? | *आख़िरी रात",
+   "scenes": [
+    {
+     "big": "१८",
+     "sub": "वीं रात",
+     "set": "camp3d",
+     "type": "date"
+    },
+    {
+     "from": "aakhri",
+     "set": "camp3d",
+     "camera": "pullout",
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Duryodhan tooti jaangh ke saath zameen par pada tha. Aur Dronacharya ke bete ne kasam khaayi.",
+   "tts": "दुर्योधन टूटी जाँघ के साथ ज़मीन पर पड़ा था। और द्रोणाचार्य के बेटे ने क़सम खाई।",
+   "caps": "टूटी *जाँघ | द्रोणाचार्य का *बेटा | क़सम *खाई",
+   "scenes": [
+    {
+     "who": "duryodhan",
+     "set": "camp3d",
+     "shot": "close",
+     "mood": "sad",
+     "talk": false,
+     "grade": "blood",
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Aaj raat... Pandavon ka ant hoga.",
+   "tts": "आज रात... पांडवों का अंत होगा।",
+   "caps": "आज *रात | पांडवों का *अंत",
+   "scenes": [
+    {
+     "who": "ash",
+     "set": "camp3d",
+     "shot": "close",
+     "mood": "fierce",
+     "type": "talk"
+    }
+   ],
+   "voice_id": "zls5CqZjXrhnFftrAPoh"
+  },
+  {
+   "text": "Par jeet Pandavon ki ho chuki thi. Woh akela kya karta?",
+   "tts": "पर जीत पांडवों की हो चुकी थी। वो अकेला क्या करता?",
+   "caps": "जीत *पांडवों की | वो *अकेला | क्या *करता?",
+   "scenes": [
+    {
+     "who": "ash",
+     "set": "camp3d",
+     "flag": false,
+     "mood": "angry",
+     "grade": "night",
+     "type": "hero"
+    }
+   ]
+  },
+  {
+   "text": "Tabhi usne ek bargad ke ped par dekha...",
+   "tts": "तभी उसने एक बरगद के पेड़ पर देखा...",
+   "caps": "एक *बरगद | पेड़ पर *देखा",
+   "scenes": [
+    {
+     "set": "banyan3d",
+     "camera": "tiltup",
+     "heartbeat": true,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Ek ullu, andhere mein chupchaap utra... aur sote hue kauvon ko, ek ek karke maar daala.",
+   "tts": "एक उल्लू, अँधेरे में चुपचाप उतरा... और सोते हुए कौओं को, एक एक करके मार डाला।",
+   "caps": "एक *उल्लू | *चुपचाप उतरा | सोते हुए *कौए",
+   "scenes": [
+    {
+     "set": "banyan3d",
+     "type": "place"
+    },
+    {
+     "from": "sote",
+     "text": "सोते हुए",
+     "set": "banyan3d",
+     "grade": "blood",
+     "type": "bigtext"
+    },
+    {
+     "from": "maar",
+     "set": "burning3d",
+     "grade": "blood",
+     "seqStart": 0.3,
+     "type": "place"
+    }
+   ]
+  },
+  {
+   "text": "Ashwatthama ki aankhein chamak uthi. Use raasta mil gaya tha.",
+   "tts": "अश्वत्थामा की आँखें चमक उठीं। उसे रास्ता मिल गया था।",
+   "caps": "आँखें *चमक उठीं | *रास्ता मिल गया",
+   "scenes": [
+    {
+     "who": "ashMad",
+     "set": "banyan3d",
+     "shot": "eyes",
+     "mood": "sly",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Pandavon ke shivir ke darwaaze par... ek vishaal saaya khada tha.",
+   "tts": "पांडवों के शिविर के दरवाज़े पर... एक विशाल साया खड़ा था।",
+   "caps": "शिविर का *दरवाज़ा | एक विशाल *साया",
+   "scenes": [
+    {
+     "set": "camp3d",
+     "letterbox": true,
+     "type": "place"
+    },
+    {
+     "from": "saaya",
+     "who": "shiva",
+     "set": "camp3d",
+     "arms": "open",
+     "grade": "cold",
+     "type": "divine"
+    }
+   ]
+  },
+  {
+   "text": "Mahabharat kehta hai, Ashwatthama ne khud ko agni mein arpan kar diya... aur Mahadev ne use raasta de diya.",
+   "tts": "महाभारत कहता है, अश्वत्थामा ने ख़ुद को अग्नि में अर्पण कर दिया... और महादेव ने उसे रास्ता दे दिया।",
+   "caps": "ख़ुद को *अग्नि में | *महादेव ने | रास्ता *दे दिया",
+   "scenes": [
+    {
+     "set": "burning3d",
+     "grade": "gold",
+     "type": "place"
+    },
+    {
+     "from": "Mahadev",
+     "text": "महादेव",
+     "set": "camp3d",
+     "grade": "gold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Andar sab so rahe the.",
+   "tts": "अंदर सब सो रहे थे।",
+   "caps": "*अंदर सब | *सो रहे थे",
+   "scenes": [
+    {
+     "set": "camp3d",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "so",
+     "text": "सन्नाटा",
+     "set": "camp3d",
+     "grade": "cold",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Sabse pehle Dhrishtadyumn. Use hathiyaar se marne ka samman bhi nahi diya.",
+   "tts": "सबसे पहले धृष्टद्युम्न। उसे हथियार से मरने का सम्मान भी नहीं दिया।",
+   "caps": "सबसे पहले *धृष्टद्युम्न | *मरने का | *सम्मान भी नहीं",
+   "scenes": [
+    {
+     "who": "ashMad",
+     "set": "camp3d",
+     "weapon": "sword",
+     "type": "attack"
+    },
+    {
+     "from": "samman",
+     "text": "बिना हथियार",
+     "set": "camp3d",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Phir Draupadi ke paanchon bete... apne hi shivir mein.",
+   "tts": "फिर द्रौपदी के पाँचों बेटे... अपने ही शिविर में।",
+   "caps": "द्रौपदी के *पाँचों बेटे | अपने ही *शिविर में",
+   "scenes": [
+    {
+     "text": "५",
+     "sub": "बेटे",
+     "set": "camp3d",
+     "grade": "blood",
      "camera": "crash",
      "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Upar se teer aur goliyaan. Neeche pyaas, aur ek dushman jo dikhta hi nahi.",
-   "tts": "ऊपर से तीर और गोलियाँ। नीचे प्यास, और एक दुश्मन जो दिखता ही नहीं।",
-   "caps": "ऊपर से *तीर | नीचे *प्यास | दुश्मन *दिखता नहीं",
+   "text": "Cheekhein uthi. Shivir mein aag laga di gayi. Jo bhaaga, woh darwaaze par maara gaya.",
+   "tts": "चीख़ें उठीं। शिविर में आग लगा दी गई। जो भागा, वो दरवाज़े पर मारा गया।",
+   "caps": "*चीख़ें उठीं | *आग लगा दी | जो *भागा",
    "scenes": [
     {
-     "set": "ghat",
-     "overlay": "arrows",
+     "set": "burning3d",
+     "camera": "handheld",
      "type": "place"
     },
     {
-     "from": "Neeche",
-     "kind": "maratha",
-     "enemy": "#2f6a4a",
-     "set": "army",
+     "from": "bhaaga",
+     "kind": "pandava",
+     "flee": true,
+     "enemy": "#2a2a3a",
      "grade": "blood",
-     "type": "battle"
+     "type": "charge"
     }
    ]
   },
   {
-   "text": "Kartalab ghabra gaya. Aur tab Raibagan uske saamne aayi.",
-   "tts": "कारतलब घबरा गया। और तब रायबाग़न उसके सामने आई।",
-   "caps": "कारतलब *घबरा गया | रायबाग़न *सामने आई",
+   "text": "Subah hui... aur jeet ki raat, maatam mein badal gayi.",
+   "tts": "सुबह हुई... और जीत की रात, मातम में बदल गई।",
+   "caps": "सुबह *हुई | *मातम में बदली",
    "scenes": [
     {
-     "who": "kartalab",
-     "set": "ghat",
+     "set": "burning3d",
+     "grade": "cold",
+     "type": "place"
+    },
+    {
+     "from": "maatam",
+     "who": "draupadi",
+     "set": "burning3d",
+     "shot": "close",
+     "mood": "crying",
+     "talk": false,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Bhaagte hue, usne apna aakhri astra... Uttara ke garbh mein pal rahe bachche par chhod diya.",
+   "tts": "भागते हुए, उसने अपना आख़िरी अस्त्र... उत्तरा के गर्भ में पल रहे बच्चे पर छोड़ दिया।",
+   "caps": "आख़िरी *अस्त्र | *गर्भ में बच्चा",
+   "scenes": [
+    {
+     "kind": "bow",
+     "grade": "blood",
+     "type": "prop"
+    },
+    {
+     "from": "garbh",
+     "text": "ब्रह्मशिर",
+     "set": "camp3d",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Tab Shri Krishna ne shraap diya.",
+   "tts": "तब श्री कृष्ण ने श्राप दिया।",
+   "caps": "श्री कृष्ण का *श्राप",
+   "scenes": [
+    {
+     "text": "श्राप",
+     "set": "burning3d",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Teen hazaar saal tak tu bhatkega... akela, ghaavon se bhara. Aur koi tujhse baat nahi karega.",
+   "tts": "तीन हज़ार साल तक तू भटकेगा... अकेला, घावों से भरा। और कोई तुझसे बात नहीं करेगा।",
+   "caps": "*तीन हज़ार साल | *अकेला, घावों से भरा | कोई *बात नहीं करेगा",
+   "scenes": [
+    {
+     "who": "krishna",
+     "set": "camp3d",
+     "shot": "close",
+     "mood": "angry",
+     "type": "talk"
+    },
+    {
+     "from": "akela",
+     "who": "ashCursed",
+     "set": "fort3d",
      "shot": "close",
      "mood": "scared",
      "talk": false,
      "type": "talk"
-    },
-    {
-     "from": "Raibagan",
-     "who": "raibagan",
-     "pace": "walk",
-     "set": "ghat",
-     "mood": "determined",
-     "type": "move"
     }
-   ]
+   ],
+   "voice_id": "qDuRKMlYmrm8trt5QyBn"
   },
   {
-   "text": "Boli: Khan sahab, ye sher ki maand hai. Haar maan lo... warna ek bhi aadmi zinda nahi lautega.",
-   "tts": "बोली: ख़ान साहब, ये शेर की माँद है। हार मान लो... वरना एक भी आदमी ज़िंदा नहीं लौटेगा।",
-   "caps": "ये शेर की *माँद | हार *मान लो | ज़िंदा *नहीं लौटेगा",
+   "text": "Uske maathe ki mani chheen li gayi. Aur wahaan reh gaya... ek ghaav, jo kabhi nahi bhara.",
+   "tts": "उसके माथे की मणि छीन ली गई। और वहाँ रह गया... एक घाव, जो कभी नहीं भरा।",
+   "caps": "माथे की *मणि | एक *घाव | कभी *नहीं भरा",
    "scenes": [
     {
-     "left": "raibagan",
-     "right": "kartalab",
-     "set": "ghat",
-     "talker": "left",
-     "leftMood": "determined",
-     "rightMood": "scared",
-     "type": "duo"
+     "who": "ash",
+     "set": "camp3d",
+     "shot": "eyes",
+     "mood": "shocked",
+     "talk": false,
+     "type": "talk"
     },
     {
-     "from": "Haar",
-     "who": "raibagan",
-     "set": "ghat",
-     "shot": "close",
-     "mood": "worried",
+     "from": "ghaav",
+     "who": "ashCursed",
+     "set": "fort3d",
+     "shot": "eyes",
+     "mood": "sad",
+     "talk": false,
+     "letterbox": true,
      "type": "talk"
     }
    ]
   },
   {
-   "text": "Hazaaron ki fauj ne hathiyaar daal diye.",
-   "tts": "हज़ारों की फ़ौज ने हथियार डाल दिए।",
-   "caps": "हज़ारों की *फ़ौज | हथियार *डाल दिए",
+   "text": "Kehte hain... woh aaj bhi bhatakta hai. Narmada ke jungalon mein, logon se apne ghaav ke liye tel maangta hai.",
+   "tts": "कहते हैं... वो आज भी भटकता है। नर्मदा के जंगलों में, लोगों से अपने घाव के लिए तेल माँगता है।",
+   "caps": "*कहते हैं | आज भी *भटकता | घाव के लिए *तेल",
    "scenes": [
     {
-     "kind": "sword",
-     "grade": "cold",
-     "type": "prop"
-    },
-    {
-     "from": "hathiyaar",
-     "text": "समर्पण",
-     "set": "ghat",
-     "type": "bigtext"
-    }
-   ]
-  },
-  {
-   "text": "Shivaji Maharaj saamne aaye. Hathiyaar daalne waalon ka ek boond khoon nahi bahaaya. Jurmana liya... aur sabko jaane diya.",
-   "tts": "शिवाजी महाराज सामने आए। हथियार डालने वालों का एक बूँद ख़ून नहीं बहाया। जुर्माना लिया... और सबको जाने दिया।",
-   "caps": "शिवाजी *सामने आए | एक बूँद *ख़ून नहीं | सबको *जाने दिया",
-   "scenes": [
-    {
-     "who": "shivaji",
-     "set": "ghatDawn",
-     "camera": "low",
+     "who": "ashCursed",
+     "set": "banyan3d",
      "flag": false,
+     "mood": "sad",
+     "grade": "night",
      "type": "hero"
     },
     {
-     "from": "Jurmana",
-     "giver": "kartalab",
-     "receiver": "shivaji",
-     "set": "ghat",
-     "item": "#e2b13c",
-     "at": "liya",
-     "type": "gift"
-    }
-   ]
-  },
-  {
-   "text": "Kehte hain, Maharaj ne Raibagan ko behen ki tarah samman diya.",
-   "tts": "कहते हैं, महाराज ने रायबाग़न को बहन की तरह सम्मान दिया।",
-   "caps": "*कहते हैं | बहन की *तरह | *सम्मान",
-   "scenes": [
-    {
-     "left": "raibagan",
-     "right": "shivaji",
-     "set": "ghatDawn",
-     "talker": "none",
-     "leftMood": "sad",
-     "rightMood": "calm",
-     "type": "duo"
-    },
-    {
-     "from": "samman",
-     "text": "सम्मान",
-     "set": "ghatDawn",
-     "grade": "gold",
-     "type": "bigtext"
-    }
-   ]
-  },
-  {
-   "text": "Talwaar ke saath, ek aurat ki samajh ne... hazaaron jaanein bachaa leen.",
-   "tts": "तलवार के साथ, एक औरत की समझ ने... हज़ारों जानें बचा लीं।",
-   "caps": "एक औरत की *समझ | हज़ारों *जानें बचाईं",
-   "scenes": [
-    {
-     "set": "ghat",
+     "from": "Narmada",
+     "set": "fort3d",
      "camera": "pullout",
-     "grade": "gold",
      "type": "place"
     }
    ]
   },
   {
-   "text": "Aapko kya lagta hai, Raibagan sahi thi ya galat? Comment karke batayiye.",
-   "tts": "आपको क्या लगता है, रायबाग़न सही थी या ग़लत? कमेंट करके बताइए।",
-   "caps": "रायबाग़न *सही थी | या *ग़लत? | *कमेंट करें",
+   "text": "To agar kabhi raat mein, koi lamba aadmi, maathe par patti baandhe, tumse tel maange...",
+   "tts": "तो अगर कभी रात में, कोई लंबा आदमी, माथे पर पट्टी बाँधे, तुमसे तेल माँगे...",
+   "caps": "कोई *लंबा आदमी | माथे पर *पट्टी | तेल *माँगे",
    "scenes": [
     {
-     "who": "raibagan",
-     "set": "ghatDawn",
-     "flag": false,
+     "who": "ashCursed",
+     "set": "banyan3d",
+     "shot": "close",
      "mood": "calm",
-     "grade": "gold",
-     "type": "hero"
+     "talk": false,
+     "heartbeat": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "...peeche mud kar mat dekhna.",
+   "tts": "...पीछे मुड़ कर मत देखना।",
+   "caps": "पीछे *मुड़ कर | मत *देखना",
+   "scenes": [
+    {
+     "who": "ashCursed",
+     "set": "fort3d",
+     "shot": "eyes",
+     "mood": "angry",
+     "talk": false,
+     "camera": "crash",
+     "type": "talk"
     },
     {
-     "from": "Comment",
-     "text": "सही या ग़लत?",
-     "sub": "कमेंट करें",
-     "set": "ghatDawn",
-     "grade": "gold",
+     "from": "dekhna",
+     "text": "पीछे मत देखना",
+     "set": "fort3d",
+     "grade": "blood",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Comment mein likho... tumhare gaon mein aisi kaunsi kahaani hai?",
+   "tts": "कमेंट में लिखो... तुम्हारे गाँव में ऐसी कौन सी कहानी है?",
+   "caps": "कमेंट में *लिखो | तुम्हारे *गाँव की कहानी",
+   "scenes": [
+    {
+     "text": "तुम्हारे गाँव की कहानी?",
+     "sub": "कमेंट करो",
+     "set": "camp3d",
+     "grade": "night",
      "type": "bigtext"
     }
    ]
   }
  ],
  "post": {
-  "title": "मुग़लों की तरफ़ से लड़ी मराठी सरदारनी... जिसने मुग़ल फ़ौज झुकाई | उंबरखिंड #shorts",
-  "description": "फ़रवरी 1661, उंबरखिंड। कारतलब ख़ान की फ़ौज सह्याद्रि की घाटी में फँसी, और मुग़लों की तरफ़ से लड़ रही रायबाग़न ने उसे हार मानने को कहा। आपको क्या लगता है, वो सही थी? 🚩\n#ShivajiMaharaj #Umberkhind #Raibagan #MarathaHistory #shorts",
+  "title": "हर सुबह मंदिर में ताज़े फूल... कौन चढ़ाता है? | अश्वत्थामा #shorts",
+  "description": "असीरगढ़ के क़िले की वो कहानी, जो गाँव वाले फुसफुसा कर सुनाते हैं। और महाभारत की वो रात, जब अश्वत्थामा ने सोते हुए शिविर पर हमला किया, और श्री कृष्ण ने उसे श्राप दिया। 🔥 कमेंट में लिखो, तुम्हारे गाँव में ऐसी कौन सी कहानी है?\n#Ashwatthama #Mahabharata #HorrorStory #Asirgarh #shorts",
   "tags": [
-   "Shivaji Maharaj",
-   "Umberkhind",
-   "Raibagan",
-   "Kartalab Khan",
-   "Maratha history",
+   "Ashwatthama",
+   "Mahabharata",
+   "horror story",
+   "Asirgarh fort",
+   "Sauptika Parva",
    "shorts"
   ]
  }

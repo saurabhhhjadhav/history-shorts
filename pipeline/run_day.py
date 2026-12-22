@@ -150,9 +150,17 @@ def elevenlabs(ep, out_mp3):
     vs = ep.get('voice_settings', {'stability': 0.62, 'similarity_boost': 0.8, 'style': 0.1, 'use_speaker_boost': True})
     texts = [tts_text(ln['tts']) for ln in ep['lines']]
     audio_parts, lines, t = [], [], 0.0
+    # a line may name its own voice (a character speaking); an episode may name its narrator; else the channel voice
+    vids = [ln.get('voice_id') or ep.get('voice_id') or voice for ln in ep['lines']]
     for i, tx in enumerate(texts):
-        prev = ' '.join(texts[max(0, i - 2):i]); nxt = texts[i + 1] if i + 1 < len(texts) else ''
-        a, w = _tts_line(tx, prev, nxt, key, voice, model, vs)
+        same = [j for j in range(len(texts)) if vids[j] == vids[i]]
+        prev = ' '.join(texts[j] for j in same if i - 2 <= j < i); nxt = next((texts[j] for j in same if j > i), '')
+        try: a, w = _tts_line(tx, prev, nxt, key, vids[i], model, vs)
+        except SystemExit:
+            if vids[i] == voice: raise
+            log(f'  voice {vids[i]} refused for line {i}; using the channel voice instead')
+            vids = [voice if v == vids[i] else v for v in vids]
+            a, w = _tts_line(tx, prev, nxt, key, voice, model, vs)
         a, w = _clean_line(a, w, tx)
         lines.append([(s + t, e + t) for s, e in w])
         gap = 0.30 if re.search(r'[.?!।]$', tx) else 0.12

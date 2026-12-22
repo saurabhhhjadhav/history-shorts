@@ -1,323 +1,375 @@
 {
  "day": 6,
- "topic": "Hakim Khan Sur: the Afghan who fought for Maharana Pratap",
- "series": "Maharana Pratap",
+ "topic": "Umberkhind 1661: the Maratha woman on the Mughal side (Raibagan)",
+ "series": "Shivaji Maharaj",
  "event": null,
  "niche": true,
+ "style": "emotional",
+ "hook_style": "paradox",
  "cast": {
-  "hakim": {
+  "kartalab": {
    "base": "afzal",
-   "cloth": "#2a2a3a",
-   "clothShade": "#1a1a26",
-   "turbanColor": "#3a4a6a",
-   "turbanShade": "#2a3450",
+   "cloth": "#3a5a7a",
+   "clothShade": "#26405a",
    "armsOpen": false
   },
-  "mansingh": {
-   "base": "rajputWarrior",
-   "cloth": "#2f6a4a",
-   "clothShade": "#1f4a33"
+  "raibagan": {
+   "base": "jijabai",
+   "cloth": "#5a2a2a",
+   "clothShade": "#3a1a1a",
+   "veil": "#7a3a2a",
+   "turban": "veil"
   }
  },
  "cover": {
-  "title": "एक अफ़ग़ान...|प्रताप के लिए लड़ा",
-  "sub": "हकीम ख़ान सूर · हल्दीघाटी",
-  "left": "akbar",
-  "right": "hakim",
-  "leftSet": "mughalCourt",
-  "rightSet": "haldighati"
+  "title": "मुग़लों की तरफ़ से लड़ी...|फिर भी झुकी शिवाजी के आगे",
+  "sub": "रायबाग़न · उंबरखिंड 1661",
+  "left": "raibagan",
+  "right": "shivaji",
+  "leftSet": "ghat",
+  "rightSet": "ghatDawn"
  },
  "sources": [
-  "Battle of Haldighati, 18 June 1576: G.N. Sharma, Mewar and the Mughal Emperors",
-  "Satish Chandra, Medieval India (Hakim Khan Sur in Pratap's vanguard)"
+  "Jadunath Sarkar, Shivaji and His Times (Umberkhind, Feb 1661; Raibagan of Mahur)",
+  "Sabhasad Bakhar; Maharashtra State Gazetteer, Pune district"
  ],
  "lines": [
   {
-   "text": "Haldighati mein ek ajeeb baat hui thi.",
-   "tts": "हल्दीघाटी में एक अजीब बात हुई थी।",
-   "caps": "*हल्दीघाटी में | एक *अजीब बात",
+   "text": "Ek Marathi aurat... jo Mughalon ki taraf se lad rahi thi. Aur usi ne ek Mughal fauj ko Shivaji ke aage jhukaaya.",
+   "tts": "एक मराठी औरत... जो मुग़लों की तरफ़ से लड़ रही थी। और उसी ने एक मुग़ल फ़ौज को शिवाजी के आगे झुकाया।",
+   "caps": "एक *मराठी औरत | *मुग़लों की तरफ़ | शिवाजी के *आगे झुकाया",
    "scenes": [
     {
-     "set": "haldighati",
-     "camera": "pushin",
-     "type": "place"
+     "who": "raibagan",
+     "set": "ghat",
+     "shot": "eyes",
+     "mood": "worried",
+     "talk": false,
+     "heartbeat": true,
+     "type": "talk"
     },
     {
-     "from": "ajeeb",
-     "text": "उल्टा!",
-     "set": "haldighati",
+     "from": "Mughalon",
+     "who": "raibagan",
+     "set": "army",
+     "shot": "medium",
+     "mood": "determined",
+     "talk": false,
+     "camera": "pullout",
+     "type": "talk"
+    },
+    {
+     "from": "jhukaaya",
+     "text": "रायबाग़न",
+     "sub": "मराठी सरदारनी",
+     "set": "ghat",
+     "grade": "gold",
      "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Akbar ki fauj ka senapati ek Rajput tha... Raja Man Singh.",
-   "tts": "अकबर की फ़ौज का सेनापति एक राजपूत था... राजा मान सिंह।",
-   "caps": "अकबर का *सेनापति | एक *राजपूत | *मान सिंह",
+   "text": "Mahur ke Deshmukh ki vidhwa. Pati Mughalon ki naukri mein the. Unke jaane ke baad... unki fauj usne sambhaali.",
+   "tts": "माहूर के देशमुख की विधवा। पति मुग़लों की नौकरी में थे। उनके जाने के बाद... उनकी फ़ौज उसने सँभाली।",
+   "caps": "देशमुख की *विधवा | मुग़लों की *नौकरी | फ़ौज *सँभाली",
    "scenes": [
     {
-     "who": "akbar",
-     "set": "mughalCourt",
-     "shot": "medium",
-     "mood": "sly",
-     "talk": false,
-     "type": "talk"
+     "set": "palaceNight",
+     "grade": "cold",
+     "type": "place"
     },
     {
-     "from": "Raja",
-     "who": "mansingh",
-     "set": "haldighati",
-     "shot": "close",
-     "mood": "proud",
-     "talk": false,
-     "type": "talk"
+     "from": "Pati",
+     "text": "अकेली",
+     "set": "palaceNight",
+     "grade": "cold",
+     "type": "bigtext"
+    },
+    {
+     "from": "fauj",
+     "armyColor": "#5a2a2a",
+     "flagColor": "#2f6a4a",
+     "dense": 0.6,
+     "type": "march"
     }
    ]
   },
   {
-   "text": "Aur Maharana Pratap ki fauj ke aage tha... ek Afghan. Hakim Khan Sur.",
-   "tts": "और महाराणा प्रताप की फ़ौज के आगे था... एक अफ़ग़ान। हकीम ख़ान सूर।",
-   "caps": "प्रताप की *फ़ौज | एक *अफ़ग़ान | *हकीम ख़ान सूर",
+   "text": "Farvari, solah sau iksath. Shaista Khan ne Kartalab Khan ko Konkan bheja. Raibagan bhi saath thi.",
+   "tts": "फ़रवरी, सोलह सौ इकसठ। शाइस्ता ख़ान ने कारतलब ख़ान को कोंकण भेजा। रायबाग़न भी साथ थी।",
+   "caps": "सोलह सौ *इकसठ | *कारतलब ख़ान | रायबाग़न भी *साथ",
    "scenes": [
     {
-     "who": "hakim",
-     "set": "haldighati",
-     "kind": "rajput",
+     "big": "१६६१",
+     "sub": "फ़रवरी",
+     "set": "army",
+     "type": "date"
+    },
+    {
+     "from": "Kartalab",
+     "who": "kartalab",
+     "set": "army",
+     "army": "#3a5a7a",
      "count": 4,
      "type": "reveal"
     }
    ]
   },
   {
-   "text": "Woh Sher Shah Suri ke khaandaan se tha.",
-   "tts": "वो शेरशाह सूरी के ख़ानदान से था।",
-   "caps": "*शेरशाह सूरी | के *ख़ानदान से",
+   "text": "Raasta tha Umberkhind. Sahyadri ki ek tang, ghani ghaati.",
+   "tts": "रास्ता था उंबरखिंड। सह्याद्रि की एक तंग, घनी घाटी।",
+   "caps": "रास्ता था *उंबरखिंड | *तंग, घनी घाटी",
    "scenes": [
     {
-     "who": "hakim",
-     "set": "haldighati",
-     "shot": "close",
-     "mood": "proud",
-     "talk": false,
-     "grade": "warm",
-     "type": "talk"
-    }
-   ]
-  },
-  {
-   "text": "Wahi Sher Shah, jisne kabhi Akbar ke pita Humayun ko Hindustan se bhaga diya tha.",
-   "tts": "वही शेरशाह, जिसने कभी अकबर के पिता हुमायूँ को हिंदुस्तान से भगा दिया था।",
-   "caps": "अकबर के *पिता | *हुमायूँ को | *भगा दिया था",
-   "scenes": [
-    {
-     "text": "कुछ साल पहले...",
-     "type": "timecard"
-    },
-    {
-     "from": "Humayun",
-     "horse": "#2a2420",
-     "set": "haldighati",
-     "shot": "wide",
-     "grade": "flashback",
-     "type": "ride"
-    }
-   ]
-  },
-  {
-   "text": "Mughal us ki dushmani bhoole nahi the. Aur Hakim Khan bhi nahi.",
-   "tts": "मुग़ल उसकी दुश्मनी भूले नहीं थे। और हकीम ख़ान भी नहीं।",
-   "caps": "मुग़ल *भूले नहीं थे | और *हकीम | ख़ान *भी नहीं",
-   "scenes": [
-    {
-     "who": "akbar",
-     "set": "mughalCourt",
-     "shot": "close",
-     "mood": "angry",
-     "talk": false,
-     "type": "talk"
-    },
-    {
-     "from": "Hakim",
-     "who": "hakim",
-     "set": "haldighati",
-     "shot": "eyes",
-     "mood": "fierce",
-     "talk": false,
-     "type": "talk"
-    }
-   ]
-  },
-  {
-   "text": "Atharah June, pandrah sau chhihattar. Ghaati ke tang raaste par...",
-   "tts": "अठारह जून, पंद्रह सौ छिहत्तर। घाटी के तंग रास्ते पर...",
-   "caps": "*अठारह जून | पंद्रह सौ *छिहत्तर | तंग *रास्ते पर",
-   "scenes": [
-    {
-     "big": "१५७६",
-     "sub": "हल्दीघाटी",
-     "set": "haldighati",
-     "type": "date"
-    },
-    {
-     "from": "Ghaati",
-     "set": "haldighati",
-     "heartbeat": true,
+     "set": "ghat",
+     "camera": "tiltdown",
      "type": "place"
     }
    ]
   },
   {
-   "text": "Hakim Khan ki tukdi ne sabse pehla hamla kiya.",
-   "tts": "हकीम ख़ान की टुकड़ी ने सबसे पहला हमला किया।",
-   "caps": "हकीम ख़ान की *टुकड़ी | सबसे *पहला हमला",
+   "text": "Kartalab hansa: chhota sa jungle hai. Par Raibagan chup thi. Woh ye pahaad pehchaanti thi.",
+   "tts": "कारतलब हँसा: छोटा सा जंगल है। पर रायबाग़न चुप थी। वो ये पहाड़ पहचानती थी।",
+   "caps": "छोटा सा *जंगल | रायबाग़न *चुप थी | ये पहाड़ *पहचानती थी",
    "scenes": [
     {
-     "kind": "rajput",
-     "enemy": "#2f6a4a",
-     "type": "charge"
+     "who": "kartalab",
+     "set": "army",
+     "shot": "close",
+     "mood": "sly",
+     "type": "talk"
     },
     {
-     "from": "pehla",
-     "who": "hakim",
-     "horse": "#6a3a1e",
-     "set": "haldighati",
-     "camera": "handheld",
-     "type": "ride"
+     "from": "Raibagan",
+     "who": "raibagan",
+     "set": "ghat",
+     "shot": "close",
+     "mood": "worried",
+     "talk": false,
+     "type": "talk"
     }
    ]
   },
   {
-   "text": "Mughal fauj ka aage ka hissa toot kar bhaag gaya.",
-   "tts": "मुग़ल फ़ौज का आगे का हिस्सा टूट कर भाग गया।",
-   "caps": "आगे का *हिस्सा | *टूट कर | *भाग गया",
+   "text": "Par Kartalab ek baat nahi jaanta tha. In pahaadon mein, har pathar ke peeche... Shivaji ke maawle chhipe the.",
+   "tts": "पर कारतलब एक बात नहीं जानता था। इन पहाड़ों में, हर पत्थर के पीछे... शिवाजी के मावले छिपे थे।",
+   "caps": "एक बात *नहीं जानता | हर *पत्थर के पीछे | शिवाजी के *मावले",
    "scenes": [
     {
-     "kind": "rajput",
-     "flee": true,
-     "enemy": "#2f6a4a",
-     "type": "charge"
+     "set": "ghatDawn",
+     "overlay": "leaves",
+     "type": "place"
     },
     {
-     "from": "bhaag",
-     "kind": "rajput",
+     "from": "maawle",
+     "who": "mavla",
+     "set": "ghat",
+     "shot": "eyes",
+     "mood": "fierce",
+     "talk": false,
+     "letterbox": true,
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "text": "Poori fauj andar aayi... aur dono taraf se raasta band.",
+   "tts": "पूरी फ़ौज अंदर आई... और दोनों तरफ़ से रास्ता बंद।",
+   "caps": "पूरी फ़ौज *अंदर | दोनों तरफ़ *रास्ता बंद",
+   "scenes": [
+    {
+     "who": "kartalab",
+     "set": "ghat",
+     "army": "#2f6a4a",
+     "count": 4,
+     "type": "reveal"
+    },
+    {
+     "from": "raasta",
+     "text": "घिर गए",
+     "set": "ghat",
+     "camera": "crash",
+     "type": "bigtext"
+    }
+   ]
+  },
+  {
+   "text": "Upar se teer aur goliyaan. Neeche pyaas, aur ek dushman jo dikhta hi nahi.",
+   "tts": "ऊपर से तीर और गोलियाँ। नीचे प्यास, और एक दुश्मन जो दिखता ही नहीं।",
+   "caps": "ऊपर से *तीर | नीचे *प्यास | दुश्मन *दिखता नहीं",
+   "scenes": [
+    {
+     "set": "ghat",
+     "overlay": "arrows",
+     "type": "place"
+    },
+    {
+     "from": "Neeche",
+     "kind": "maratha",
      "enemy": "#2f6a4a",
-     "set": "haldighati",
+     "set": "army",
+     "grade": "blood",
      "type": "battle"
     }
    ]
   },
   {
-   "text": "Mewar ke Rajputon aur ek Afghan ne... kandhe se kandha milaakar talwaar chalaayi.",
-   "tts": "मेवाड़ के राजपूतों और एक अफ़ग़ान ने... कंधे से कंधा मिलाकर तलवार चलाई।",
-   "caps": "मेवाड़ के *राजपूत | और एक *अफ़ग़ान | कंधे से *कंधा",
+   "text": "Kartalab ghabra gaya. Aur tab Raibagan uske saamne aayi.",
+   "tts": "कारतलब घबरा गया। और तब रायबाग़न उसके सामने आई।",
+   "caps": "कारतलब *घबरा गया | रायबाग़न *सामने आई",
    "scenes": [
     {
-     "left": "hakim",
-     "right": "pratap",
-     "set": "haldighati",
-     "talker": "none",
-     "leftMood": "fierce",
-     "rightMood": "fierce",
+     "who": "kartalab",
+     "set": "ghat",
+     "shot": "close",
+     "mood": "scared",
+     "talk": false,
+     "type": "talk"
+    },
+    {
+     "from": "Raibagan",
+     "who": "raibagan",
+     "pace": "walk",
+     "set": "ghat",
+     "mood": "determined",
+     "type": "move"
+    }
+   ]
+  },
+  {
+   "text": "Boli: Khan sahab, ye sher ki maand hai. Haar maan lo... warna ek bhi aadmi zinda nahi lautega.",
+   "tts": "बोली: ख़ान साहब, ये शेर की माँद है। हार मान लो... वरना एक भी आदमी ज़िंदा नहीं लौटेगा।",
+   "caps": "ये शेर की *माँद | हार *मान लो | ज़िंदा *नहीं लौटेगा",
+   "scenes": [
+    {
+     "left": "raibagan",
+     "right": "kartalab",
+     "set": "ghat",
+     "talker": "left",
+     "leftMood": "determined",
+     "rightMood": "scared",
      "type": "duo"
     },
     {
-     "from": "talwaar",
-     "at": "talwaar",
-     "weapon": "sword",
-     "type": "clash"
+     "from": "Haar",
+     "who": "raibagan",
+     "set": "ghat",
+     "shot": "close",
+     "mood": "worried",
+     "type": "talk"
     }
    ]
   },
   {
-   "text": "Hakim Khan us din Haldighati mein hi veergati ko praapt hue.",
-   "tts": "हकीम ख़ान उस दिन हल्दीघाटी में ही वीरगति को प्राप्त हुए।",
-   "caps": "उस *दिन | हल्दीघाटी में *ही | *वीरगति",
+   "text": "Hazaaron ki fauj ne hathiyaar daal diye.",
+   "tts": "हज़ारों की फ़ौज ने हथियार डाल दिए।",
+   "caps": "हज़ारों की *फ़ौज | हथियार *डाल दिए",
    "scenes": [
     {
-     "set": "haldighati",
-     "grade": "blood",
-     "letterbox": true,
-     "type": "place"
+     "kind": "sword",
+     "grade": "cold",
+     "type": "prop"
     },
     {
-     "from": "veergati",
-     "kind": "sword",
-     "grade": "gold",
-     "type": "prop"
+     "from": "hathiyaar",
+     "text": "समर्पण",
+     "set": "ghat",
+     "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Kehte hain, unhe unki talwaar ke saath hi dafnaaya gaya. Haath mein talwaar.",
-   "tts": "कहते हैं, उन्हें उनकी तलवार के साथ ही दफ़नाया गया। हाथ में तलवार।",
-   "caps": "*कहते हैं | तलवार के *साथ ही | हाथ में *तलवार",
+   "text": "Shivaji Maharaj saamne aaye. Hathiyaar daalne waalon ka ek boond khoon nahi bahaaya. Jurmana liya... aur sabko jaane diya.",
+   "tts": "शिवाजी महाराज सामने आए। हथियार डालने वालों का एक बूँद ख़ून नहीं बहाया। जुर्माना लिया... और सबको जाने दिया।",
+   "caps": "शिवाजी *सामने आए | एक बूँद *ख़ून नहीं | सबको *जाने दिया",
    "scenes": [
     {
-     "text": "तलवार के साथ",
-     "set": "haldighati",
+     "who": "shivaji",
+     "set": "ghatDawn",
+     "camera": "low",
+     "flag": false,
+     "type": "hero"
+    },
+    {
+     "from": "Jurmana",
+     "giver": "kartalab",
+     "receiver": "shivaji",
+     "set": "ghat",
+     "item": "#e2b13c",
+     "at": "liya",
+     "type": "gift"
+    }
+   ]
+  },
+  {
+   "text": "Kehte hain, Maharaj ne Raibagan ko behen ki tarah samman diya.",
+   "tts": "कहते हैं, महाराज ने रायबाग़न को बहन की तरह सम्मान दिया।",
+   "caps": "*कहते हैं | बहन की *तरह | *सम्मान",
+   "scenes": [
+    {
+     "left": "raibagan",
+     "right": "shivaji",
+     "set": "ghatDawn",
+     "talker": "none",
+     "leftMood": "sad",
+     "rightMood": "calm",
+     "type": "duo"
+    },
+    {
+     "from": "samman",
+     "text": "सम्मान",
+     "set": "ghatDawn",
      "grade": "gold",
      "type": "bigtext"
     }
    ]
   },
   {
-   "text": "Aaj bhi Haldighati ke paas, unki mazaar hai.",
-   "tts": "आज भी हल्दीघाटी के पास, उनकी मज़ार है।",
-   "caps": "आज *भी | उनकी *मज़ार है",
+   "text": "Talwaar ke saath, ek aurat ki samajh ne... hazaaron jaanein bachaa leen.",
+   "tts": "तलवार के साथ, एक औरत की समझ ने... हज़ारों जानें बचा लीं।",
+   "caps": "एक औरत की *समझ | हज़ारों *जानें बचाईं",
    "scenes": [
     {
-     "set": "haldighati",
+     "set": "ghat",
      "camera": "pullout",
+     "grade": "gold",
      "type": "place"
     }
    ]
   },
   {
-   "text": "Haldighati sirf Hindu aur Mughal ki ladai nahi thi.",
-   "tts": "हल्दीघाटी सिर्फ़ हिंदू और मुग़ल की लड़ाई नहीं थी।",
-   "caps": "सिर्फ़ *हिंदू और मुग़ल | की लड़ाई *नहीं थी",
+   "text": "Aapko kya lagta hai, Raibagan sahi thi ya galat? Comment karke batayiye.",
+   "tts": "आपको क्या लगता है, रायबाग़न सही थी या ग़लत? कमेंट करके बताइए।",
+   "caps": "रायबाग़न *सही थी | या *ग़लत? | *कमेंट करें",
    "scenes": [
     {
-     "who": "pratap",
-     "set": "haldighati",
-     "shot": "close",
-     "mood": "determined",
-     "talk": false,
-     "type": "talk"
-    },
-    {
-     "from": "Mughal",
-     "kind": "rajput",
-     "enemy": "#2f6a4a",
-     "set": "haldighati",
-     "type": "battle"
-    }
-   ]
-  },
-  {
-   "text": "Ye ladai thi... azaadi aur ghulami ki.",
-   "tts": "ये लड़ाई थी... आज़ादी और ग़ुलामी की।",
-   "caps": "*आज़ादी | और *ग़ुलामी की",
-   "scenes": [
-    {
-     "who": "pratap",
-     "set": "haldighati",
-     "camera": "low",
+     "who": "raibagan",
+     "set": "ghatDawn",
+     "flag": false,
+     "mood": "calm",
      "grade": "gold",
      "type": "hero"
+    },
+    {
+     "from": "Comment",
+     "text": "सही या ग़लत?",
+     "sub": "कमेंट करें",
+     "set": "ghatDawn",
+     "grade": "gold",
+     "type": "bigtext"
     }
    ]
   }
  ],
  "post": {
-  "title": "प्रताप के लिए लड़ने वाला अफ़ग़ान! | हकीम ख़ान सूर #shorts",
-  "description": "हल्दीघाटी 1576: अकबर का सेनापति एक राजपूत, और महाराणा प्रताप की फ़ौज के आगे एक अफ़ग़ान, हकीम ख़ान सूर। कहते हैं उन्हें तलवार के साथ ही दफ़नाया गया। ⚔️\n#MaharanaPratap #Haldighati #HakimKhanSur #Mewar #shorts",
+  "title": "मुग़लों की तरफ़ से लड़ी मराठी सरदारनी... जिसने मुग़ल फ़ौज झुकाई | उंबरखिंड #shorts",
+  "description": "फ़रवरी 1661, उंबरखिंड। कारतलब ख़ान की फ़ौज सह्याद्रि की घाटी में फँसी, और मुग़लों की तरफ़ से लड़ रही रायबाग़न ने उसे हार मानने को कहा। आपको क्या लगता है, वो सही थी? 🚩\n#ShivajiMaharaj #Umberkhind #Raibagan #MarathaHistory #shorts",
   "tags": [
-   "Maharana Pratap",
-   "Haldighati",
-   "Hakim Khan Sur",
-   "Mewar",
-   "Rajput history",
+   "Shivaji Maharaj",
+   "Umberkhind",
+   "Raibagan",
+   "Kartalab Khan",
+   "Maratha history",
    "shorts"
   ]
  }

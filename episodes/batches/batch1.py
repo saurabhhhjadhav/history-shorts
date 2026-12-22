@@ -226,7 +226,7 @@ EP[5] = dict(topic='Chamkaur 1704: a father sends his two sons into battle (Guru
         'tags': ['Chamkaur', 'Sahibzade', 'Guru Gobind Singh', 'Ajit Singh', 'Jujhar Singh', 'Sikh history', 'shorts']})
 
 # ---------------------------------------------------------------- 4. Umberkhind (Feb 1661), told through Raibagan
-EP[4] = dict(topic='Umberkhind 1661: the Maratha woman on the Mughal side (Raibagan)', series='Shivaji Maharaj', event=None, niche=True, style='emotional', hook_style='paradox',
+EP[6] = dict(topic='Umberkhind 1661: the Maratha woman on the Mughal side (Raibagan)', series='Shivaji Maharaj', event=None, niche=True, style='emotional', hook_style='paradox',
   cast={'kartalab': {'base': 'afzal', 'cloth': '#3a5a7a', 'clothShade': '#26405a', 'armsOpen': False},
         'raibagan': {'base': 'jijabai', 'cloth': '#5a2a2a', 'clothShade': '#3a1a1a', 'veil': '#7a3a2a', 'turban': 'veil'}},
   cover={'title': 'मुग़लों की तरफ़ से लड़ी...|फिर भी झुकी शिवाजी के आगे', 'sub': 'रायबाग़न · उंबरखिंड 1661', 'left': 'raibagan', 'right': 'shivaji', 'leftSet': 'ghat', 'rightSet': 'ghatDawn'},
@@ -317,7 +317,7 @@ SPARE['shiva_bow'] = dict(topic='The bow that 5000 men pulled: Ram breaks Shiva\
         'tags': ['Ram', 'Sita', 'Ramayana', 'Shiv Dhanush', 'Sita Swayamvar', 'shorts']})
 
 # ---------------------------------------------------------------- 6. Hakim Khan Sur (Haldighati 1576)
-EP[6] = dict(topic='Hakim Khan Sur: the Afghan who fought for Maharana Pratap', series='Maharana Pratap', event=None, niche=True,
+SPARE['hakim_khan'] = dict(topic='Hakim Khan Sur: the Afghan who fought for Maharana Pratap', series='Maharana Pratap', event=None, niche=True,
   cast={'hakim': {'base': 'afzal', 'cloth': '#2a2a3a', 'clothShade': '#1a1a26', 'turbanColor': '#3a4a6a', 'turbanShade': '#2a3450', 'armsOpen': False},
         'mansingh': {'base': 'rajputWarrior', 'cloth': '#2f6a4a', 'clothShade': '#1f4a33'}},
   cover={'title': 'एक अफ़ग़ान...|प्रताप के लिए लड़ा', 'sub': 'हकीम ख़ान सूर · हल्दीघाटी', 'left': 'akbar', 'right': 'hakim', 'leftSet': 'mughalCourt', 'rightSet': 'haldighati'},

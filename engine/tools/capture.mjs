@@ -68,7 +68,7 @@ async function openPage(port) {
     await sleep(100);
   }
   const close = () => { try { ws.close(); } catch {} chrome.kill('SIGKILL'); setTimeout(() => { try { fs.rmSync(prof, { recursive: true, force: true }); } catch {} }, 300); };
-  const shot = async (t, q, label) => { await ev(`OP.draw(${t}); OP.label(${label ? JSON.stringify((+t).toFixed(2)) : 'null'}); 1`); const r = await send('Page.captureScreenshot', { format: 'jpeg', quality: Math.round(q * 100), clip: { x: 0, y: 0, width: 1080, height: 1920, scale: 1 }, captureBeyondViewport: false }); return Buffer.from(r.data, 'base64'); };
+  const shot = async (t, q, label) => { await ev(`OP.draw(${t}); OP.label(${label ? JSON.stringify((+t).toFixed(2)) : 'null'}); (OP.imgs ? OP.imgs().then(() => 1) : 1)`); const r = await send('Page.captureScreenshot', { format: 'jpeg', quality: Math.round(q * 100), clip: { x: 0, y: 0, width: 1080, height: 1920, scale: 1 }, captureBeyondViewport: false }); return Buffer.from(r.data, 'base64'); };
   return { ev, logs, close, shot };
 }
 

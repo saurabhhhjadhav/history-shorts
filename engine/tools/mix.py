@@ -250,6 +250,29 @@ def amb_layer(kind):
             if rng.random() < 0.25: place(x, bp(noise(0.05), 1800, 4000) * env(int(0.05 * SR), 0.001, 8) * 0.3, int(st * SR))
     return x
 
+HORROR = script.get('genre') == 'horror' or script.get('music') == 'horror'
+def stem_hdrone():    # horror: sub drone on D with a tritone, slowly beating, breathing in and out
+    t = tt(N / SR); lfo = 0.55 + 0.45 * np.sin(2 * np.pi * 0.07 * t)
+    x = (np.sin(2 * np.pi * 36.7 * t) + 0.7 * np.sin(2 * np.pi * 37.3 * t) + 0.45 * np.sin(2 * np.pi * 51.9 * t) + 0.3 * np.sin(2 * np.pi * 73.4 * t + np.sin(2 * np.pi * 0.2 * t)))
+    return lp(x * lfo, 300) + lp(noise(N / SR), 180) * 0.25
+def stem_hcluster():  # horror: high string cluster, tremolo, slowly swelling (tension)
+    t = tt(N / SR); x = np.zeros(N)
+    for f in (587.3, 622.3, 659.3, 698.5, 880.0, 932.3): x += np.sin(2 * np.pi * f * t + 3 * np.sin(2 * np.pi * 0.3 * t + f)) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t + f))
+    return bp(x, 400, 4000) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.05 * t) ** 2)
+def stem_hbox():      # horror: a broken music-box lullaby, sparse, detuned, in D minor
+    x = np.zeros(N); notes = [587, 698, 880, 784, 698, 659, 587, 554]; st = 0.0; i = 0
+    while st < N / SR - 1:
+        f = notes[i % len(notes)] * (1 + 0.006 * np.sin(i)); d = 1.6
+        p = pluck(f, d, 1.4) * 0.6 + pluck(f * 2.003, d, 2) * 0.15; place(x, p, st); st += 1.1 if i % 4 != 3 else 2.6; i += 1
+    return x
+def stem_hpulse():    # horror: slow low drum pulse, like a heartbeat under the music (climax)
+    x = np.zeros(N); st = 0.0
+    while st < N / SR - 1: place(x, drum(48) * 1.2, st); place(x, drum(44) * 0.8, st + 0.32); st += 1.25
+    return x
+def stem_hwhisper():  # horror: breathy whisper-like noise swells (band-passed, panned by the caller)
+    t = tt(N / SR); e = np.clip(np.sin(2 * np.pi * 0.11 * t) * np.sin(2 * np.pi * 0.023 * t + 1), 0, 1) ** 2
+    return bp(noise(N / SR), 1800, 5200) * e * 0.6
+
 def build_score():
     beds = [c for c in cj['cues'] if c['type'] == 'bed']
     if not beds: return None, None
@@ -258,6 +281,13 @@ def build_score():
         a, b = int(c['t'] * SR), min(N, int((c['t'] + c['dur']) * SR)); lv[a:b] = c['level']; cl_[a:b] = c.get('climb', 0)
         amb_w.setdefault(c['amb'], np.zeros(N))[a:b] = 1
     W = {k: smooth((lv == k).astype(float), 0.9) for k in range(5)}
+    if HORROR:
+        music = (stem_hdrone() * (0.7 + W[0] * 0.6 + W[1] * 0.4) + stem_hbox() * (W[1] * 0.9 + W[4] * 0.6) + stem_hcluster() * (W[2] * 0.7 + W[3] * 1.0)
+                 + stem_hpulse() * (W[2] * 0.5 + W[3] * 1.0) + stem_hwhisper() * (W[0] + W[2]) * 0.8 + stem_shepard() * smooth(cl_, 1.2) * 0.8)
+        music = music + reverb(music, 3.6) * 0.55
+        amb = sum(amb_layer(k) * smooth(w, 0.5) for k, w in amb_w.items())
+        fade = np.ones(N); fo = int(1.6 * SR); fade[-fo:] = np.linspace(1, 0, fo); fi = int(0.5 * SR); fade[:fi] *= np.linspace(0, 1, fi)
+        return music * fade, amb * fade
     music = (stem_tanpura() * (W[1] * 0.8 + W[2] * 0.35 + W[4] * 0.5) + stem_calm() * W[1] * 0.9 + stem_tension() * (W[2] + W[3]) * 0.9
              + stem_climax() * W[3] * 0.8 + stem_resolve() * W[4] + stem_shepard() * smooth(cl_, 1.2) * 0.8 + amb_layer('void') * W[0] * 2)
     music = music + reverb(music, 2.4) * 0.35
@@ -289,7 +319,8 @@ if mus == 'score':
         m = m / (np.sqrt(np.mean(m ** 2)) + 1e-9) * db(-27 if voice is not None else -21)
         a = a / (np.sqrt(np.mean(a ** 2)) + 1e-9) * db(-33)
         if duck is not None: m *= 1 - 0.5 * duck; a *= 1 - 0.3 * duck
-        m = m * db(BED_DB); a = a * db(BED_DB)
+        if not HORROR: m = m * db(BED_DB); a = a * db(BED_DB)
+        else: m = m * db(2.5); a = a * db(1.5)   # horror lives on its sound: a fuller bed
         mR = np.roll(m, int(0.011 * SR)); aR = np.roll(a, int(0.37 * SR))   # gentle stereo width (Haas) for score and air
         mix[:, 0] += m * 0.6 + a * 0.6; mix[:, 1] += mR * 0.6 + aR * 0.6
     mus = 'score (cinematic, by shot)'

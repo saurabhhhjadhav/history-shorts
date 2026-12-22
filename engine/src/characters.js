@@ -140,7 +140,21 @@ function head(p, A, skin, skinS, extra) {
     g.push('</g>');
     g.push(ln(`M${ex - 22},${ey + 18} C${ex - 8},${ey + 24} ${ex + 10},${ey + 24} ${ex + 24},${ey + 16}`, 2, skinS));
   }
-  if (FINISH.on && !elephant && !monkey) {   // blush + soft sheen on the forehead (premium toy look)
+  if (p.glowEyes) for (const s of [-1, 1]) {   // horror: glowing yellow eyes
+    g.push(`<circle cx="${s * 55}" cy="-22" r="46" fill="#ffd23a" opacity="0.22"/>`);
+    g.push(`<circle cx="${s * 55}" cy="-22" r="15" fill="#ffe46a" stroke="${OL}" stroke-width="2"/><circle cx="${s * 55}" cy="-22" r="5" fill="#2a1a00"/>`);
+  }
+  if (p.gem) {   // Ashwatthama's mani: a glowing jewel in the forehead
+    g.push(`<circle cx="0" cy="-92" r="38" fill="#9fe8ff" opacity="0.28"/>`);
+    g.push(S('M0,-114 L16,-92 L0,-70 L-16,-92 Z', '#bff4ff', 'stroke-width="3"') + S('M0,-110 L8,-94 L0,-84 Z', '#ffffff', 'stroke-width="0"'));
+  }
+  if (p.wound) {   // the wound left when the mani was cut out: raw, bleeding
+    g.push(S('M-20,-108 C-10,-118 12,-118 22,-106 C14,-84 -12,-82 -20,-108 Z', '#7a0e10', 'stroke-width="3"'));
+    g.push(F('M-12,-102 C-4,-108 8,-108 14,-100 C8,-92 -6,-92 -12,-102 Z', '#c0262a'));
+    const ph = ((A.t || 0) * 0.35) % 1;
+    for (const dx of [-6, 8]) g.push(S(`M${dx},-88 c-5,${14 + ph * 40} -5,${30 + ph * 60} 0,${34 + ph * 60} c5,-4 5,${-20 - ph * 60} 0,${-34 - ph * 60} Z`, '#9a1216', 'stroke-width="1.5"'));
+  }
+  if (FINISH.on && !elephant && !monkey && !p.glowEyes && !p.wound) {   // blush + soft sheen on the forehead (premium toy look)
     for (const s of [-1, 1]) g.push(`<ellipse cx="${s * 78}" cy="44" rx="30" ry="15" fill="#ff7a6a" opacity="${p.female ? 0.32 : 0.2}"/>`);
     g.push(`<path d="M-96,-96 C-60,-128 10,-132 56,-118 C10,-112 -50,-96 -88,-58 Z" fill="#fff" opacity="0.16"/>`);
   }
