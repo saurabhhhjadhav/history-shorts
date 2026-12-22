@@ -5,6 +5,7 @@
  "event": null,
  "niche": false,
  "style": "emotional",
+ "hook_style": "paradox",
  "cast": {
   "guru": {
    "base": "shivaji",
@@ -274,9 +275,9 @@
    ]
   },
   {
-   "text": "Upar se pita ne ye sab dekha. Aankh nahi jhuki.",
-   "tts": "ऊपर से पिता ने ये सब देखा। आँख नहीं झुकी।",
-   "caps": "ऊपर से *देखा | आँख *नहीं झुकी",
+   "text": "Upar se pita ne ye sab dekha. Aankh nahi jhuki. Par asli imtihaan abhi baaki tha.",
+   "tts": "ऊपर से पिता ने ये सब देखा। आँख नहीं झुकी। पर असली इम्तिहान अभी बाक़ी था।",
+   "caps": "ऊपर से *देखा | आँख *नहीं झुकी | असली *इम्तिहान बाक़ी",
    "scenes": [
     {
      "who": "guru",

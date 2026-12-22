@@ -180,3 +180,35 @@ Use it for stories with a human heart (a parent, a sacrifice, an outcast, a fear
 5. End with the meaning viewers want to believe ("दुख को हिम्मत बना लेना"), then a COMMENT PROMPT line:
    devotional ("कमेंट में लिखिए... वाहेगुरु / जय श्री राम / हर हर महादेव") or a question ("रायबाग़न सही थी या ग़लत? कमेंट करें").
    The follow line is still added after it automatically.
+
+
+## SCRIPT METHOD (hooks, retention, fact check, tracking; from FXJ Studio's "SCRIPT Method")
+**Hook (first 2-3 s):** before writing, draft 10 hooks (under 12 Hindi words each), one per style, and use the strongest:
+contrast ("सारथी के घर पला... और बना महाभारत का सबसे बड़ा योद्धा"), shock number ("३०० मावले, हज़ारों की फ़ौज"),
+secret ("ये बात इतिहास की किताबों में नहीं मिलेगी"), open loop (start the story, hold back the ending), paradox about one person
+(see EMOTIONAL STORY DESIGN), myth-buster ("लक्ष्मण रेखा... वाल्मीकि में है ही नहीं"). Never promise what the video doesn't deliver.
+The hook's key words also go on screen (bigtext or the first caption), because many people scroll with the sound off.
+Set "hook_style" in the episode JSON (contrast / number / secret / open_loop / paradox / myth) so results can be compared later.
+
+**Shape (short form):** hook 2-3 s, setup ~15%, tension ~30%, payoff ~40%, CTA last 3-5 s.
+
+**Re-hook every 5-8 seconds** (roughly every 2-3 lines) with a spoken pattern interrupt, not only a new shot:
+a question ("तो फिर सबने उसे खलनायक क्यों कहा?"), a twist ("पर असली कहानी यहाँ से शुरू होती है..."), a number reveal
+(bigtext "१७ वाँ दिन"), "और फिर जो हुआ...", "पर एक बात कोई नहीं जानता था...". Read the script as a bored viewer: wherever you
+would scroll away, add one.
+
+**CTA:** one clear line before the follow outro: a specific question ("कर्ण सही था या ग़लत? कमेंट करें") or a devotional word
+to comment ("कमेंट में लिखिए... जय श्री राम").
+
+**3-pass fact check (every episode, before it is final):**
+1. List every claim: names, dates, ages, numbers, "first/only", quotes, in the hook and in the on-screen text too.
+2. Check each against the original source (Valmiki/Vyasa parva or sarga, Ramcharitmanas, Jadunath Sarkar, Sabhasad Bakhar,
+   government notes); anything that is later tradition gets "कहते हैं" / "लोककथा है".
+3. Skeptic pass: read it like the most annoying commenter ("well, actually..."). Fix exaggerations, popular-but-wrong
+   versions (TV serial scenes that are not in the text), round numbers, misattributed quotes. Keep it punchy but defensible.
+Red flags: "सबसे बड़ा/पहला/इकलौता" (say who says so, or soften), exact ages and army sizes (use the source's number or
+"हज़ारों"), dialogue in quotes (only if the source has it, otherwise reported speech), anything from a TV serial.
+
+**Test & track:** before each new batch, collect the stats of the posted videos (views, average watch time / retention at
+3 s, likes, comments, shares) with their hook_style and topic, and write the next batch toward what worked. Keep the best
+hooks in docs/REFERENCE_NOTES.md as a swipe file.

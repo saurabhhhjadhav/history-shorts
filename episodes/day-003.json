@@ -5,6 +5,7 @@
  "event": null,
  "niche": false,
  "style": "emotional",
+ "hook_style": "paradox",
  "cast": {
   "karnaH": {
    "base": "karna",

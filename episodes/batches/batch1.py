@@ -104,7 +104,7 @@ GURU = {'base': 'shivaji', 'cloth': '#f2ede0', 'clothShade': '#d8ceb8', 'turbanC
 # ---------------------------------------------------------------- 3. Karna (emotional backstory, long form)
 KARNA = {'base': 'karna', 'broad': True, 'kavach': True, 'armor': False, 'bareArms': True, 'moustache': False, 'browUp': 2,
          'skin': '#d99a62', 'skinShade': '#b87a44', 'cloth': '#c8202f', 'clothShade': '#951722', 'trim': '#e2b13c', 'iris': '#3a2210'}
-EP[3] = dict(topic='Karna: abandoned on the day he was born', series='Mahabharata', event=None, niche=False, style='emotional',
+EP[3] = dict(topic='Karna: abandoned on the day he was born', series='Mahabharata', event=None, niche=False, style='emotional', hook_style='paradox',
   cast={'karnaH': KARNA,
         'karnaPlain': dict(KARNA, kavach=False, cloth='#f2ede0', clothShade='#d8cfb8'),
         'karnaStudent': dict(KARNA, turban='jata', hair='#1c120c', mark='urdhva', cloth='#e8803a', clothShade='#c0601a'),
@@ -180,7 +180,7 @@ EP[3] = dict(topic='Karna: abandoned on the day he was born', series='Mahabharat
         'tags': ['Karna', 'Mahabharata', 'Kunti', 'Surya Putra', 'Daanveer Karna', 'Parshuram', 'shorts']})
 
 # ---------------------------------------------------------------- 5. Chamkaur (moved from day 3)
-EP[5] = dict(topic='Chamkaur 1704: a father sends his two sons into battle (Guru Gobind Singh ji)', series='Sikh history', event=None, niche=False, style='emotional',
+EP[5] = dict(topic='Chamkaur 1704: a father sends his two sons into battle (Guru Gobind Singh ji)', series='Sikh history', event=None, niche=False, style='emotional', hook_style='paradox',
   cast={'guru': GURU, 'singh': SINGH,
         'ajit': {'mark': None, 'tilak': False, 'earring': False, 'base': 'tanaji', 'beard': None, 'turban': 'round', 'turbanColor': '#ff8a1e', 'turbanShade': '#c8601a', 'cloth': '#2f3e8a', 'clothShade': '#1f2a6a'},
         'jujhar': {'mark': None, 'tilak': False, 'earring': False, 'base': 'tanaji', 'beard': None, 'moustache': False, 'turban': 'round', 'turbanColor': '#1f2a6a', 'turbanShade': '#141c4a', 'cloth': '#ff8a1e', 'clothShade': '#c8601a'},
@@ -206,7 +206,7 @@ EP[5] = dict(topic='Chamkaur 1704: a father sends his two sons into battle (Guru
     S('gift', giver='guru', receiver='ajit', set='chamkaur', item='#c0c8d8', at='shastra'), S('bigtext', **{'from': 'aashirvaad'}, text='आशीर्वाद', set='chamkaur', grade='gold')),
   L('Ajit Singh sher ki tarah lade. Aur garhi ki deewar ke neeche... veergati ko praapt hue.', 'अजीत सिंह शेर की तरह लड़े। और गढ़ी की दीवार के नीचे... वीरगति को प्राप्त हुए।', '*शेर की तरह | दीवार के *नीचे | *वीरगति',
     S('attack', who='ajit', set='chamkaur', weapon='sword'), S('place', **{'from': 'veergati'}, set='chamkaurNight', grade='blood')),
-  L('Upar se pita ne ye sab dekha. Aankh nahi jhuki.', 'ऊपर से पिता ने ये सब देखा। आँख नहीं झुकी।', 'ऊपर से *देखा | आँख *नहीं झुकी',
+  L('Upar se pita ne ye sab dekha. Aankh nahi jhuki. Par asli imtihaan abhi baaki tha.', 'ऊपर से पिता ने ये सब देखा। आँख नहीं झुकी। पर असली इम्तिहान अभी बाक़ी था।', 'ऊपर से *देखा | आँख *नहीं झुकी | असली *इम्तिहान बाक़ी',
     S('talk', who='guru', set='chamkaurNight', shot='close', mood='proud', talk=False)),
   L('Tab chaudah saal ke Jujhar Singh aage aaye. Bhai gaya hai... main kaise ruk jaaun?', 'तब चौदह साल के जुझार सिंह आगे आए। भाई गया है... मैं कैसे रुक जाऊँ?', 'चौदह साल के *जुझार | भाई *गया है | कैसे *रुक जाऊँ?',
     S('talk', who='jujhar', set='chamkaurNight', shot='close', mood='determined'), S('duo', **{'from': 'Bhai'}, left='guru', right='jujhar', set='chamkaurNight', talker='right', leftMood='sad', rightMood='determined')),
@@ -226,7 +226,7 @@ EP[5] = dict(topic='Chamkaur 1704: a father sends his two sons into battle (Guru
         'tags': ['Chamkaur', 'Sahibzade', 'Guru Gobind Singh', 'Ajit Singh', 'Jujhar Singh', 'Sikh history', 'shorts']})
 
 # ---------------------------------------------------------------- 4. Umberkhind (Feb 1661), told through Raibagan
-EP[4] = dict(topic='Umberkhind 1661: the Maratha woman on the Mughal side (Raibagan)', series='Shivaji Maharaj', event=None, niche=True, style='emotional',
+EP[4] = dict(topic='Umberkhind 1661: the Maratha woman on the Mughal side (Raibagan)', series='Shivaji Maharaj', event=None, niche=True, style='emotional', hook_style='paradox',
   cast={'kartalab': {'base': 'afzal', 'cloth': '#3a5a7a', 'clothShade': '#26405a', 'armsOpen': False},
         'raibagan': {'base': 'jijabai', 'cloth': '#5a2a2a', 'clothShade': '#3a1a1a', 'veil': '#7a3a2a', 'turban': 'veil'}},
   cover={'title': 'मुग़लों की तरफ़ से लड़ी...|फिर भी झुकी शिवाजी के आगे', 'sub': 'रायबाग़न · उंबरखिंड 1661', 'left': 'raibagan', 'right': 'shivaji', 'leftSet': 'ghat', 'rightSet': 'ghatDawn'},
@@ -242,7 +242,7 @@ EP[4] = dict(topic='Umberkhind 1661: the Maratha woman on the Mughal side (Raiba
     S('place', set='ghat', camera='tiltdown')),
   L('Kartalab hansa: chhota sa jungle hai. Par Raibagan chup thi. Woh ye pahaad pehchaanti thi.', 'कारतलब हँसा: छोटा सा जंगल है। पर रायबाग़न चुप थी। वो ये पहाड़ पहचानती थी।', 'छोटा सा *जंगल | रायबाग़न *चुप थी | ये पहाड़ *पहचानती थी',
     S('talk', who='kartalab', set='army', shot='close', mood='sly'), S('talk', **{'from': 'Raibagan'}, who='raibagan', set='ghat', shot='close', mood='worried', talk=False)),
-  L('In pahaadon mein, har pathar ke peeche... Shivaji ke maawle chhipe the.', 'इन पहाड़ों में, हर पत्थर के पीछे... शिवाजी के मावले छिपे थे।', 'हर *पत्थर के पीछे | शिवाजी के *मावले',
+  L('Par Kartalab ek baat nahi jaanta tha. In pahaadon mein, har pathar ke peeche... Shivaji ke maawle chhipe the.', 'पर कारतलब एक बात नहीं जानता था। इन पहाड़ों में, हर पत्थर के पीछे... शिवाजी के मावले छिपे थे।', 'एक बात *नहीं जानता | हर *पत्थर के पीछे | शिवाजी के *मावले',
     S('place', set='ghatDawn', overlay='leaves'), S('talk', **{'from': 'maawle'}, who='mavla', set='ghat', shot='eyes', mood='fierce', talk=False, letterbox=True)),
   L('Poori fauj andar aayi... aur dono taraf se raasta band.', 'पूरी फ़ौज अंदर आई... और दोनों तरफ़ से रास्ता बंद।', 'पूरी फ़ौज *अंदर | दोनों तरफ़ *रास्ता बंद',
     S('reveal', who='kartalab', set='ghat', army='#2f6a4a', count=4), S('bigtext', **{'from': 'raasta'}, text='घिर गए', set='ghat', camera='crash')),
@@ -254,7 +254,7 @@ EP[4] = dict(topic='Umberkhind 1661: the Maratha woman on the Mughal side (Raiba
     S('duo', left='raibagan', right='kartalab', set='ghat', talker='left', leftMood='determined', rightMood='scared'), S('talk', **{'from': 'Haar'}, who='raibagan', set='ghat', shot='close', mood='worried')),
   L('Hazaaron ki fauj ne hathiyaar daal diye.', 'हज़ारों की फ़ौज ने हथियार डाल दिए।', 'हज़ारों की *फ़ौज | हथियार *डाल दिए',
     S('prop', kind='sword', grade='cold'), S('bigtext', **{'from': 'hathiyaar'}, text='समर्पण', set='ghat')),
-  L('Shivaji Maharaj saamne aaye. Ek boond khoon nahi bahaaya. Jurmana liya... aur sabko jaane diya.', 'शिवाजी महाराज सामने आए। एक बूँद ख़ून नहीं बहाया। जुर्माना लिया... और सबको जाने दिया।', 'शिवाजी *सामने आए | एक बूँद *ख़ून नहीं | सबको *जाने दिया',
+  L('Shivaji Maharaj saamne aaye. Hathiyaar daalne waalon ka ek boond khoon nahi bahaaya. Jurmana liya... aur sabko jaane diya.', 'शिवाजी महाराज सामने आए। हथियार डालने वालों का एक बूँद ख़ून नहीं बहाया। जुर्माना लिया... और सबको जाने दिया।', 'शिवाजी *सामने आए | एक बूँद *ख़ून नहीं | सबको *जाने दिया',
     S('hero', who='shivaji', set='ghatDawn', camera='low', flag=False), S('gift', **{'from': 'Jurmana'}, giver='kartalab', receiver='shivaji', set='ghat', item='#e2b13c', at='liya')),
   L('Kehte hain, Maharaj ne Raibagan ko behen ki tarah samman diya.', 'कहते हैं, महाराज ने रायबाग़न को बहन की तरह सम्मान दिया।', '*कहते हैं | बहन की *तरह | *सम्मान',
     S('duo', left='raibagan', right='shivaji', set='ghatDawn', talker='none', leftMood='sad', rightMood='calm'), S('bigtext', **{'from': 'samman'}, text='सम्मान', set='ghatDawn', grade='gold')),

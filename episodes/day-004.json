@@ -5,6 +5,7 @@
  "event": null,
  "niche": true,
  "style": "emotional",
+ "hook_style": "paradox",
  "cast": {
   "kartalab": {
    "base": "afzal",
@@ -150,9 +151,9 @@
    ]
   },
   {
-   "text": "In pahaadon mein, har pathar ke peeche... Shivaji ke maawle chhipe the.",
-   "tts": "इन पहाड़ों में, हर पत्थर के पीछे... शिवाजी के मावले छिपे थे।",
-   "caps": "हर *पत्थर के पीछे | शिवाजी के *मावले",
+   "text": "Par Kartalab ek baat nahi jaanta tha. In pahaadon mein, har pathar ke peeche... Shivaji ke maawle chhipe the.",
+   "tts": "पर कारतलब एक बात नहीं जानता था। इन पहाड़ों में, हर पत्थर के पीछे... शिवाजी के मावले छिपे थे।",
+   "caps": "एक बात *नहीं जानता | हर *पत्थर के पीछे | शिवाजी के *मावले",
    "scenes": [
     {
      "set": "ghatDawn",
@@ -278,8 +279,8 @@
    ]
   },
   {
-   "text": "Shivaji Maharaj saamne aaye. Ek boond khoon nahi bahaaya. Jurmana liya... aur sabko jaane diya.",
-   "tts": "शिवाजी महाराज सामने आए। एक बूँद ख़ून नहीं बहाया। जुर्माना लिया... और सबको जाने दिया।",
+   "text": "Shivaji Maharaj saamne aaye. Hathiyaar daalne waalon ka ek boond khoon nahi bahaaya. Jurmana liya... aur sabko jaane diya.",
+   "tts": "शिवाजी महाराज सामने आए। हथियार डालने वालों का एक बूँद ख़ून नहीं बहाया। जुर्माना लिया... और सबको जाने दिया।",
    "caps": "शिवाजी *सामने आए | एक बूँद *ख़ून नहीं | सबको *जाने दिया",
    "scenes": [
     {

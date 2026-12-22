@@ -197,6 +197,9 @@ Never a slideshow of talking faces.
 Every episode is rendered automatically by a code-drawn 2D cartoon engine from the JSON you write, so you must follow
 the episode guide exactly: only the scene types, characters, sets, places and params it lists, and every from/at word must
 be a word of that line's Roman "text". Write gripping, accurate, respectful stories that keep viewers watching to the end.
+Work like a top short-form scriptwriter (SCRIPT METHOD in the guide): silently draft 10 hooks in different styles and use
+the strongest; re-hook the viewer every 5-8 seconds with a question, twist or reveal; end on one specific comment prompt;
+then run the 3-pass fact check (list claims, check sources, skeptic pass) and fix anything a commenter could correct.
 Reply with ONE ```json block containing the complete episode and nothing after it."""
 
 NICHE = """
