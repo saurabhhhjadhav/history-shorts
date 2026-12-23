@@ -124,7 +124,7 @@ function sunSet(t) {
  *  The plate drifts slowly (parallax-like), with live fog and fire flicker on top. names: camp, banyan, fort, burning */
 function plateSet(name, t, o = {}) {
   const dx = Math.sin(t * 0.13) * 40 - 81, dy = Math.cos(t * 0.11) * 26 - 144, k = 1 + 0.03 * Math.sin(t * 0.07);
-  const SQ = globalThis.PLATE_SEQ && PLATE_SEQ[name];
+  const SQ = typeof PLATE_SEQ !== 'undefined' && PLATE_SEQ[name];
   if (SQ) {   // a real 3D camera move: one rendered frame per video frame, the move spread over the shot (up to 6 s)
     const lt = globalThis.SHOT_LT || 0, d = Math.max(1, Math.min(6, globalThis.SHOT_D || 3)), off = o.seqStart != null ? o.seqStart : 0;
     const u = Math.min(1, off + (lt / d) * (1 - off) * Math.min(1, d / 6) * 1.0);
