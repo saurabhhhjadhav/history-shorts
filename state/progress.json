@@ -1,5 +1,5 @@
 {
- "next_day": 4,
+ "next_day": 5,
  "log": [
   {
    "day": 30,
@@ -36,6 +36,15 @@
    "niche": false,
    "at": "2026-12-22 04:33 UTC",
    "drive": "https://drive.google.com/file/d/1KvAzFVR_K9wUWoqRautNi4A0aM6jHXFO/view?usp=drivesdk"
+  },
+  {
+   "day": 4,
+   "topic": "Ashwatthama: the night massacre and the curse (horror special)",
+   "event": null,
+   "series": "Mahabharata",
+   "niche": true,
+   "at": "2026-12-23 04:27 UTC",
+   "drive": "https://drive.google.com/file/d/14IvYhqMdYXEdHe65GROtmux8voHJUuWb/view?usp=drivesdk"
   }
  ]
 }
