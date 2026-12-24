@@ -1,5 +1,5 @@
 {
- "next_day": 5,
+ "next_day": 6,
  "log": [
   {
    "day": 30,
@@ -45,6 +45,15 @@
    "niche": true,
    "at": "2026-12-23 04:27 UTC",
    "drive": "https://drive.google.com/file/d/14IvYhqMdYXEdHe65GROtmux8voHJUuWb/view?usp=drivesdk"
+  },
+  {
+   "day": 5,
+   "topic": "Chamkaur 1704: a father sends his two sons into battle (Guru Gobind Singh ji)",
+   "event": null,
+   "series": "Sikh history",
+   "niche": false,
+   "at": "2026-12-24 04:27 UTC",
+   "drive": "https://drive.google.com/file/d/1tz1e3mJvcG-cDFUiPDWLEDipruszFB7t/view?usp=drivesdk"
   }
  ]
 }
