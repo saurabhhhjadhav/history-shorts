@@ -1,5 +1,5 @@
 {
- "next_day": 6,
+ "next_day": 7,
  "log": [
   {
    "day": 30,
@@ -54,6 +54,15 @@
    "niche": false,
    "at": "2026-12-24 04:27 UTC",
    "drive": "https://drive.google.com/file/d/1tz1e3mJvcG-cDFUiPDWLEDipruszFB7t/view?usp=drivesdk"
+  },
+  {
+   "day": 6,
+   "topic": "Umberkhind 1661: the Maratha woman on the Mughal side (Raibagan)",
+   "event": null,
+   "series": "Shivaji Maharaj",
+   "niche": true,
+   "at": "2026-12-25 04:28 UTC",
+   "drive": "https://drive.google.com/file/d/1JCTFppQtVRGdiClhB2ec_WmRH7gm01Ji/view?usp=drivesdk"
   }
  ]
 }
