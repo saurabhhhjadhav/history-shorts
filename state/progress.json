@@ -1,5 +1,5 @@
 {
- "next_day": 7,
+ "next_day": 8,
  "log": [
   {
    "day": 30,
@@ -63,6 +63,15 @@
    "niche": true,
    "at": "2026-12-25 04:28 UTC",
    "drive": "https://drive.google.com/file/d/1JCTFppQtVRGdiClhB2ec_WmRH7gm01Ji/view?usp=drivesdk"
+  },
+  {
+   "day": 7,
+   "topic": "Veer Bal Diwas: the younger Sahibzade at Sirhind",
+   "event": "Veer Bal Diwas 2026",
+   "series": "Sikh history",
+   "niche": false,
+   "at": "2026-12-26 04:18 UTC",
+   "drive": "https://drive.google.com/file/d/1JBpP7rNVSZsIl5G3ZvfeuZsgDomi2BAT/view?usp=drivesdk"
   }
  ]
 }
