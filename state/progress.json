@@ -1,5 +1,5 @@
 {
- "next_day": 8,
+ "next_day": 9,
  "log": [
   {
    "day": 30,
@@ -72,6 +72,15 @@
    "niche": false,
    "at": "2026-12-26 04:18 UTC",
    "drive": "https://drive.google.com/file/d/1JBpP7rNVSZsIl5G3ZvfeuZsgDomi2BAT/view?usp=drivesdk"
+  },
+  {
+   "day": 8,
+   "topic": "Bhim tries to lift an old monkey's tail",
+   "event": null,
+   "series": "Mahabharata",
+   "niche": true,
+   "at": "2026-12-27 04:30 UTC",
+   "drive": "https://drive.google.com/file/d/1NHTKvJeBbpS9AIFw4EK5qPXBfsVdByDR/view?usp=drivesdk"
   }
  ]
 }
