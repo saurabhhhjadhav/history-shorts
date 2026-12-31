@@ -1,5 +1,5 @@
 {
- "next_day": 12,
+ "next_day": 13,
  "log": [
   {
    "day": 30,
@@ -108,6 +108,15 @@
    "niche": true,
    "at": "2026-12-30 04:29 UTC",
    "drive": "https://drive.google.com/file/d/1RqiKEKvcwVh4vHJiSspNqa1Kx269HjDF/view?usp=drivesdk"
+  },
+  {
+   "day": 12,
+   "topic": "Jhala Man wears the royal insignia to save Maharana Pratap",
+   "event": null,
+   "series": "Maharana Pratap",
+   "niche": true,
+   "at": "2026-12-31 04:28 UTC",
+   "drive": "https://drive.google.com/file/d/1ZxbToVpf5gd0taAAsPYwNxYTUjFd12Z0/view?usp=drivesdk"
   }
  ]
 }
