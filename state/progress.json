@@ -1,5 +1,5 @@
 {
- "next_day": 13,
+ "next_day": 14,
  "log": [
   {
    "day": 30,
@@ -117,6 +117,15 @@
    "niche": true,
    "at": "2026-12-31 04:28 UTC",
    "drive": "https://drive.google.com/file/d/1ZxbToVpf5gd0taAAsPYwNxYTUjFd12Z0/view?usp=drivesdk"
+  },
+  {
+   "day": 13,
+   "topic": "Samudra Manthan: when Shiva became Neelkanth",
+   "event": null,
+   "series": "Gods & Devotion",
+   "niche": false,
+   "at": "2027-01-01 04:30 UTC",
+   "drive": "https://drive.google.com/file/d/1RDENpmyTiLQFa4uZQDq5EZ6NjOtxyxHv/view?usp=drivesdk"
   }
  ]
 }
