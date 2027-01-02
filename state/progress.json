@@ -1,5 +1,5 @@
 {
- "next_day": 14,
+ "next_day": 15,
  "log": [
   {
    "day": 30,
@@ -126,6 +126,15 @@
    "niche": false,
    "at": "2027-01-01 04:30 UTC",
    "drive": "https://drive.google.com/file/d/1RDENpmyTiLQFa4uZQDq5EZ6NjOtxyxHv/view?usp=drivesdk"
+  },
+  {
+   "day": 14,
+   "topic": "Pavan Khind: Baji Prabhu holds the pass",
+   "event": null,
+   "series": "Maratha Empire",
+   "niche": false,
+   "at": "2027-01-02 04:20 UTC",
+   "drive": "https://drive.google.com/file/d/1reBrNigoiXFz6pGuTTp6bGZFlyd0KxCg/view?usp=drivesdk"
   }
  ]
 }
